@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;background:#efe6d6;color:#1a2333;position:relative}
+.side{position:absolute;left:0;top:0;bottom:0;width:250px;background:#1d3f78;overflow:hidden}
+.side::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 300px 500px at 0% 100%,rgba(87,179,58,.25),transparent 70%)}
+.tel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);white-space:nowrap;
+ color:#fff;font-size:168px;font-weight:700;font-variation-settings:'opsz' 60;letter-spacing:-2px;line-height:1;font-feature-settings:'lnum';z-index:1}
+.photo{position:absolute;left:330px;right:80px;top:80px;height:720px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block}
+.txt{position:absolute;left:330px;right:80px;top:850px}
+h1{margin:0;font-size:68px;line-height:1.04;font-weight:640;font-variation-settings:'opsz' 60;letter-spacing:-1px}
+.txt p{margin:22px 0 0;font-size:28px;line-height:1.45;color:#4a566b;font-variation-settings:'opsz' 12;text-wrap:pretty}
+.txt p b{color:#1a2333;font-weight:640}
+.foot{position:absolute;left:330px;right:80px;bottom:70px;display:flex;justify-content:space-between;align-items:center;font-size:26px;color:#4a566b;font-variation-settings:'opsz' 10}
+.foot img{width:56px}
+</style></head><body>
+<div class="side"><div class="tel">42 28 90 250</div></div>
+<div class="photo"><img src="../../../public/images/przychodnia/gabinet-konsultacyjny.webp" alt=""></div>
+<div class="txt">
+ <h1>Jak umówić wizytę</h1>
+ <p>Zadzwoń do rejestracji albo napisz na <b>rejestracja@amicare.pl</b>. Przed wizytą na Romanowskiej prosimy o&nbsp;kontakt telefoniczny.</p>
+</div>
+<div class="foot"><span>Romanowska 55N, pon–pt 8–20<br>Zgierska 249, pon–pt 8–16</span><img src="../../../public/images/logo.webp" alt=""></div>
+</body></html>

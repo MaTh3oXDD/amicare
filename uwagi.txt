@@ -1,12 +1,23 @@
-1.spirometria do usuniecia z badan diagnostycznych
-2.konsultacje-specjalistyczne dziwne J
-3.zamien miejscami badania kliniczne z centrum medyczne w stopce
-4.centrum medycznym 2 razy numer telefonu pod kazdym adresem
-5.lodz,jelenia gora linki 
-6. kazde slowo gastroskopia i kolanoskopia przekierowywuje na podstrone o tym
-7.cennik caly czas po prawej stronie
-8.OGOLNA ZAKALDKA CENNIK I ODNOSNIKI W CENNIKU
-9.na samym dole  wcenniku odnosniki tez 
+1.spirometria do usuniecia z badan diagnostycznych DONE
+2.konsultacje-specjalistyczne dziwne J DONR
+3.zamien miejscami badania kliniczne z centrum medyczne w stopce  DONE
+4.centrum medycznym 2 razy numer telefonu pod kazdym adresem DONE
+5.lodz,jelenia gora linki DONE
+6. kazde slowo gastroskopia i kolanoskopia przekierowywuje na podstrone o tym czesciowo DONE
+7.cennik caly czas po prawej stronie done
+8.OGOLNA ZAKALDKA CENNIK I ODNOSNIKI W CENNIKU DONE
+9.na samym dole  wcenniku odnosniki tez DONE
 10.usunac zwykla gastoskopie na Gastroskopia z testem na Helicobacter pylori i to do wszystkich TO SAMO DOTYCZY KOLANOSKOPII
-11.usun powtorzone opcje w cenniku
-12. w analgosedacji a nie z analgosedacja
+11.usun powtorzone opcje w cenniku done
+12. w analgosedacji a nie z analgosedacja DONE
+
+13. usun z testem na helicobater i dopisac w nawiasie ze podstawowe samej DONE
+14.Gastroskopia z wszculeniu ogolnym 1000zl w wekend nie ma DONE
+15.Kolonoskopia w znieczuleniu ogólnym 1100 w weekend nie ma DONE
+16.gastroskopia usuniecie polpow polipow z petla wycinek do badan histopatologicznych | + badanie histopatologiczne
+17.kolonoskopia w analgosedacja (znieczulenie) DONE
+18.nowy cennik kolonoskopia + gastrokspokia DONE
+19. w znieczuleni ogolnym w pracownia DONE
+20. ankieta tylko po wesjciu w badania kliniczne DONE
+21.lodz - jelenia gora - belchatow tutaj podmienic numer na wstaw office@amicare.pl DONE
+22. zeby byly wyzej te opcje badania-diagnostyczne DONE

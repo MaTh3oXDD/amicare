@@ -3,6 +3,7 @@ import { DOCUMENT } from '@angular/common';
 import { Router, RouterLink } from '@angular/router';
 import { toObservable } from '@angular/core/rxjs-interop';
 import { Seo } from '../../../services/seo';
+import { krotkaSpecjalizacja } from '../../../utils/specjalizacja-tytul';
 import { slugify } from '../../../utils/slug';
 import { Doctor, KADRA, KOORDYNATORZY, LEKARZE, PIELEGNIARKI } from '../../../models/doctor';
 import { BIOGRAMY } from '../models/biogramy';
@@ -36,12 +37,18 @@ const PHONE_ONLY_RE = /^\+?[\d\s]{7,}$/;
 
 function isSkippable(line: string): boolean {
   const trimmed = line.trim();
-  return CONTACT_RE.test(trimmed) || PRICE_HEADER_RE.test(trimmed) || ZNANY_RE.test(trimmed) || PHONE_ONLY_RE.test(trimmed);
+  return (
+    CONTACT_RE.test(trimmed) ||
+    PRICE_HEADER_RE.test(trimmed) ||
+    ZNANY_RE.test(trimmed) ||
+    PHONE_ONLY_RE.test(trimmed)
+  );
 }
 
 function parseBiogram(bio: string[]): BiogramContent {
   const pricingStart = bio.findIndex((line) => /^cennik$/i.test(line.trim()));
-  const uslugaFallback = pricingStart === -1 ? bio.findIndex((line) => /^usługa$/i.test(line.trim())) : -1;
+  const uslugaFallback =
+    pricingStart === -1 ? bio.findIndex((line) => /^usługa$/i.test(line.trim())) : -1;
   const splitIndex = pricingStart !== -1 ? pricingStart : uslugaFallback;
 
   const narrativeLines = splitIndex === -1 ? bio : bio.slice(0, splitIndex);
@@ -65,7 +72,7 @@ function parseBiogram(bio: string[]): BiogramContent {
   styleUrl: './zespol-detail.scss',
 })
 export class ZespolDetail implements OnInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
   private router = inject(Router);
   private doc = inject(DOCUMENT);
 
@@ -95,49 +102,69 @@ export class ZespolDetail implements OnInit {
   constructor() {
     toObservable(this.doctor).subscribe((d) => {
       if (!d) {
-        this.router.navigateByUrl('/o-nas/zespol');
+        this.router.navigateByUrl(this.adresListy());
         return;
       }
-      this.seo.set({
-        title: `${d.name} - ${d.title} w Łodzi | AmiCare Centrum Medyczne`,
-        description: `${d.name} - ${d.title} w AmiCare Centrum Medyczne w Łodzi. Umów wizytę telefonicznie: 42 28 90 250.`.slice(
-          0,
-          160,
-        ),
-        path: `/o-nas/zespol/${this.slug()}`,
-        image: d.photo,
-      });
-
-      this.seo.setBreadcrumbs([
-        { nazwa: 'O nas', sciezka: '/o-nas' },
-        { nazwa: 'Zespół', sciezka: '/o-nas/zespol' },
-        { nazwa: d.name, sciezka: `/o-nas/zespol/${this.slug()}` },
-      ]);
-      this.seo.setJsonLd('ld-physician', {
-        '@context': 'https://schema.org',
-        '@type': 'Physician',
-        name: d.name,
-        jobTitle: d.title,
-        url: `https://amicare.pl/o-nas/zespol/${this.slug()}`,
-        ...(d.photo ? { image: `https://amicare.pl/${d.photo}` } : {}),
-        ...(d.znanyLekarz ? { sameAs: [d.znanyLekarz] } : {}),
-        ...(d.bio ? { description: d.bio } : {}),
-        worksFor: {
-          '@type': 'MedicalOrganization',
-          name: 'AmiCare Centrum Medyczne',
-          url: 'https://amicare.pl/',
-        },
-        address: { '@type': 'PostalAddress', addressLocality: 'Łódź', addressCountry: 'PL' },
-        availableService: {
-          '@type': 'MedicalTherapy',
-          name: d.title,
-        },
-      });
+      this.ustawSeo(d);
 
       if (d.znanyLekarz) {
         // Kolejny mikrotick, żeby kotwica .zl-url z @if zdążyła się wyrenderować w DOM.
         setTimeout(() => this.reloadZnanyLekarzWidget());
       }
+    });
+  }
+
+  /* Wersja angielska nadpisuje adres listy i SEO; dane osoby są wspólne. */
+  protected adresListy(): string {
+    return '/o-nas/zespol';
+  }
+
+  protected ustawSeo(d: Doctor): void {
+    const specjalizacja = krotkaSpecjalizacja(d.title);
+    const tytul = d.titleProfil ?? d.title;
+    this.seo.set({
+      title: `${d.name} - ${specjalizacja}, Łódź`,
+      description:
+        `${d.name}, ${tytul.charAt(0).toLowerCase() + tytul.slice(1)} - AmiCare Łódź, ul. Romanowska 55N. Rejestracja: 42 28 90 250.`.slice(
+          0,
+          158,
+        ),
+      path: `/o-nas/zespol/${this.slug()}`,
+      image: d.photo,
+    });
+
+    this.seo.setBreadcrumbs([
+      { nazwa: 'O nas', sciezka: '/o-nas' },
+      { nazwa: 'Zespół', sciezka: '/o-nas/zespol' },
+      { nazwa: d.name, sciezka: `/o-nas/zespol/${this.slug()}` },
+    ]);
+    this.seo.setJsonLd('ld-physician', {
+      '@context': 'https://schema.org',
+      '@type': 'Physician',
+      name: d.name,
+      jobTitle: tytul,
+      url: `https://amicare.pl/o-nas/zespol/${this.slug()}`,
+      ...(d.photo ? { image: `https://amicare.pl/${d.photo}` } : {}),
+      ...(d.znanyLekarz ? { sameAs: [d.znanyLekarz] } : {}),
+      ...(d.bio ? { description: d.bio } : {}),
+      worksFor: {
+        '@type': 'MedicalOrganization',
+        name: 'AmiCare Centrum Medyczne',
+        url: 'https://amicare.pl/',
+      },
+      telephone: '+48 42 28 90 250',
+      medicalSpecialty: specjalizacja,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Ul. Romanowska 55N',
+        postalCode: '91-174',
+        addressLocality: 'Łódź',
+        addressCountry: 'PL',
+      },
+      availableService: {
+        '@type': 'MedicalTherapy',
+        name: d.title,
+      },
     });
   }
 

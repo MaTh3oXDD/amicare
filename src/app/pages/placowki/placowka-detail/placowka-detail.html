@@ -37,7 +37,12 @@
         @if (p.uwaga) {
           <p class="head__uwaga">{{ p.uwaga }}</p>
         }
-        <a routerLink="/kontakt" class="btn btn--solid">Zarezerwuj wizytę</a>
+        <a
+          [routerLink]="['/placowki', p.slug]"
+          fragment="zapis"
+          class="btn btn--solid"
+          >Zarezerwuj wizytę</a
+        >
       </div>
       @if (p.zdjecie) {
         <img
@@ -99,6 +104,23 @@
       </div>
     </section>
   }
+
+  <!-- Kotwica #zapis: karty na /kontakt prowadzą prosto tutaj, żeby pacjent
+       trafiał od razu na formularz swojej placówki, a nie na jej opis. -->
+  <section class="section section--cream" id="zapis" aria-labelledby="zapis-h">
+    <div class="container">
+      <span class="eyebrow">Rejestracja - {{ p.miasto }}</span>
+      <h2 id="zapis-h">Umów wizytę w tej placówce</h2>
+      <p class="zapis__lead">
+        {{ p.adres ?? p.miasto }} · tel.
+        <a href="tel:{{ p.telefon.split(' ').join('') }}">{{ p.telefon }}</a>
+      </p>
+      <app-formularz-kontaktowy
+        temat="wizyta"
+        [placowka]="p.nazwa + ' · ' + (p.adres ?? p.miasto)"
+      />
+    </div>
+  </section>
 
   <section class="section" aria-labelledby="inne-h">
     <div class="container">

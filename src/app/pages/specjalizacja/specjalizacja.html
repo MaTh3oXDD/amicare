@@ -1,5 +1,10 @@
 @if (spec(); as s) {
-  <app-page-hero [title]="s.nazwa" [lead]="s.opis[0]" />
+  <app-page-hero
+    [title]="s.nazwa"
+    [lead]="s.opis[0]"
+    [photo]="zdjecie()"
+    ubezpieczenie="konsultacja"
+  />
 
   <section class="section spec-section" aria-label="Opis specjalizacji">
     <div class="container spec" [class.spec--solo]="!s.cenniki.length">
@@ -60,9 +65,9 @@
                   @for (p of c.pozycje; track p.usluga) {
                     <tr>
                       <td>{{ p.usluga }}</td>
-                      <td>{{ p.cena }}</td>
+                      <td>{{ p.cena | cena }}</td>
                       @if (c.weekend) {
-                        <td>{{ p.cenaWeekend ?? '-' }}</td>
+                        <td>{{ p.cenaWeekend ? (p.cenaWeekend | cena) : '-' }}</td>
                       }
                     </tr>
                   }
@@ -82,7 +87,7 @@
         <h2 id="spec-lekarze-h">Nasi specjaliści</h2>
         <div class="grid grid--3">
           @for (d of lekarze(); track d.name) {
-            <app-doctor-card [doctor]="d" />
+            <app-doctor-card [doctor]="d" [link]="profilUrl(d)" />
           }
         </div>
       </div>

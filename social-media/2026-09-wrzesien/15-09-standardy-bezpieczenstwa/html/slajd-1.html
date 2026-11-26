@@ -1,0 +1,33 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>:root{--bg:#0f1e3a;--ink:#ffffff;--ink2:#c9d5e6;--acc:#57b33a;--grain:.09}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden}
+body{position:relative;background:var(--bg);color:var(--ink)}
+*{box-sizing:border-box;font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+.abs{position:absolute}
+.grain{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .55 0 0 0 0 .62 0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>");opacity:var(--grain,.07);mix-blend-mode:overlay;pointer-events:none;z-index:50}
+.ph{position:absolute;overflow:hidden}
+.ph img{position:absolute;display:block;max-width:none;filter:saturate(.85) contrast(1.03) brightness(1.02)}
+.ph .grade{position:absolute;inset:0;background:#13284d;mix-blend-mode:multiply;opacity:.22}
+.count{position:absolute;top:92px;right:96px;font-size:34px;opacity:.5;letter-spacing:.04em;z-index:20}
+.kicker{display:flex;align-items:center;gap:18px;font-size:34px;letter-spacing:.01em;opacity:.85}
+.kicker::before{content:'';width:52px;height:2px;background:var(--acc);display:block}
+.pre{font-size:36px;opacity:.7;margin-top:34px}
+.name{line-height:1.04;letter-spacing:-.014em;margin-top:14px;text-wrap:balance}
+p{margin:0}
+.soft{color:var(--ink2)}
+</style></head><body>
+<div class="abs" style="inset:0;background:radial-gradient(900px 700px at 15% 0%,rgba(61,92,148,.55),transparent 70%),linear-gradient(160deg,#13284d 0%,#0f1e3a 60%,#0c1830 100%)"></div>
+<div class="ph" style="left:404px;top:0px;width:676px;height:1010px;box-shadow:0 40px 90px rgba(5,12,28,.55)">
+<img src="../../../../public/images/przychodnia/sala-endoskopowa.webp" style="width:1347px;height:1010px;left:-577px;top:0px">
+<div class="grade"></div>
+</div>
+<div class="count">1/3</div>
+<div class="abs" style="left:96px;bottom:96px;width:880px">
+<div class="kicker">Standardy bezpieczeństwa</div>
+<div class="pre">Zanim skorzystasz z&nbsp;endoskopu</div>
+<div class="name" style="font-size:88px;max-width:820px">Czystość to<br>procedura,<br>nie przypadek</div>
+<p class="soft" style="font-size:36px;line-height:1.45;margin-top:34px;max-width:720px">Mycie, dezynfekcja i&nbsp;sterylizacja sprzętu endoskopowego – trzy etapy, które chronią każdego kolejnego pacjenta.</p>
+</div>
+<div class="grain"></div>
+</body></html>

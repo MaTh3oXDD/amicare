@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;color:#1a2333;position:relative;background:#dee5ee}
+.ph{position:absolute;top:-70px;right:0;height:1420px;width:auto}
+.blur{position:absolute;inset:0;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 38%,transparent 58%);mask-image:linear-gradient(to bottom,#000 0%,#000 38%,transparent 58%)}
+.blur img{position:absolute;top:-70px;right:0;height:1420px;filter:blur(16px) brightness(1.06);transform:scale(1.03);transform-origin:top right}
+.pane{position:absolute;left:90px;right:90px;top:96px;padding:44px 56px 42px;border-radius:30px;
+  background:rgba(245,247,250,.62);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.75)}
+.kicker{font-style:italic;font-variation-settings:'opsz' 18;font-size:30px;color:#3e8424;margin:0 0 14px}
+h1{font-variation-settings:'opsz' 60;font-weight:500;font-size:76px;line-height:1.02;letter-spacing:-.02em;margin:0;color:#1d3f78;text-wrap:balance}
+.addr{font-variation-settings:'opsz' 14;font-size:30px;margin:22px 0 0;color:#1a2333}
+.note{font-variation-settings:'opsz' 10;font-size:26px;line-height:1.4;margin:28px 0 0;padding-top:24px;border-top:1px solid rgba(29,63,120,.18);color:#4a566b;text-wrap:pretty}
+.logo{position:absolute;left:48px;bottom:48px;background:rgba(255,255,255,.92);border-radius:16px;padding:10px;width:64px;height:64px}
+.logo img{width:64px;height:64px;display:block}
+</style></head><body>
+<img class="ph" src="../../../public/images/przychodnia/wejscie-parking.webp" alt="">
+<div class="blur"><img src="../../../public/images/przychodnia/wejscie-parking.webp" alt=""></div>
+<div class="pane">
+  <p class="kicker">Dla pacjentów AmiCare</p>
+  <h1>Bezpłatny parking przy Romanowskiej</h1>
+  <p class="addr">ul. Romanowska 55N, 91-174 Łódź</p>
+  <p class="note">Po badaniu w&nbsp;sedacji nie wolno tego dnia prowadzić samochodu. Zaplanuj wcześniej, kto Cię odbierze.</p>
+</div>
+<div class="logo"><img src="../../../public/images/logo.webp" alt="AmiCare"></div>
+</body></html>

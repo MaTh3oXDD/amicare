@@ -1,21 +1,35 @@
-import { AfterViewInit, DestroyRef, Directive, ElementRef, PLATFORM_ID, inject } from '@angular/core';
+import {
+  AfterViewInit,
+  DestroyRef,
+  Directive,
+  ElementRef,
+  PLATFORM_ID,
+  inject,
+} from '@angular/core';
 import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router } from '@angular/router';
 import { filter } from 'rxjs';
+import { Jezyk, jezykZeSciezki } from '../i18n/lang';
 
 interface Termin {
-  /* rdzeń bez końcówki - łapie wszystkie przypadki: -a, -i, -ę, -ą, -e */
+  /* rdzeń bez końcówki - łapie wszystkie przypadki: -a, -i, -ę, -ą, -e (po angielsku -y, -ies) */
   rdzen: string;
   link: string;
+  jezyk: Jezyk;
 }
 
 const TERMINY: Termin[] = [
-  { rdzen: 'gastroskopi', link: '/pracownia-endoskopii/gastroskopia' },
-  { rdzen: 'kolonoskopi', link: '/pracownia-endoskopii/kolonoskopia' },
+  { rdzen: 'gastroskopi', link: '/pracownia-endoskopii/gastroskopia', jezyk: 'pl' },
+  { rdzen: 'kolonoskopi', link: '/pracownia-endoskopii/kolonoskopia', jezyk: 'pl' },
+  { rdzen: 'gastroscop', link: '/en/endoscopy/gastroscopy', jezyk: 'en' },
+  { rdzen: 'colonoscop', link: '/en/endoscopy/colonoscopy', jezyk: 'en' },
 ];
 
-const WZORZEC = new RegExp(`\\b(${TERMINY.map((t) => t.rdzen).join('|')})(a|i|ę|ą|e|ach|ami|om)?\\b`, 'giu');
+const WZORZEC = new RegExp(
+  `\\b(${TERMINY.map((t) => t.rdzen).join('|')})(a|i|ę|ą|e|ach|ami|om|y|ies)?\\b`,
+  'giu',
+);
 
 /* Elementy, w których nie linkujemy: nagłówki (link w nagłówku wygląda jak błąd),
    nawigacja i okruszki (segment bieżącej strony nie może prowadzić gdzie indziej),
@@ -36,8 +50,17 @@ const POMIJANE = new Set([
   'TEXTAREA',
 ]);
 
-/* Etykiety, nie proza - podlinkowanie rozbija je na kawałki. */
-const KLASY_POMIJANE = ['eyebrow', 'mono', 'footer__note', 'hero__crumbs', 'cennik', 'cennik-panel'];
+/* Etykiety, nie proza - podlinkowanie rozbija je na kawałki. Opinie pacjentów
+   są cytatem: wstawianie w cudze słowa linku do cennika byłoby ich przeróbką. */
+const KLASY_POMIJANE = [
+  'eyebrow',
+  'mono',
+  'footer__note',
+  'hero__crumbs',
+  'cennik',
+  'cennik-panel',
+  'op__karta',
+];
 
 /* Klasy kontenerow flex/grid - jedyny sposob rozpoznania ukladu przy prerenderze,
    gdzie nie ma getComputedStyle. Lista z src/styles.scss i stylow komponentow. */
@@ -103,7 +126,11 @@ export class AutolinkBadania implements AfterViewInit {
         if (!node.nodeValue || !WZORZEC.test(node.nodeValue)) return ODRZUC;
         WZORZEC.lastIndex = 0;
 
-        for (let el = node.parentElement; el && el !== this.host.nativeElement; el = el.parentElement) {
+        for (
+          let el = node.parentElement;
+          el && el !== this.host.nativeElement;
+          el = el.parentElement
+        ) {
           if (POMIJANE.has(el.tagName)) return ODRZUC;
           if (KLASY_POMIJANE.some((k) => el!.classList.contains(k))) return ODRZUC;
         }
@@ -143,7 +170,9 @@ export class AutolinkBadania implements AfterViewInit {
 
     WZORZEC.lastIndex = 0;
     for (let m = WZORZEC.exec(tekst); m; m = WZORZEC.exec(tekst)) {
-      const termin = TERMINY.find((t) => t.rdzen === m[1].toLowerCase());
+      /* Na stronie polskiej tylko polskie terminy, na angielskiej - angielskie. */
+      const jezyk = jezykZeSciezki(biezaca);
+      const termin = TERMINY.find((t) => t.rdzen === m[1].toLowerCase() && t.jezyk === jezyk);
       if (!termin) continue;
 
       // na każdej podstronie danego badania słowo zostaje tekstem - dotyczy też

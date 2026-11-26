@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;color:#1a2333;position:relative;background:#efe6d6}
+body::before{content:"";position:absolute;inset:0;background:linear-gradient(#f5f7fa 0%,#f5f7fa 55%,#efe6d6 100%)}
+h1{position:absolute;left:96px;right:96px;top:92px;margin:0;font-size:68px;line-height:1.05;font-weight:400;font-variation-settings:'opsz' 58;letter-spacing:-.01em;color:#1d3f78;text-wrap:balance}
+.strips{position:absolute;left:96px;top:300px;display:grid;grid-template-columns:repeat(3,276px);gap:24px}
+.s{height:700px;background-image:url(../../../public/images/przychodnia/sala-zabiegowa.webp);background-repeat:no-repeat}
+/* bed: scale .69 -> 1242x932 */
+.s1{background-size:1242px 932px;background-position:-28px -207px}
+/* monitor: scale 1.3 -> 2340x1755 */
+.s2{background-size:2340px 1755px;background-position:-832px -728px}
+/* door: scale 1.06 */
+.s3{background-size:1908px 1431px;background-position:-1395px -390px}
+.caps{position:absolute;left:96px;top:1036px;display:grid;grid-template-columns:repeat(3,276px);gap:24px}
+.caps p{margin:0;padding-top:20px;border-top:2px solid #57b33a;font-size:28px;line-height:1.35;font-variation-settings:'opsz' 11;color:#1a2333;text-wrap:balance}
+.foot{position:absolute;left:96px;right:96px;bottom:72px;display:flex;justify-content:space-between;align-items:center}
+.foot span{font-size:28px;font-style:italic;color:#4a566b;font-variation-settings:'opsz' 10}
+.foot img{width:72px}
+</style></head><body>
+<h1>Po sedacji około godziny odpoczywasz pod opieką</h1>
+<div class="strips"><div class="s s1"></div><div class="s s2"></div><div class="s s3"></div></div>
+<div class="caps">
+<p>Łóżko na sali<br>wybudzeniowej</p>
+<p>Aparatura monitoruje czynności życiowe</p>
+<p>Personel jest tuż obok</p>
+</div>
+<div class="foot"><span>Tego dnia nie prowadzisz auta.</span><img src="../../../public/images/logo.webp" alt=""></div>
+</body></html>

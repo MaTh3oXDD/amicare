@@ -1,27 +1,30 @@
 <form class="form" (ngSubmit)="wyslij()" #f="ngForm">
+  @if (placowka()) {
+    <p class="mono form__placowka">{{ t().doRejestracji }} {{ placowka() }}</p>
+  }
   <div class="form__row">
     <label>
-      Imię i nazwisko*
+      {{ t().imie }}
       <input type="text" name="imie" required [(ngModel)]="model.imie" autocomplete="name" />
     </label>
     <label>
-      Adres email*
+      {{ t().email }}
       <input type="email" name="email" required [(ngModel)]="model.email" autocomplete="email" />
     </label>
   </div>
 
   <label>
-    Prosimy o podanie tematu kontaktu*
+    {{ t().temat }}
     <select name="temat" required [(ngModel)]="model.temat">
-      <option value="" disabled selected>-Proszę wybrać opcję-</option>
-      @for (t of tematy; track t.klucz) {
-        <option [value]="t.klucz">{{ t.etykieta }}</option>
+      <option value="" disabled selected>{{ t().wybierz }}</option>
+      @for (tm of tematy; track tm.klucz) {
+        <option [value]="tm.klucz">{{ t().tematy[tm.klucz] }}</option>
       }
     </select>
   </label>
 
   <label>
-    Treść wiadomości*
+    {{ t().tresc }}
     <textarea name="tresc" rows="6" required [(ngModel)]="model.tresc"></textarea>
   </label>
 
@@ -39,25 +42,27 @@
   <label class="form__check">
     <input type="checkbox" name="zgoda" required [(ngModel)]="model.zgoda" />
     <span>
-      Wyrażam zgodę na przetwarzanie moich danych osobowych w celach i zakresie zgodnymi z
-      realizacją odpowiedzi na zadane zapytanie, opisanej w Polityce prywatności. Wiem, że zgodę
-      tą mogę w każdej chwili wycofać.
+      {{ t().zgodaPrzed }}
+      <!-- klik w link nie może przełączać checkboxa, w którego etykiecie siedzi -->
+      <a [routerLink]="'/polityka-prywatnosci' | lnk" (click)="$event.stopPropagation()">{{
+        t().polityka
+      }}</a>{{ t().zgodaPo }}
     </span>
   </label>
 
-  <p class="form__note">Prosimy o wypełnienie pól oznaczonych *</p>
+  <p class="form__note">{{ t().wymagane }}</p>
 
   <button type="submit" class="btn btn--solid" [disabled]="f.invalid || wysylanie()">
-    {{ wysylanie() ? 'Wysyłanie…' : 'Wyślij' }}
+    {{ wysylanie() ? t().wysylanie : t().wyslij }}
   </button>
 
   @if (wyslano()) {
-    <p class="form__ok" role="status">Dziękujemy za wiadomość - odpowiemy najszybciej, jak to możliwe.</p>
+    <p class="form__ok" role="status">{{ t().ok }}</p>
   }
 
   @if (blad()) {
     <p class="form__error" role="alert">
-      Nie udało się wysłać wiadomości. Prosimy spróbować ponownie lub napisać na
+      {{ t().blad }}
       <a href="mailto:rejestracja&#64;amicare.pl">rejestracja&#64;amicare.pl</a>.
     </p>
   }

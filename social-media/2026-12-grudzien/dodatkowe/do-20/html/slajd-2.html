@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><title>Do 20:00 – 2</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+*{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+body{position:relative;color:#e9eff7;background:#0f1e3a}
+.grain{position:absolute;inset:0;z-index:9;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.photo{position:absolute;left:0;top:0;width:1080px;height:760px;background:url(../../../../../public/images/przychodnia/recepcja-detal.webp) no-repeat;background-size:1780px auto;background-position:-680px -180px;
+filter:saturate(.45) brightness(.7) contrast(1.08)}
+.shade{position:absolute;left:0;top:0;width:1080px;height:762px;background:
+linear-gradient(180deg,rgba(15,30,58,.35) 0%,rgba(15,30,58,0) 30%,rgba(15,30,58,.55) 72%,#0f1e3a 100%),
+radial-gradient(ellipse 80% 90% at 55% 40%,transparent 40%,rgba(11,23,46,.7) 100%),
+linear-gradient(90deg,rgba(29,63,120,.55),rgba(29,63,120,.2))}
+.count{position:absolute;top:88px;right:96px;font-size:31px;color:#9fcf8a;z-index:2}
+h2{position:absolute;left:96px;top:700px;width:820px;margin:0;font-size:53px;line-height:1.2;text-wrap:balance;color:#f5f7fa}
+h2 em{color:#9fcf8a;font-style:normal}
+.line{position:absolute;left:0;width:640px;top:1010px;height:1px;background:linear-gradient(90deg,rgba(159,207,138,.8),#9fcf8a 30%,rgba(87,179,58,.9) 80%,rgba(87,179,58,0))}
+.hours{position:absolute;left:96px;top:880px;display:flex;gap:96px}
+.hours div{font-size:34px;line-height:1.55;color:#c9d5e6}
+.hours b{display:block;font-size:38px;color:#f5f7fa}
+.reg{position:absolute;left:96px;top:1070px;font-size:34px;color:#c9d5e6}
+.reg span{display:block;font-size:55px;letter-spacing:.02em;margin-top:8px;
+background:linear-gradient(105deg,#a9bcd8 0%,#ffffff 40%,#c9d5e6 62%,#f5f7fa 80%,#8fa6c9 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.reg i{color:#9fcf8a;font-style:normal}
+</style></head><body>
+<div class="photo"></div><div class="shade"></div>
+<div class="count">2/2</div>
+<h2>Wizyta u&nbsp;specjalisty albo badanie, <em>kiedy skończysz pracę.</em></h2>
+<div class="hours">
+<div><b>Romanowska 55N</b>pon–pt 8:00–20:00</div>
+<div><b>Zgierska 249</b>pon–pt 8:00–16:00</div>
+</div>
+<div class="line"></div>
+<div class="reg"><i>Rejestracja</i><span>42 28 90 250</span></div>
+<div class="grain"></div>
+</body></html>

@@ -1,0 +1,89 @@
+<app-page-hero
+  title="Work with us"
+  lead="We are looking for investigators, Sponsors and CROs to run clinical trials together in Łódź and Jelenia Góra."
+/>
+
+<section class="section" aria-labelledby="oferta-h">
+  <div class="container grid grid--2">
+    <div>
+      <span class="eyebrow">For investigators</span>
+      <h2 id="oferta-h">Working together on clinical trials</h2>
+      <p>
+        We run trials in line with Good Clinical Practice guidelines (ICH GCP), Polish and
+        international law and the Sponsor’s requirements.
+      </p>
+      <h3 class="wspolpraca__subheading">What we offer:</h3>
+      <ul class="lista">
+        @for (o of oferta; track o) {
+          <li>{{ o }}</li>
+        }
+      </ul>
+      <p>
+        Our team holds GCP certification, and the site has passed two inspections by the US FDA - in
+        2023 and 2026 - both with a positive outcome. The FDA checks participant safety and how the
+        trial is conducted.
+      </p>
+    </div>
+    <div>
+      <span class="eyebrow">Infrastructure</span>
+      <h2>Equipment and facilities</h2>
+      <p>
+        We run trials at three sites: two in Łódź and one in Jelenia Góra. Each has consulting rooms
+        and diagnostic facilities.
+      </p>
+      <h3 class="wspolpraca__subheading">Diagnostic equipment available:</h3>
+      <ul class="lista">
+        @for (s of sprzet; track s) {
+          <li>{{ s }}</li>
+        }
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--cream">
+  <div class="container grid grid--2 block">
+    <figure class="about-media">
+      <img
+        class="about-media__main"
+        src="images/przychodnia/sala-zabiegowa.webp"
+        alt="Procedure room at AmiCare Medical Centre"
+        loading="lazy"
+        width="1800"
+        height="1200"
+      />
+      <img
+        class="about-media__accent"
+        src="images/przychodnia/sprzet-endoskopowy.webp"
+        alt="AmiCare endoscopy equipment"
+        loading="lazy"
+        width="1400"
+        height="1867"
+      />
+      <figcaption class="mono">Research infrastructure - AmiCare</figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow">Working environment</span>
+      <h2>What we take care of</h2>
+      <p>
+        A dedicated coordinator handles patient recruitment, the visit schedule, documentation and
+        contact with the Sponsor. The investigator looks after the patient.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" aria-labelledby="join-h">
+  <div class="container join">
+    <span class="eyebrow">Get in touch</span>
+    <h2 id="join-h">Let’s talk about working together</h2>
+    <p>
+      Call or write to us - we will tell you which trials start in the coming months and at which
+      site we are looking for an investigator.
+    </p>
+    <div class="join__actions">
+      <a href="tel:+48426394944" class="btn btn--light">tel: +48 42 639 49 44</a>
+      <a href="mailto:rejestracja@amicare.pl" class="btn btn--light">Send an email</a>
+    </div>
+  </div>
+</section>

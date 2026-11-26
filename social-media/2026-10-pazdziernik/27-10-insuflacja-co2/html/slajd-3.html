@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>Insuflacja CO2 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+:root{--por:#f5f7fa;--ice:#e9eff7;--pale:#c9d5e6;--cob:#1d3f78;--steel:#3d5c94;--deep:#13284d;--night:#0f1e3a;--green:#57b33a;--green2:#3e8424;--sage:#9fcf8a;--text:#1a2333;--text2:#4a566b;--line:#8ea3c4}
+*{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden}
+body{position:relative;color:var(--deep);-webkit-font-smoothing:antialiased}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.15;mix-blend-mode:multiply;
+ background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .08 0 0 0 0 .12 0 0 0 0 .2 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.count{position:absolute;left:96px;top:96px;font-size:29px;letter-spacing:.08em;color:var(--steel)}
+.lab{margin:0 0 26px;font-size:27px;letter-spacing:.14em;text-transform:uppercase;color:var(--green2)}
+.acc{color:var(--green2)}
+
+body{color:var(--por);background:radial-gradient(110% 80% at 15% 0%,#1d3f78 0%,#13284d 50%,#0f1e3a 100%)}
+.grain{opacity:.12;mix-blend-mode:screen;
+ background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .82 0 0 0 0 .88 0 0 0 0 1 0 0 0 .4 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.count{color:var(--pale)}
+.metal{position:absolute;left:0;right:0;top:250px;height:430px;overflow:hidden;
+ background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,rgba(0,0,0,.03) 1px 3px,rgba(255,255,255,.03) 3px 4px),
+ linear-gradient(100deg,#9fb2cf 0%,#dfe7f2 28%,#b3c3da 46%,#eef3f9 62%,#a7b9d3 82%,#ccd8e8 100%);
+ box-shadow:0 40px 80px rgba(5,12,28,.4)}
+.metal::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 30%,rgba(0,0,0,0) 70%,rgba(15,30,58,.25))}
+.co2{position:absolute;left:84px;top:262px;z-index:2;font-size:310px;line-height:1;letter-spacing:-.03em;color:#13284d;opacity:.9}
+.co2 sub{font-size:.34em;vertical-align:baseline;position:relative;top:.06em;margin-left:.04em}
+sub.s{font-size:.6em;vertical-align:baseline;position:relative;top:.2em}
+.txt{position:absolute;left:96px;right:120px;top:786px}
+.lab{color:var(--sage)}
+h2{margin:0;font-size:55px;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+p.body{margin:30px 0 0;font-size:35px;line-height:1.5;color:var(--pale);max-width:800px;text-wrap:pretty}
+.place{position:absolute;left:96px;bottom:100px;font-size:29px;letter-spacing:.02em;color:var(--line)}
+</style></head><body>
+
+<div class="count">3/3</div>
+<div class="metal"></div>
+<div class="co2">CO<sub>2</sub></div>
+<div class="txt">
+ <p class="lab">Dlaczego dwutlenek węgla</p>
+ <h2>Używamy CO<sub class="s">2</sub> zamiast powietrza.</h2>
+ <p class="body">Dwutlenek węgla wchłania się szybciej, więc po badaniu jest mniej wzdęć i&nbsp;dyskomfortu.</p>
+</div>
+<div class="place">Gastroskopia i&nbsp;kolonoskopia, Romanowska 55N w&nbsp;Łodzi</div>
+<div class="grain"></div>
+</body></html>

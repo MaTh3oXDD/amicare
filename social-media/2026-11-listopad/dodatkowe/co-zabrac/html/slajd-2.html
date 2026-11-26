@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+*{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+body{color:#1a2333;position:relative;
+background:radial-gradient(ellipse at 5% 0%,rgba(233,239,247,.6),transparent 55%),radial-gradient(ellipse at 100% 100%,rgba(19,40,77,.38),transparent 65%),repeating-linear-gradient(0deg,rgba(19,40,77,.05) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(19,40,77,.045) 0 1px,transparent 1px 4px),#b3c2d8}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.45;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .14 0 0 0 0 .19 0 0 0 0 .28 0 0 0 .45 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.sheetwrap{position:absolute;left:150px;top:200px;width:780px;height:920px;transform:rotate(-1.6deg);filter:drop-shadow(34px 46px 38px rgba(15,30,58,.28)) drop-shadow(4px 6px 6px rgba(15,30,58,.12))}
+.sheet{position:absolute;inset:0;background:radial-gradient(ellipse at 10% 0%,#ffffff,transparent 70%),#f5f7fa;
+clip-path:polygon(0.2% 0.25%,15% 0.1%,33% 0.3%,51% 0.05%,69% 0.25%,85% 0.1%,99.8% 0.2%,99.9% 20%,99.7% 41%,99.9% 62%,99.75% 81%,99.85% 99.8%,80% 99.9%,61% 99.7%,42% 99.9%,23% 99.75%,0.15% 99.85%,0.05% 78%,0.25% 57%,0.1% 36%,0.2% 17%)}
+.sheet::after{content:"";position:absolute;inset:0;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .40 0 0 0 0 .47 0 0 0 0 .58 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E")}
+.in{position:absolute;inset:96px 84px 80px 90px}
+.kicker{font-size:34px;color:#3e8424;margin:0 0 14px}
+h2{font-size:64px;line-height:1.05;margin:0 0 54px;color:#1d3f78}
+ol{margin:0;padding:0;list-style:none}
+li{display:flex;gap:30px;padding:30px 0;border-top:1px solid rgba(61,92,148,.3)}
+li i{font-size:35px;color:#57b33a;width:44px;flex:none;padding-top:6px}
+li b{display:block;font-size:46px;line-height:1.2;color:#1a2333}
+li span{display:block;font-size:31px;line-height:1.4;color:#3d5c94;margin-top:10px;letter-spacing:.01em}
+.count{position:absolute;right:96px;bottom:86px;font-size:31px;color:#13284d}
+</style></head><body>
+<div class="sheetwrap"><div class="sheet"></div>
+<div class="in">
+<h2>Zabierz ze sobą</h2>
+<ol>
+<li><i>i.</i><div><b>Dokument tożsamości</b><span>dowód osobisty lub paszport</span></div></li>
+<li><i>ii.</i><div><b>Skierowanie</b></div></li>
+<li><i>iii.</i><div><b>Zalecane wyniki</b><span>EKG, morfologia, jonogram</span></div></li>
+<li><i>iv.</i><div><b>Listę przyjmowanych leków</b></div></li>
+</ol>
+</div></div>
+<div class="count">2/2</div>
+<div class="grain"></div>
+</body></html>

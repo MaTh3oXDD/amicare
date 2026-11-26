@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;overflow:hidden;margin:0}
+body{font-family:"Source Serif 4",serif;color:#1a2333;background:#ffffff;position:relative}
+.strip{position:absolute;top:0;right:0;width:96px;height:1350px;background:url(../../../public/images/przychodnia/sprzet-endoskopowy.webp) 45% center/cover}
+.strip::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(29,63,120,0),rgba(29,63,120,.45))}
+/* skala: 0 dni = 1120px, 30 dni = 200px, 30.667px/dzień */
+.rule{position:absolute;left:210px;top:200px;width:2px;height:920px;background:#1d3f78}
+.ticks{position:absolute;left:190px;top:200px;width:22px;height:922px;background:repeating-linear-gradient(to bottom,#3d5c94 0 1.5px,transparent 1.5px 30.667px)}
+.mk{position:absolute;left:0;width:1080px}
+.mk .n{position:absolute;right:910px;transform:translateY(-52%);font-variation-settings:"opsz" 60;font-weight:600;font-size:64px;color:#1d3f78;letter-spacing:-.02em;line-height:1}
+.mk .dot{position:absolute;left:199px;top:-12px;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #57b33a;box-sizing:border-box}
+.mk .line{position:absolute;left:226px;top:0;width:36px;height:1.5px;background:#57b33a}
+.mk .tx{position:absolute;left:280px;top:-22px;width:640px;font-size:28px;line-height:1.38;font-variation-settings:"opsz" 12}
+.mk .tx b{display:block;font-size:30px;font-weight:600;color:#1d3f78;font-variation-settings:"opsz" 24;margin-bottom:2px}
+.mk .tx i{color:#4a566b}
+.unit{position:absolute;left:64px;top:128px;font-size:26px;font-style:italic;color:#4a566b;font-variation-settings:"opsz" 12}
+h1{position:absolute;left:280px;top:420px;width:640px;margin:0;font-variation-settings:"opsz" 60;font-weight:400;font-size:84px;line-height:1;letter-spacing:-.025em;color:#1a2333;text-wrap:balance}
+h1 em{font-weight:300;color:#3d5c94}
+.foot{position:absolute;left:64px;bottom:52px;width:880px;display:flex;align-items:center;gap:20px;font-size:26px;color:#4a566b;font-variation-settings:"opsz" 12}
+.foot img{width:48px}
+</style></head><body>
+<div class="strip"></div>
+<div class="unit">dni do badania</div>
+<div class="rule"></div><div class="ticks"></div>
+<h1>Gastroskopia <em>w&nbsp;kalendarzu</em></h1>
+<div class="mk" style="top:200px"><span class="n">30</span><span class="line"></span><span class="dot"></span><div class="tx"><b>Antybiotyk</b>Jeśli brałeś antybiotyk w&nbsp;ciągu 30 dni przed badaniem, przesuń termin.</div></div>
+<div class="mk" style="top:691px"><span class="n">14</span><span class="line"></span><span class="dot"></span><div class="tx"><b>Leki na nadkwasotę</b>Odstaw leki zmniejszające wydzielanie kwasu <i>(np. Controloc, Emanera, Polprazol, Dexilant)</i>.</div></div>
+<div class="mk" style="top:905px"><span class="n">7</span><span class="line"></span><span class="dot"></span><div class="tx"><b>Dieta i&nbsp;krzepliwość</b>Dieta lekkostrawna. Leki zmniejszające krzepliwość omów z&nbsp;lekarzem kierującym.</div></div>
+<div class="mk" style="top:1120px"><span class="n">0</span><span class="line"></span><span class="dot" style="background:#57b33a"></span><div class="tx"><b>Dzień badania</b>Dokument tożsamości i&nbsp;skierowanie. Protezy zębowe zdejmuje się przed badaniem.</div></div>
+<div class="foot"><img src="../../../public/images/logo.webp" alt="">Romanowska 55N, Łódź. Rejestracja 42 28 90 250</div>
+</body></html>

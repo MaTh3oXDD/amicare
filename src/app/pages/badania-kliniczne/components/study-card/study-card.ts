@@ -1,43 +1,43 @@
-import { Component, input } from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Study } from '../../models/study';
+import { Jezyki } from '../../../../i18n/lang';
 
 @Component({
   selector: 'app-study-card',
   imports: [RouterLink],
   template: `
     @if (study().slug; as slug) {
-      <a class="study study--link" [routerLink]="['/badania-kliniczne', slug]">
-        <img
-          [src]="study().obraz"
-          [alt]="'Badanie kliniczne: ' + study().jednostka"
-          loading="lazy"
-        />
+      <a
+        class="study study--link"
+        [routerLink]="[en() ? '/en/clinical-trials' : '/badania-kliniczne', slug]"
+      >
+        <img [src]="study().obraz" [alt]="alt()" loading="lazy" />
         <div class="study__body">
           <span class="study__tag">{{ study().dziedzina }} · {{ study().miasto }}</span>
           <h3>{{ study().jednostka }}</h3>
           @if (study().lead) {
             <p class="study__lead">{{ study().lead }}</p>
           }
-          <span class="study__status mono">Rekrutacja otwarta</span>
-          <span class="study__cta">Sprawdź kryteria →</span>
+          <span class="study__status mono">{{ en() ? 'Recruiting' : 'Rekrutacja otwarta' }}</span>
+          <span class="study__cta">{{ en() ? 'Check the criteria →' : 'Sprawdź kryteria →' }}</span>
         </div>
       </a>
     } @else {
       <article class="study">
-        <img
-          [src]="study().obraz"
-          [alt]="'Badanie kliniczne: ' + study().jednostka"
-          loading="lazy"
-        />
+        <img [src]="study().obraz" [alt]="alt()" loading="lazy" />
         <div class="study__body">
           <span class="study__tag">{{ study().dziedzina }} · {{ study().miasto }}</span>
           <h3>{{ study().jednostka }}</h3>
           <p class="study__lead">
-            Kryteria kwalifikacji do tego badania przekazujemy telefonicznie.
+            {{
+              en()
+                ? 'We give the eligibility criteria for this trial by phone.'
+                : 'Kryteria kwalifikacji do tego badania przekazujemy telefonicznie.'
+            }}
           </p>
           <a class="study__cta study__cta--tel" href="tel:+48786086331">
-            Zadzwoń i zapytaj →
+            {{ en() ? 'Call and ask →' : 'Zadzwoń i zapytaj →' }}
           </a>
         </div>
       </article>
@@ -166,4 +166,9 @@ import { Study } from '../../models/study';
 })
 export class StudyCard {
   readonly study = input.required<Study>();
+  private readonly jezyki = inject(Jezyki);
+  protected readonly en = computed(() => this.jezyki.jezyk() === 'en');
+  protected readonly alt = computed(
+    () => (this.en() ? 'Clinical trial: ' : 'Badanie kliniczne: ') + this.study().jednostka,
+  );
 }

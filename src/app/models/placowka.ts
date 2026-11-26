@@ -33,7 +33,7 @@ export const PLACOWKI: Placowka[] = [
     uwaga: '(Przed wizytą prosimy o kontakt telefoniczny)',
     telefon: '+48 42 28 90 250',
     email: 'rejestracja@amicare.pl',
-    opis: 'Jesteśmy Centrum Medycznym tworzonym przez wykwalifikowanych i pełnych pasji lekarzy, koordynatorów badań klinicznych i pielęgniarki.',
+    opis: 'Główna placówka AmiCare: pracownia endoskopii z torem wizyjnym Fujifilm, salą wybudzeniową i diatermią, do tego gabinety specjalistyczne i ośrodek badań klinicznych. Otwarte do 20:00.',
     zakres: [
       { nazwa: 'Kolonoskopia', link: '/pracownia-endoskopii/kolonoskopia' },
       { nazwa: 'Gastroskopia', link: '/pracownia-endoskopii/gastroskopia' },
@@ -81,7 +81,7 @@ export const PLACOWKI: Placowka[] = [
     godziny: 'Pon-Pt: 08.00-16.00',
     telefon: '+48 42 28 90 250',
     email: 'rejestracja@amicare.pl',
-    opis: 'Jesteśmy Centrum Medycznym tworzonym przez wykwalifikowanych i pełnych pasji lekarzy, koordynatorów badań klinicznych i pielęgniarki.',
+    opis: 'Przychodnia konsultacyjna: gastroenterolog, hepatolog, kardiolog, reumatolog, internista, psycholog i dietetyk. Badania endoskopowe wykonujemy przy Romanowskiej.',
     zakres: [
       { nazwa: 'Gastroenterolog', link: '/konsultacje-specjalistyczne/gastroenterologia' },
       { nazwa: 'Reumatolog', link: '/konsultacje-specjalistyczne/reumatologia' },
@@ -105,7 +105,7 @@ export const PLACOWKI: Placowka[] = [
     uwaga: 'Kontakt w sprawie badań klinicznych',
     telefon: '+48 786 086 331',
     email: 'office@amicare.pl',
-    opis: 'Jesteśmy Ośrodkiem tworzonym przez wykwalifikowanych i pełnych pasji lekarzy, koordynatorów badań klinicznych i pielęgniarki. Obecnie prowadzone badania kliniczne w Jeleniej Górze obejmują gastroenterologię.',
+    opis: 'Ośrodek badań klinicznych. Prowadzimy tu badania gastroenterologiczne - wrzodziejące zapalenie jelita grubego i chorobę Leśniowskiego-Crohna. Kontakt w sprawie udziału: 786 086 331.',
     zakres: [{ nazwa: 'Badania kliniczne - Jelenia Góra', link: '/badania-kliniczne' }],
   },
 ];

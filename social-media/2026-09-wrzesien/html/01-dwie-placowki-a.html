@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;background:#1d3f78;color:#fff;position:relative}
+.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+.fade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(29,63,120,0) 24%,rgba(29,63,120,.72) 42%,#1d3f78 56%,#1d3f78 100%)}
+.logo{position:absolute;top:48px;left:48px;background:rgba(255,255,255,.92);border-radius:18px;padding:12px;width:72px;height:72px}
+.logo img{width:72px;height:72px;display:block}
+.text{position:absolute;left:0;right:0;bottom:70px;text-align:center;padding:0 72px}
+h1{font-variation-settings:'opsz' 60;font-weight:400;font-size:92px;line-height:1.02;letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+h1 em{font-style:italic;font-weight:300}
+.lead{font-variation-settings:'opsz' 12;font-size:28px;color:#dee5ee;margin:0 0 58px}
+.places{display:flex;justify-content:center;gap:0}
+.place{width:410px;padding:0 30px}
+.place+.place{border-left:1px solid rgba(255,255,255,.28)}
+.street{font-variation-settings:'opsz' 36;font-weight:600;font-size:40px;margin:0 0 6px}
+.city{font-size:26px;color:#dee5ee;margin:0 0 18px}
+.hours{font-style:italic;font-size:30px;margin:0 0 8px}
+.what{font-variation-settings:'opsz' 10;font-size:26px;color:#c8d4e6;line-height:1.35;margin:0;text-wrap:balance}
+.reg{margin-top:54px;font-variation-settings:'opsz' 12;font-size:27px;color:#dee5ee}
+.reg b{color:#fff;font-weight:600;letter-spacing:.01em}
+</style></head><body>
+<img class="photo" src="../../../public/images/o-nas/budynek.webp" alt="">
+<div class="fade"></div>
+<div class="logo"><img src="../../../public/images/logo.webp" alt="AmiCare"></div>
+<div class="text">
+  <h1>Dwie przychodnie AmiCare <em>w&nbsp;Łodzi</em></h1>
+  <p class="lead">Jedna rejestracja, dwa adresy do wyboru.</p>
+  <div class="places">
+    <div class="place">
+      <p class="street">Romanowska 55N</p>
+      <p class="city">91-174 Łódź</p>
+      <p class="hours">pon–pt 8:00–20:00</p>
+      <p class="what">gastroskopia, kolonoskopia i&nbsp;specjaliści</p>
+    </div>
+    <div class="place">
+      <p class="street">Zgierska 249</p>
+      <p class="city">91-495 Łódź</p>
+      <p class="hours">pon–pt 8:00–16:00</p>
+      <p class="what">konsultacje specjalistyczne</p>
+    </div>
+  </div>
+  <p class="reg">Rejestracja <b>42 28 90 250</b>, rejestracja@amicare.pl</p>
+</div>
+</body></html>

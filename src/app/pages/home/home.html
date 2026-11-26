@@ -1,20 +1,55 @@
 <section class="hero" aria-label="AmiCare Centrum Medyczne">
-  <div class="hero__photo" aria-hidden="true"></div>
+  <!-- Element LCP. Jako <img> w prerenderowanym HTML startuje razem z dokumentem;
+       jako background-image w CSS czekal na pobranie arkusza. -->
+  <img
+    class="hero__photo"
+    src="images/przychodnia/wejscie-parking-1200.webp"
+    srcset="
+      images/przychodnia/wejscie-parking-800.webp   800w,
+      images/przychodnia/wejscie-parking-1200.webp 1200w
+    "
+    sizes="100vw"
+    width="1200"
+    height="801"
+    alt=""
+    aria-hidden="true"
+    fetchpriority="high"
+  />
+  <!-- Jeden zapetlony klip: badanie stetoskopem. Dokłada sie nad zdjecie dopiero po
+       pobraniu, wiec nie konkuruje z LCP, i nie startuje przy ograniczonym ruchu
+       ani na waskich ekranach - patrz home.ts. -->
+  @if (wideoTla()) {
+    <video
+      #wideo
+      class="hero__wideo"
+      [class.hero__wideo--widoczne]="wideoGra()"
+      src="videos/wizyta-u-lekarza.mp4"
+      autoplay
+      [muted]="true"
+      loop
+      playsinline
+      preload="auto"
+      aria-hidden="true"
+      tabindex="-1"
+      (loadeddata)="gotoweDoGrania($event)"
+      (canplay)="gotoweDoGrania($event)"
+      (playing)="wideoGra.set(true)"
+    ></video>
+  }
+  <div class="hero__maska" aria-hidden="true"></div>
   <div class="container hero__inner">
     <div class="hero__card">
       <span class="eyebrow">Kolonoskopia, gastroskopia i prywatne konsultacje specjalistyczne</span>
       <h1>AmiCare Centrum Medyczne<br />w Łodzi</h1>
       <p class="hero__lead">
-        AmiCare to nowoczesne centrum medyczne w Łodzi, specjalizujące się w diagnostyce
-        gastroenterologicznej oraz prywatnych konsultacjach lekarskich. W naszej pracowni
-        endoskopii wykonujemy gastroskopię, kolonoskopię oraz badania łączone - również w
-        analgosedacji i znieczuleniu ogólnym.
+        Centrum medyczne w Łodzi. Zajmujemy się diagnostyką gastroenterologiczną i prywatnymi
+        konsultacjami. W pracowni endoskopii wykonujemy gastroskopię, kolonoskopię i badania
+        łączone - w znieczuleniu miejscowym, w analgosedacji albo w znieczuleniu ogólnym.
       </p>
       <p class="hero__lead">
-        Zapewniamy krótkie terminy, opiekę doświadczonego zespołu lekarzy, pielęgniarek oraz
-        zespołu anestezjologicznego. Do Państwa dyspozycji jest też zespół rejestracji.
+        Badanie i konsultację umówisz telefonicznie w rejestracji. Przy endoskopii w sedacji
+        zostajesz pod opieką personelu na sali wybudzeniowej, a opis dostajesz od razu po badaniu.
       </p>
-      <p class="hero__lead">Umów badanie endoskopowe lub konsultację specjalistyczną w Łodzi.</p>
       <div class="hero__actions">
         <a routerLink="/kontakt" class="btn btn--solid">Umów wizytę</a>
         <a href="tel:+48422890250" class="btn btn--ghost hero__tel mono">Zadzwoń do nas</a>
@@ -32,7 +67,7 @@
         <span class="path__photo">
           <img
             src="images/przychodnia/recepcja-lada.webp"
-            alt=""
+            alt="Recepcja AmiCare Centrum Medyczne w Łodzi przy ul. Romanowskiej 55N"
             loading="lazy"
             width="640"
             height="420"
@@ -50,7 +85,7 @@
         <span class="path__photo">
           <img
             src="images/przychodnia/sprzet-endoskopowy.webp"
-            alt=""
+            alt="Sprzęt endoskopowy Fujifilm w pracowni endoskopii AmiCare w Łodzi"
             loading="lazy"
             width="640"
             height="420"
@@ -80,7 +115,7 @@
 </section>
 <section class="tri" aria-label="Lista placówek">
   @for (p of placowki; track p.slug; let i = $index) {
-    <a class="tri__panel" [routerLink]="['/placowki', p.slug]">
+    <article class="tri__panel">
       <span
         class="tri__photo"
         aria-hidden="true"
@@ -98,12 +133,15 @@
         }
         @if (p.godziny) {
           <span class="mono tri__hours">{{ p.godziny }}</span>
-        } @else {
-          <span class="mono tri__hours">{{ p.telefon }}</span>
         }
+        <!-- Telefon leży nad warstwą linku panelu, więc z telefonu dzwoni się
+             jednym dotknięciem, a kliknięcie obok prowadzi na stronę placówki. -->
+        <a class="mono tri__tel" href="tel:{{ p.telefon.split(' ').join('') }}">
+          {{ p.telefon }}
+        </a>
       </div>
-      <span class="tri__cta mono">Poznaj placówkę →</span>
-    </a>
+      <a class="tri__cta mono" [routerLink]="['/placowki', p.slug]">Poznaj placówkę →</a>
+    </article>
   }
 </section>
 
@@ -113,15 +151,15 @@
   <div class="container grid grid--2 about">
     <div>
       <span class="eyebrow">O nas</span>
-      <h2 id="onas-h">Nowoczesny ośrodek badań klinicznych</h2>
+      <h2 id="onas-h">Ośrodek badań klinicznych z inspekcjami FDA</h2>
       <p>
-        AmiCare Centrum Medyczne to nowoczesny ośrodek mający swoje siedziby w Łodzi oraz w
-        Jeleniej Górze. Zajmujemy się głównie badaniami klinicznymi, lecz stale rozszerzamy swoją
-        ofertę, aby każdy pacjent mógł poczuć się jak najlepiej zaopiekowany.
+        Badania kliniczne prowadzimy w Łodzi i Jeleniej Górze, a obok nich rozwijamy przychodnie
+        specjalistyczne i pracownię endoskopii.
       </p>
       <p>
-        Jesteśmy Ośrodkiem tworzonym przez wykwalifikowanych i pełnych pasji lekarzy,
-        koordynatorów badań klinicznych i pielęgniarki.
+        Ośrodek przeszedł dwie inspekcje amerykańskiej FDA - w 2023 i 2026 roku - obie zakończone
+        wynikiem pozytywnym. FDA sprawdza wtedy, jak prowadzimy badanie, przede wszystkim
+        bezpieczeństwo i prawa uczestników.
       </p>
       <a routerLink="/o-nas" class="btn btn--ghost">Zobacz więcej</a>
     </div>
@@ -165,8 +203,8 @@
     <span class="eyebrow">Badania kliniczne</span>
     <h2 id="badania-h">Obecnie prowadzone badania kliniczne i&nbsp;ankiety kwalifikujące</h2>
     <p>
-      Tutaj znajdziecie Państwo informacje o obecnie prowadzonych badaniach klinicznych oraz
-      możliwość wypełnienia ankiety kwalifikującej do badań.
+      Sprawdź listę jednostek chorobowych, dla których szukamy uczestników, i wypełnij ankietę
+      kwalifikującą.
     </p>
     <a routerLink="/badania-kliniczne" class="btn btn--light">Zobacz więcej</a>
   </div>

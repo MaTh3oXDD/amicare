@@ -1,27 +1,63 @@
-import { Component, input } from '@angular/core';
+import { Component, computed, inject, input } from '@angular/core';
+import { NgTemplateOutlet } from '@angular/common';
+import { RouterLink } from '@angular/router';
 import { Doctor } from '../../models/doctor';
+import { Jezyki } from '../../i18n/lang';
+import { nazwaEn } from '../../i18n/zespol.en';
 
 @Component({
   selector: 'app-doctor-card',
+  imports: [NgTemplateOutlet, RouterLink],
   template: `
-    <article class="card">
-      @if (doctor().photo) {
-        <img class="card__photo" [src]="doctor().photo" [alt]="doctor().name" loading="lazy" />
-      } @else {
-        <div class="card__photo card__photo--empty" aria-hidden="true">
-          <span>{{ initials() }}</span>
-        </div>
-      }
-      <div class="card__body">
-        <h3>{{ doctor().name }}</h3>
-        <p class="card__title">{{ doctor().title }}</p>
-        @if (doctor().bio) {
-          <p class="card__bio">{{ doctor().bio }}</p>
+    @if (link()) {
+      <a class="card-link" [routerLink]="link()">
+        <ng-container *ngTemplateOutlet="tresc" />
+      </a>
+    } @else {
+      <ng-container *ngTemplateOutlet="tresc" />
+    }
+
+    <ng-template #tresc>
+      <article class="card">
+        @if (doctor().photo) {
+          <img class="card__photo" [src]="doctor().photo" [alt]="nazwa()" loading="lazy" />
+        } @else {
+          <div class="card__photo card__photo--empty" aria-hidden="true">
+            <span>{{ initials() }}</span>
+          </div>
         }
-      </div>
-    </article>
+        <div class="card__body">
+          <h3>{{ nazwa() }}</h3>
+          <p class="card__title">{{ doctor().title }}</p>
+          @if (doctor().tylkoBadaniaKliniczne) {
+            <p class="card__trials mono">
+              {{ en() ? 'Clinical trials only' : 'Tylko badania kliniczne' }}
+            </p>
+          }
+          @if (doctor().bio) {
+            <p class="card__bio">{{ doctor().bio }}</p>
+          }
+        </div>
+      </article>
+    </ng-template>
   `,
   styles: `
+    .card-link {
+      display: block;
+      height: 100%;
+      color: inherit;
+      text-decoration: none;
+
+      &:hover .card,
+      &:focus-visible .card {
+        border-color: var(--c-gold);
+      }
+
+      &:hover h3 {
+        color: var(--c-teal);
+      }
+    }
+
     .card {
       background: #fff;
       border: 1px solid var(--c-line);
@@ -68,6 +104,17 @@ import { Doctor } from '../../models/doctor';
       margin-bottom: 0.7em;
     }
 
+    .card__trials {
+      display: inline-block;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--c-ink-soft);
+      border: 1px solid var(--c-line);
+      padding: 0.25em 0.6em;
+      margin-bottom: 0.8em;
+    }
+
     .card__bio {
       font-size: 0.9rem;
       margin: 0;
@@ -76,6 +123,14 @@ import { Doctor } from '../../models/doctor';
 })
 export class DoctorCard {
   readonly doctor = input.required<Doctor>();
+  /** Gdy ustawione, cały kafelek prowadzi pod ten adres (profil w zespole). */
+  readonly link = input<string | undefined>(undefined);
+  private readonly jezyki = inject(Jezyki);
+  protected readonly en = computed(() => this.jezyki.jezyk() === 'en');
+  /** Po angielsku polskie tytuły (lek., dr n. med.) zamieniamy na MD, PhD. */
+  protected readonly nazwa = computed(() =>
+    this.en() ? nazwaEn(this.doctor().name) : this.doctor().name,
+  );
 
   initials(): string {
     return this.doctor()

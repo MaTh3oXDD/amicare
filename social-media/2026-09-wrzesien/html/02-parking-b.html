@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;color:#1a2333;position:relative;background:#fbfcfd}
+h1{position:absolute;top:84px;left:80px;right:80px;margin:0;font-variation-settings:'opsz' 60;font-weight:400;font-size:74px;line-height:1.04;letter-spacing:-.02em;color:#1d3f78;text-wrap:balance}
+h1 em{font-style:italic;font-weight:300}
+svg{position:absolute;top:0;left:0}
+.sub{position:absolute;top:196px;left:80px;right:80px;margin:0;font-variation-settings:'opsz' 14;font-size:28px;color:#4a566b}
+.lbl{font-family:'Source Serif 4',serif}
+.circle{position:absolute;left:640px;top:520px;width:250px;height:250px;border-radius:50%;overflow:hidden;border:6px solid #fff;box-shadow:0 0 0 1px #dee5ee}
+.circle img{width:100%;height:100%;object-fit:cover;object-position:78% 60%}
+.note{position:absolute;left:80px;right:80px;bottom:150px;margin:0;font-variation-settings:'opsz' 12;font-size:28px;line-height:1.42;color:#4a566b;text-wrap:pretty;max-width:760px}
+.note b{color:#1a2333;font-weight:600}
+.foot{position:absolute;left:80px;right:80px;bottom:72px;display:flex;justify-content:space-between;align-items:center}
+.foot p{margin:0;font-size:26px;color:#4a566b}
+.foot img{width:60px;height:60px}
+</style></head><body>
+<h1>Bezpłatny parking <em>dla pacjentów</em></h1>
+<p class="sub">Przy przychodni AmiCare, ul. Romanowska 55N, 91-174 Łódź</p>
+<svg width="1080" height="1350" viewBox="0 0 1080 1350">
+  <path d="M150 400 C 150 560, 300 640, 420 660 S 560 780, 560 920" fill="none" stroke="#1d3f78" stroke-width="2"/>
+  <path d="M110 400 L 110 400" />
+  <line x1="80" y1="400" x2="300" y2="400" stroke="#1d3f78" stroke-width="1" stroke-dasharray="3 7" opacity=".5"/>
+  <circle cx="150" cy="400" r="12" fill="#57b33a"/>
+  <circle cx="420" cy="660" r="12" fill="#57b33a"/>
+  <circle cx="560" cy="920" r="16" fill="#fff" stroke="#57b33a" stroke-width="3"/>
+  <circle cx="560" cy="920" r="7" fill="#3e8424"/>
+  <text class="lbl" x="330" y="410" font-size="30" font-style="italic" fill="#4a566b">ul. Romanowska</text>
+  <text class="lbl" x="170" y="712" font-size="34" font-weight="600" fill="#1a2333">parking</text>
+  <text class="lbl" x="170" y="750" font-size="26" fill="#4a566b">bezpłatny, przy placówce</text>
+  <text class="lbl" x="600" y="912" font-size="34" font-weight="600" fill="#1a2333">wejście</text>
+  <text class="lbl" x="600" y="950" font-size="26" fill="#4a566b">Romanowska 55N</text>
+</svg>
+<div class="circle"><img src="../../../public/images/przychodnia/wejscie-parking.webp" alt=""></div>
+<p class="note">Po badaniu w&nbsp;sedacji <b>nie wolno tego dnia prowadzić samochodu</b>. Zaplanuj, kto Cię odbierze.</p>
+<div class="foot"><p>Rejestracja 42 28 90 250</p><img src="../../../public/images/logo.webp" alt="AmiCare"></div>
+</body></html>

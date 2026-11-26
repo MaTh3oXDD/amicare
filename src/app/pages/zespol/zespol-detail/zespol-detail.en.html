@@ -1,0 +1,116 @@
+@if (osoba(); as d) {
+  <article class="doctor-detail">
+    <!-- Content section -->
+    <section class="doctor-detail__content">
+      <div class="container">
+        <!-- Header with name and specialty -->
+        <header class="doctor-detail__header">
+          <div class="doctor-detail__badge">{{ d.titleProfil ?? d.title }}</div>
+          <h1 class="doctor-detail__name">{{ nazwa() }}</h1>
+          @if (d.tylkoBadaniaKliniczne) {
+            <p class="doctor-detail__trials-tag mono">Clinical trials only</p>
+          }
+        </header>
+
+        <div class="doctor-detail__grid">
+          <!-- Main content -->
+          <div class="doctor-detail__main">
+            @if (tresc(); as c) {
+              <section class="doctor-detail__bio" aria-labelledby="about-h">
+                <h2 id="about-h" class="visually-hidden">About the doctor</h2>
+                <div class="doctor-detail__text">
+                  @for (line of c.narrative; track $index) {
+                    @if (naglowek(line)) {
+                      <h3 class="doctor-detail__subheading">{{ line }}</h3>
+                    } @else {
+                      <p>{{ line }}</p>
+                    }
+                  }
+                </div>
+              </section>
+
+              @if (c.priceRows.length > 0) {
+                <section class="doctor-detail__pricing" aria-labelledby="pricing-h">
+                  <h2 id="pricing-h" class="doctor-detail__section-title">Prices</h2>
+                  <div class="cennik-scroll">
+                    <table class="cennik">
+                      <tbody>
+                        @for (row of c.priceRows; track row.label) {
+                          <tr>
+                            <td>{{ row.label }}</td>
+                            <td>{{ row.price }}</td>
+                          </tr>
+                        }
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+              }
+            }
+          </div>
+
+          <!-- Sidebar: photo + contact -->
+          <aside class="doctor-detail__sidebar">
+            @if (d.photo) {
+              <div class="doctor-detail__photo-frame">
+                <img
+                  [src]="d.photo"
+                  [alt]="nazwa()"
+                  width="380"
+                  height="507"
+                  loading="lazy"
+                  class="doctor-detail__photo"
+                />
+              </div>
+            }
+
+            <div class="doctor-detail__contact-card">
+              @if (d.tylkoBadaniaKliniczne) {
+                <h2 class="doctor-detail__section-title">Clinical trials</h2>
+                <p class="doctor-detail__trials-note">
+                  Sees clinical trial participants only - no private appointments.
+                </p>
+                <a [routerLink]="['/en/clinical-trials']" class="btn btn--solid">
+                  See clinical trials
+                </a>
+              } @else {
+                <h2 class="doctor-detail__section-title">Book a visit</h2>
+                <div class="doctor-detail__contact-item">
+                  <span class="label">Phone</span>
+                  <a href="tel:+48422890250" class="contact-link">+48 42 28 90 250</a>
+                </div>
+                <div class="doctor-detail__contact-item">
+                  <span class="label">Email</span>
+                  <a href="mailto:rejestracja@amicare.pl" class="contact-link"
+                    >rejestracja@amicare.pl</a
+                  >
+                </div>
+                <a href="tel:+48422890250" class="btn btn--solid">Call now</a>
+              }
+              @if (znanyLekarzSlug(); as zlSlug) {
+                <a
+                  id="zl-url"
+                  class="zl-url"
+                  rel="nofollow"
+                  [href]="d.znanyLekarz"
+                  [attr.data-zlw-doctor]="zlSlug"
+                  data-zlw-type="big"
+                  data-zlw-opinion="false"
+                  data-zlw-hide-branding="true"
+                  data-zlw-saas-only="false"
+                  data-zlw-a11y-title="Doctor appointment booking widget"
+                  >Book a visit</a
+                >
+              }
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Back link -->
+    <nav class="doctor-detail__nav">
+      <a [routerLink]="['/en/about-us/team']" class="doctor-detail__back">← Back to the team</a>
+    </nav>
+  </article>
+}

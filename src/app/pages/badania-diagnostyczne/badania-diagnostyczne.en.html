@@ -1,0 +1,151 @@
+<app-page-hero
+  title="Diagnostic tests"
+  lead="Your health in the best hands."
+  opinie="diagnostyka"
+  photo="images/przychodnia/sprzet-endoskopowy.webp"
+  ubezpieczenie="badanie"
+/>
+
+<section class="section" aria-label="List of diagnostic tests">
+  <div class="container">
+    @for (k of kategorie; track k.nazwa) {
+      <div class="diag-group">
+        <span class="eyebrow">{{ k.nazwa }}</span>
+        <p class="diag-group__lead">{{ k.opis }}</p>
+        <div class="grid grid--3">
+          @for (b of k.badania; track b.nazwa) {
+            <a class="diag" [routerLink]="b.link | lnk">
+              <span class="diag__icon" aria-hidden="true">
+                @switch (b.icon) {
+                  @case ('brzuch') {
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <path
+                        d="M8 3c0 3-2 4-2 8s2 8 6 8 6-3.5 6-7c0-2-1-2.5-2-2.5s-1.5.8-2.7.8c-1.6 0-2-2-1.3-4C12.6 4 11 3 9.5 3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  }
+                  @case ('kolonoskopia') {
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <path
+                        d="M4 6c0 6 3 4 3 9a3 3 0 0 0 6 0c0-6-3-4-3-9a3 3 0 0 1 6 0v8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <circle cx="16" cy="16" r="2.4" />
+                    </svg>
+                  }
+                  @case ('gastroskopia') {
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <path
+                        d="M5 5c5 1 6 5 6 9v3a2.5 2.5 0 0 0 5 0"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <circle cx="18" cy="8" r="2.6" />
+                    </svg>
+                  }
+                  @case ('puls') {
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <path
+                        d="M3 12h4l2-6 3 12 2-9 1.5 3H21"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  }
+                  @case ('holter') {
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <rect x="5" y="4" width="14" height="16" rx="1.5" />
+                      <path
+                        d="M8 12h2l1.5-3 2 6 1.5-3h1"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  }
+                  @case ('ekg') {
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <path
+                        d="M3 13h4l1.5-5 2.5 9 2-11 2 7h6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  }
+                  @case ('waga') {
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <rect x="4" y="4" width="16" height="16" rx="2" />
+                      <path d="M12 17a4 4 0 0 0 4-4H8a4 4 0 0 0 4 4Z" />
+                    </svg>
+                  }
+                  @case ('krew') {
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <path
+                        d="M12 3s6 7 6 11.5a6 6 0 0 1-12 0C6 10 12 3 12 3Z"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  }
+                  @case ('usg') {
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <path
+                        d="M6 20c0-5 2-6 2-10a4 4 0 0 1 8 0c0 4 2 5 2 10"
+                        stroke-linecap="round"
+                      />
+                      <path d="M9 16a3 3 0 0 0 6 0" stroke-linecap="round" />
+                    </svg>
+                  }
+                }
+              </span>
+              <span class="diag__body">
+                <h3>{{ b.nazwa }}</h3>
+                <p>{{ b.opis }}</p>
+              </span>
+              <span class="diag__arrow" aria-hidden="true">→</span>
+            </a>
+          }
+        </div>
+      </div>
+    }
+    <div class="cta">
+      <a routerLink="/en/contact" class="btn btn--solid">Book a visit</a>
+      <a href="tel:+48422890250" class="btn btn--ghost">tel: +48 42 28 90 250</a>
+    </div>
+  </div>
+</section>
+
+<app-pasek-ubezpieczen />
+
+<section class="section section--cream">
+  <div class="container grid grid--2 block">
+    <div>
+      <span class="eyebrow">Diagnostics</span>
+      <h2>All tests in one place</h2>
+      <p>
+        From basic laboratory tests to specialist imaging - choose a test from the list to see the
+        details and how to prepare.
+      </p>
+    </div>
+    <figure class="about-media">
+      <img
+        class="about-media__main"
+        src="images/przychodnia/sprzet-endoskopowy.webp"
+        alt="Modern diagnostic equipment at AmiCare"
+        loading="lazy"
+        width="1400"
+        height="1867"
+      />
+      <img
+        class="about-media__accent"
+        src="images/przychodnia/gabinet-konsultacyjny.webp"
+        alt="AmiCare diagnostic room"
+        loading="lazy"
+        width="1600"
+        height="1200"
+      />
+      <figcaption class="mono">Diagnostics - AmiCare</figcaption>
+    </figure>
+  </div>
+</section>

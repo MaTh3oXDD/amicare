@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;overflow:hidden;margin:0}
+body{font-family:"Source Serif 4",serif;color:#1a2333;position:relative;background:url(../../../public/images/przychodnia/recepcja-lada.webp) 50% center/cover}
+body::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(26,35,51,0) 30%,rgba(26,35,51,.35));pointer-events:none}
+.glass{position:absolute;left:80px;right:80px;top:250px;z-index:1;padding:56px 64px 52px;background:rgba(255,255,255,.62);backdrop-filter:blur(22px) saturate(1.1);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,.8);border-radius:4px}
+.glass .top{display:flex;justify-content:space-between;align-items:flex-start}
+h1{margin:0;font-variation-settings:"opsz" 60;font-weight:600;font-size:64px;line-height:1.02;letter-spacing:-.02em;color:#1d3f78;text-wrap:balance}
+h1 em{display:block;font-weight:300;font-style:italic;font-size:38px;letter-spacing:0;color:#1a2333;margin-top:10px}
+.top img{width:62px}
+ul{list-style:none;margin:40px 0 0;padding:0}
+li{display:flex;gap:24px;align-items:flex-start;padding:15px 0;font-size:32px;line-height:1.25;font-variation-settings:"opsz" 22;border-top:1px solid rgba(26,35,51,.14)}
+li::before{content:"";flex:0 0 32px;height:32px;border:2px solid #1d3f78;border-radius:3px;box-sizing:border-box;margin-top:1px;background:rgba(255,255,255,.6)}
+li small{display:block;font-size:26px;font-style:italic;color:#4a566b;font-variation-settings:"opsz" 12}
+.grp{margin-top:22px;font-size:27px;font-style:italic;color:#3e8424;font-variation-settings:"opsz" 14}
+.addr{margin-top:30px;padding-top:24px;border-top:2px solid rgba(29,63,120,.5);display:flex;justify-content:space-between;color:#1a2333;font-size:28px;font-variation-settings:"opsz" 14}
+.addr b{font-weight:600}
+</style></head><body>
+<div class="glass">
+  <div class="top"><h1>Lista na badanie<em>w&nbsp;znieczuleniu</em></h1><img src="../../../public/images/logo.webp" alt=""></div>
+  <ul>
+    <li><span>Dokument tożsamości<small>dowód osobisty lub paszport</small></span></li>
+    <li><span>Skierowanie</span></li>
+    <li><span>Lista przyjmowanych leków</span></li>
+  </ul>
+  <div class="grp">zalecane wyniki badań</div>
+  <ul style="margin-top:8px">
+    <li><span>EKG</span></li>
+    <li><span>Morfologia</span></li>
+    <li><span>Jonogram</span></li>
+  </ul>
+  <div class="addr">Romanowska 55N, Łódź<span>tel. <b>42 28 90 250</b></span></div>
+</div>
+</body></html>

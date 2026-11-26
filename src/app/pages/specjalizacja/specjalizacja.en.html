@@ -1,0 +1,104 @@
+@if (spec(); as s) {
+  <app-page-hero
+    [title]="s.nazwa"
+    [lead]="s.opis[0]"
+    [photo]="zdjecie()"
+    ubezpieczenie="konsultacja"
+  />
+
+  <section class="section spec-section" aria-label="About the specialty">
+    <div class="container spec" [class.spec--solo]="!s.cenniki.length">
+      <div class="spec__text">
+        @for (p of s.opis.slice(1); track $index) {
+          <p>{{ p }}</p>
+        }
+
+        @for (l of s.listy ?? []; track l.tytul) {
+          <h3>{{ l.tytul }}</h3>
+          <ul>
+            @for (pt of l.punkty; track pt) {
+              <li>{{ pt }}</li>
+            }
+          </ul>
+        }
+
+        @if (s.kafelki?.length) {
+          @if (s.kafelkiNaglowek) {
+            <span class="eyebrow spec__kafelki-label">{{ s.kafelkiNaglowek }}</span>
+          }
+          <div class="spec__kafelki">
+            @for (k of s.kafelki ?? []; track k.nazwa) {
+              <a class="spec__kafelek" [routerLink]="k.link | lnk">
+                <h3>{{ k.nazwa }}</h3>
+                <p>{{ k.opis }}</p>
+                <span>see more</span>
+              </a>
+            }
+          </div>
+        }
+
+        <div class="spec__cta">
+          <a routerLink="/en/contact" class="btn btn--solid">Book a visit</a>
+          <a href="tel:+48422890250" class="btn btn--ghost">tel: +48 42 28 90 250</a>
+        </div>
+      </div>
+
+      @if (s.cenniki.length) {
+        <aside class="spec__cennik" aria-label="Prices">
+          <p class="spec__cennik-head">Prices</p>
+          @for (c of s.cenniki; track $index) {
+            @if (c.naglowek) {
+              <h3>{{ c.naglowek }}</h3>
+            }
+            <div class="cennik-scroll">
+              <table class="cennik" [class.cennik--weekend]="c.weekend">
+                <thead>
+                  <tr>
+                    <th scope="col">Service</th>
+                    <th scope="col">{{ c.weekend ? 'Weekday price' : 'Price' }}</th>
+                    @if (c.weekend) {
+                      <th scope="col">Weekend price</th>
+                    }
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (p of c.pozycje; track p.usluga) {
+                    <tr>
+                      <td>{{ p.usluga }}</td>
+                      <td>{{ p.cena | cena }}</td>
+                      @if (c.weekend) {
+                        <td>
+                          {{
+                            p.cenaWeekend === 'n/d'
+                              ? 'not available'
+                              : p.cenaWeekend
+                                ? (p.cenaWeekend | cena)
+                                : '-'
+                          }}
+                        </td>
+                      }
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+          }
+        </aside>
+      }
+    </div>
+  </section>
+
+  @if (lekarze().length) {
+    <section class="section section--cream" aria-labelledby="spec-lekarze-h">
+      <div class="container">
+        <span class="eyebrow">Our team</span>
+        <h2 id="spec-lekarze-h">Our specialists</h2>
+        <div class="grid grid--3">
+          @for (d of lekarzeEn(); track d.name) {
+            <app-doctor-card [doctor]="d" [link]="profilUrl(d)" />
+          }
+        </div>
+      </div>
+    </section>
+  }
+}

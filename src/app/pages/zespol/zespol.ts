@@ -6,6 +6,7 @@ import { Doctor, KADRA, KOORDYNATORZY, LEKARZE, PIELEGNIARKI } from '../../model
 import { BIOGRAMY } from './models/biogramy';
 import { RouterLink } from '@angular/router';
 import { slugify } from '../../utils/slug';
+import { krotkaSpecjalizacja } from '../../utils/specjalizacja-tytul';
 
 @Component({
   selector: 'app-zespol',
@@ -14,27 +15,57 @@ import { slugify } from '../../utils/slug';
   styleUrl: './zespol.scss',
 })
 export class Zespol implements OnInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
 
   protected readonly lekarze = LEKARZE;
   protected readonly kadra = KADRA;
   protected readonly koordynatorzy = KOORDYNATORZY;
   protected readonly pielegniarki = PIELEGNIARKI;
 
-  getDetailUrl(d: Doctor): string {
-    return `/o-nas/zespol/${slugify(d.name)}`;
-  }
-
-  hasBiogram(d: Doctor): boolean {
-    return !!BIOGRAMY[d.name];
+  /** Link do profilu - tylko dla osób z biogramem, reszta nie ma czego pokazać. */
+  profilUrl(d: Doctor): string | undefined {
+    return BIOGRAMY[d.name] ? `/o-nas/zespol/${slugify(d.name)}` : undefined;
   }
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Zespół - AmiCare Centrum Medyczne Łódź',
       description:
-        'Poznaj zespół AmiCare Centrum Medyczne w Łodzi - lekarze specjaliści, kadra zarządzająca, koordynatorzy badań klinicznych i zespół pielęgniarski. We help Patients through Science.',
+        'Zespół AmiCare w Łodzi: lekarze specjaliści, koordynatorzy badań klinicznych, pielęgniarki i kadra zarządzająca.',
       path: '/o-nas/zespol',
+    });
+
+    this.seo.setBreadcrumbs([
+      { nazwa: 'O nas', sciezka: '/o-nas' },
+      { nazwa: 'Zespół', sciezka: '/o-nas/zespol' },
+    ]);
+    /* Lista lekarzy z linkami - spina 56 podstron w jedną encję dla Google. */
+    this.seo.setJsonLd('ld-zespol', {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'Zespół AmiCare Centrum Medyczne w Łodzi',
+      itemListElement: this.lekarze.map((d, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': 'Physician',
+          name: d.name,
+          jobTitle: d.title,
+          medicalSpecialty: krotkaSpecjalizacja(d.title),
+          url: `https://amicare.pl/o-nas/zespol/${slugify(d.name)}`,
+          ...(d.photo ? { image: `https://amicare.pl/${d.photo}` } : {}),
+          ...(d.znanyLekarz ? { sameAs: [d.znanyLekarz] } : {}),
+          worksFor: {
+            '@type': 'MedicalOrganization',
+            name: 'AmiCare Centrum Medyczne',
+            url: 'https://amicare.pl/',
+          },
+        },
+      })),
     });
   }
 }

@@ -1,5 +1,5 @@
 @if (badanie(); as b) {
-  <app-page-hero [title]="b.jednostka" [lead]="b.lead" [photo]="b.obraz" />
+  <app-page-hero [title]="b.jednostka" [lead]="b.lead" [photo]="b.obraz" ubezpieczenie="kliniczne" />
 
   <section class="section badanie">
     <div class="container badanie__layout">
@@ -33,6 +33,8 @@
 
       <div class="badanie__main">
         <span class="eyebrow">{{ b.dziedzina }} · {{ b.miasto }}</span>
+
+        <app-notka-ubezpieczenie wariant="kliniczne" />
 
         @if (b.kryteria?.length) {
           <div class="kwalifikacja">

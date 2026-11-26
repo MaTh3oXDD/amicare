@@ -55,11 +55,13 @@ const FORMULARZE = {
     to: (d) => ({ 'badania-kliniczne': BADANIA_KLINICZNE, wizyta: KLINIKA }[d.temat] ?? REJESTRACJA),
     temat: (d) => `Wiadomość ze strony: ${TEMATY_KONTAKT[d.temat] ?? 'kontakt'}`,
     wymagane: ['imie', 'email', 'temat', 'tresc'],
-    opcjonalne: [],
+    // formularz na stronie placówki dokłada oddział, z którego przyszło zgłoszenie
+    opcjonalne: ['placowka'],
     etykiety: {
       imie: 'Imię i nazwisko',
       email: 'Email',
       temat: 'Temat',
+      placowka: 'Placówka',
       tresc: 'Treść wiadomości',
     },
     // 'temat' to klucz techniczny - w mailu pokazujemy etykietę

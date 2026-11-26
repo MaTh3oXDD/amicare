@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><title>Polipy – 2</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+*{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+body{position:relative;color:#e9eff7;
+background:radial-gradient(ellipse 60% 50% at 80% 30%,#1d3a6a 0%,#13284d 55%,#0f1e3a 100%)}
+.silk{position:absolute;inset:0;background:linear-gradient(128deg,transparent 20%,rgba(233,239,247,.05) 34%,transparent 44%,rgba(233,239,247,.035) 58%,transparent 68%)}
+.grain{position:absolute;inset:0;z-index:9;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.win{position:absolute;left:640px;top:0;width:440px;height:1350px;background:url(../../../../../public/images/o-nas/endoskopia-sprzet.webp) no-repeat;background-size:2300px auto;background-position:-260px -375px;
+filter:saturate(.3) brightness(.66) contrast(1.1)}
+.winshade{position:absolute;left:640px;top:0;width:440px;height:1350px;background:
+linear-gradient(90deg,#13284d 0%,rgba(19,40,77,.25) 30%,rgba(19,40,77,0) 60%),
+linear-gradient(180deg,rgba(15,30,58,.9) 0%,transparent 22%,transparent 70%,rgba(15,30,58,.95) 100%),
+linear-gradient(0deg,rgba(29,63,120,.22),rgba(29,63,120,.22));}
+.edge{position:absolute;left:640px;top:220px;width:1px;height:910px;background:linear-gradient(180deg,transparent,#57b33a 25%,#9fcf8a 60%,transparent)}
+.count{position:absolute;top:88px;left:96px;font-size:31px;color:#9fcf8a}
+h2{position:absolute;left:96px;top:420px;width:500px;margin:0;font-size:84px;line-height:1.06;color:#f5f7fa}
+h2 em{color:#9fcf8a;font-style:normal}
+p{position:absolute;left:96px;top:700px;width:470px;margin:0;font-size:36px;line-height:1.55;color:#c9d5e6}
+p i{color:#f5f7fa;font-style:normal}
+</style></head><body>
+<div class="silk"></div>
+<div class="win"></div><div class="winshade"></div><div class="edge"></div>
+<div class="count">2/3</div>
+<h2>Widać <span class="acc">więcej.</span></h2>
+<p>Tor wizyjny <span class="brand">Fujifilm</span> daje obraz w&nbsp;wysokiej rozdzielczości podczas gastroskopii i&nbsp;kolonoskopii.</p>
+<div class="grain"></div>
+</body></html>

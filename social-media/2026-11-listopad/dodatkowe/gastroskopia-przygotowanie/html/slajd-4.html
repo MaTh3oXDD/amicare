@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+*{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+body{color:#1a2333;position:relative;
+background:radial-gradient(ellipse at 0% 0%,rgba(255,255,255,.8),transparent 55%),radial-gradient(ellipse at 100% 100%,rgba(61,92,148,.24),transparent 60%),repeating-linear-gradient(0deg,rgba(29,63,120,.03) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(29,63,120,.025) 0 1px,transparent 1px 4px),#dee5ee}
+.shadow{position:absolute;height:180px;width:2000px;left:-400px;background:rgba(19,40,77,.08);filter:blur(40px);transform:rotate(-24deg)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.4;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .14 0 0 0 0 .19 0 0 0 0 .28 0 0 0 .45 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.line{position:absolute;top:1180px;height:1px;left:0;width:760px;background:linear-gradient(90deg,#3d5c94,#c9d5e6 70%,#3d5c94)}
+.end{position:absolute;top:1162px;left:754px;width:36px;height:36px;border-radius:50%;border:1px solid #3e8424;box-sizing:border-box}
+.end::after{content:"";position:absolute;left:11px;top:11px;width:12px;height:12px;border-radius:50%;background:#57b33a}
+h2{position:absolute;left:96px;top:190px;margin:0;font-size:104px;line-height:1;letter-spacing:-.012em;color:#1d3f78}
+ol{position:absolute;left:96px;right:96px;top:520px;margin:0;padding:0;list-style:none}
+li{display:flex;gap:40px;align-items:baseline;padding:40px 0;border-top:1px solid rgba(61,92,148,.35)}
+li:last-child{border-bottom:1px solid rgba(61,92,148,.35)}
+li i{font-size:36px;color:#3e8424;width:40px;flex:none}
+li span{font-size:46px;line-height:1.25;text-wrap:balance}
+.count{position:absolute;right:96px;bottom:86px;font-size:31px;color:#7d8aa0}
+</style></head><body>
+<div class="shadow" style="top:380px"></div>
+<h2>W dniu badania</h2>
+<ol>
+<li><i>i.</i><span>Dokument tożsamości i&nbsp;skierowanie.</span></li>
+<li><i>ii.</i><span>Protezy zębowe zdejmuje się przed badaniem.</span></li>
+</ol>
+<div class="line"></div>
+<div class="end"></div>
+<div class="count">4/4</div>
+<div class="grain"></div>
+</body></html>

@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const WEJSCIE = 'seo-migracja/stare-urls.txt';
 const KATALOG = 'seo-migracja/serwer';
+const HTACCESS = 'public/.htaccess';
 
 /* Kolejność ma znaczenie: pierwsza pasująca reguła wygrywa. */
 const REGULY = [
@@ -16,6 +17,15 @@ const REGULY = [
     // --- badania diagnostyczne 1:1
   [/^\/amicare\/badania-diagnostyczne\/([a-z0-9-]+)\/?$/, '/badania-diagnostyczne/$1'],
   [/^\/amicare\/badania-diagnostyczne\/?$/, '/badania-diagnostyczne'],
+
+  // --- zespół: zmiana tytułu naukowego zmieniła slug
+  [
+    /^\/o-nas\/zespol\/dr-hab-n-med-mariola-swiderek-matysiak\/?$/,
+    '/o-nas/zespol/dr-hab-prof-uczelni-mariola-swiderek-matysiak',
+  ],
+
+  // --- zespół: lekarze usunięci ze strony
+  [/^\/o-nas\/zespol\/dr-n-med-lukasz-przyslo\/?$/, '/o-nas/zespol'],
 
   // --- zespół: stare grupy spłaszczone do jednego poziomu
   [
@@ -214,6 +224,28 @@ const apache = [
 
 writeFileSync(`${KATALOG}/redirects.nginx.conf`, nginx, 'utf8');
 writeFileSync(`${KATALOG}/redirects.htaccess`, apache, 'utf8');
+
+/* Reguly trafiaja tez do public/.htaccess, ktory idzie z buildem na serwer.
+   Wczesniej trzeba je bylo wklejac recznie w Plesku - i kazde wgranie nowego
+   builda kasowalo mape 301 ze 178 starych adresow. */
+const START = '  # >>> PRZEKIEROWANIA-START';
+const KONIEC = '  # >>> PRZEKIEROWANIA-KONIEC';
+const htaccess = readFileSync(HTACCESS, 'utf8');
+const od = htaccess.indexOf(START);
+const do_ = htaccess.indexOf(KONIEC);
+if (od === -1 || do_ === -1) {
+  throw new Error(`Brak znacznikow ${START} / ${KONIEC} w ${HTACCESS}`);
+}
+const reguly = [
+  START,
+  `  # ${wynik.filter((w) => w.kod !== 0).length} regul wygenerowanych przez scripts/redirects.mjs.`,
+  '  RewriteRule ^sitemap_index\\.xml$ /sitemap.xml [R=301,L]',
+  '  RewriteRule ^wp-(content|includes|admin)/ - [G,L]',
+  '  RewriteRule ^(wp-login\\.php|xmlrpc\\.php)$ - [G,L]',
+  ...wynik.filter((w) => w.kod !== 0).map(regulaApache),
+  KONIEC,
+].join('\n');
+writeFileSync(HTACCESS, htaccess.slice(0, od) + reguly + htaccess.slice(do_ + KONIEC.length), 'utf8');
 
 console.log(`Stare adresy: ${stare.length}`);
 console.log(`Przekierowań 301: ${wynik.filter((w) => w.kod === 301).length}`);

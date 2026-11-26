@@ -185,7 +185,7 @@ export const DIAGNOSTYKA: DiagnostykaEntry[] = [
         items: [
           'choroby reumatyczne (m.in. reumatoidalne zapalenie stawów, zesztywniające zapalenie stawów kręgosłupa, młodzieńcze idiopatyczne zapalenie stawów, łuszczycowe zapalenie stawów)',
           'choroby zapalne jelit (choroba Leśniowskiego-Crohna, wrzodziejące zapalenie jelita grubego)',
-          'choroby o podłożu alergicznym (astma, atopowe zapalenie skóry, pokrzywka idiopatyczna)',
+          'choroby dermatologiczne (łuszczyca, atopowe zapalenie skóry, pokrzywka idiopatyczna)',
         ],
       },
       { typ: 'p', text: 'W AmiCare Centrum Medycznym oferujemy Państwu dwa preparaty do terapii biologicznej:' },

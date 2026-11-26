@@ -1,0 +1,65 @@
+<app-page-hero
+  title="Our team"
+  lead="We help Patients through Science. Meet the team behind AmiCare Medical Centre."
+/>
+
+<section class="section" aria-labelledby="lekarze-h">
+  <div class="container">
+    <span class="eyebrow">Our team</span>
+    <h2 id="lekarze-h">Doctors</h2>
+    <div class="grid grid--3">
+      @for (d of lekarze; track d.name) {
+        <div class="osoba">
+          <app-doctor-card [doctor]="d" [link]="profilUrl(d)" />
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="kadra-h">
+  <div class="container">
+    <h2 id="kadra-h">Management</h2>
+    <div class="grid grid--3">
+      @for (d of kadra; track d.name) {
+        <div class="osoba">
+          <app-doctor-card [doctor]="d" [link]="profilUrl(d)" />
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="koord-h">
+  <div class="container">
+    <h2 id="koord-h">Coordinators</h2>
+    <div class="grid grid--3">
+      @for (d of koordynatorzy; track d.name) {
+        <div class="osoba">
+          <app-doctor-card [doctor]="d" [link]="profilUrl(d)" />
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="piel-h">
+  <div class="container">
+    <h2 id="piel-h">Nursing team</h2>
+    <ul class="staff">
+      @for (d of pielegniarki; track d.name) {
+        <li>
+          @if (profilUrl(d); as url) {
+            <a class="staff__link" [routerLink]="url">
+              <strong>{{ nazwaEn(d.name) }}</strong>
+              <span class="staff__meta">{{ d.title }}</span>
+            </a>
+          } @else {
+            <strong>{{ nazwaEn(d.name) }}</strong>
+            <span class="staff__meta">{{ d.title }}</span>
+          }
+        </li>
+      }
+    </ul>
+  </div>
+</section>

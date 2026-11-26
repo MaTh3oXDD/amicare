@@ -1,0 +1,103 @@
+<app-page-hero
+  title="Prices"
+  lead="Prices of endoscopy, consultations and diagnostic packages. Click a name to see the test description and how to prepare."
+  photo="images/przychodnia/recepcja-detal.webp"
+  ubezpieczenie="badanie"
+/>
+
+<section class="section">
+  <div class="container cennik-layout">
+    <aside class="cennik-nav">
+      <span class="mono cennik-nav__label">On this page</span>
+      <nav aria-label="Price list sections">
+        @for (s of sekcje; track s.id) {
+          <a [routerLink]="[]" [fragment]="s.id">{{ s.tytul }}</a>
+        }
+      </nav>
+
+      <div class="cennik-nav__book">
+        <p class="cennik-nav__note">
+          The price depends on the type of anaesthesia and the day of the test. We will confirm it
+          when you book.
+        </p>
+        <a routerLink="/en/contact" class="btn btn--solid cennik-nav__btn">Book a visit</a>
+        <a href="tel:+48422890250" class="mono cennik-nav__tel">tel · +48 42 28 90 250</a>
+      </div>
+    </aside>
+
+    <div class="cennik-tresc">
+      <app-notka-ubezpieczenie wariant="cennik" />
+
+      @for (s of sekcje; track s.id) {
+        <section class="cennik-sekcja" [id]="s.id" [attr.aria-labelledby]="s.id + '-h'">
+          <span class="eyebrow" [id]="s.id + '-h'">{{ s.tytul }}</span>
+          <p class="cennik-sekcja__lead">{{ s.opis }}</p>
+
+          @for (g of s.grupy; track g.tytul) {
+            <article class="cennik-grupa">
+              <div class="cennik-grupa__head">
+                <h3>
+                  <a [routerLink]="g.link | lnk">{{ g.tytul }}</a>
+                </h3>
+                <a [routerLink]="g.link | lnk" class="mono cennik-grupa__more">
+                  {{ s.etykietaLinku }} <span aria-hidden="true">→</span>
+                </a>
+              </div>
+
+              <div class="cennik-scroll">
+                <table class="cennik" [class.cennik--weekend]="g.weekend">
+                  <thead>
+                    <tr>
+                      <th scope="col">Service</th>
+                      <th scope="col">{{ g.weekend ? 'Weekdays' : 'Price' }}</th>
+                      @if (g.weekend) {
+                        <th scope="col">Weekend</th>
+                      }
+                    </tr>
+                  </thead>
+                  <tbody>
+                    @for (w of g.wiersze; track w.usluga) {
+                      <tr>
+                        <td data-etykieta="Service">
+                          <!-- każda pozycja prowadzi do opisu: własnej strony,
+                               a gdy jej nie ma - do strony grupy -->
+                          <a [routerLink]="w.link ?? g.link | lnk">{{ w.usluga }}</a>
+                        </td>
+                        <td [attr.data-etykieta]="g.weekend ? 'Weekdays' : 'Price'">
+                          {{ w.cena | cena }}
+                        </td>
+                        @if (g.weekend) {
+                          <td data-etykieta="Weekend">
+                            @if (w.cenaWeekend === 'n/d') {
+                              <span class="cennik__brak">not available</span>
+                            } @else {
+                              {{ w.cenaWeekend ?? w.cena | cena }}
+                            }
+                          </td>
+                        }
+                      </tr>
+                    }
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          }
+        </section>
+      }
+
+      <div class="cennik-stopka">
+        <p>
+          Taking part in clinical trials is not covered by this price list - the coordinator will
+          give you the details.
+          <a routerLink="/en/clinical-trials">See the clinical trials we run</a>.
+        </p>
+        <p>
+          Prices apply at AmiCare sites in Łódź. You can pay by cash, card or online in accordance
+          with the <a routerLink="/en/online-payment-terms">payment terms</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-pasek-ubezpieczen pytanie="Check whether your package covers this service" />

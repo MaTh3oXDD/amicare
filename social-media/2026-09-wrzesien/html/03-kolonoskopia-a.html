@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;color:#1a2333;position:relative;background:#f5f7fa}
+.bg{position:absolute;inset:-40px;width:1160px;height:1430px;object-fit:cover;filter:blur(20px)}
+.veil{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(245,247,250,.84),rgba(245,247,250,.66) 45%,rgba(245,247,250,.8))}
+.head{position:absolute;top:80px;left:60px;right:60px}
+.head p{margin:0 0 14px;font-style:italic;font-size:30px;color:#3e8424;font-variation-settings:'opsz' 18}
+h1{margin:0;font-variation-settings:'opsz' 60;font-weight:500;font-size:84px;line-height:1.02;letter-spacing:-.02em;color:#1d3f78;text-wrap:balance}
+.axis{position:absolute;left:50px;right:50px;top:464px;height:2px;background:#1d3f78;opacity:.8}
+.cols{position:absolute;left:50px;right:50px;top:430px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.col{position:relative;padding-top:74px}
+.col::before{content:"";position:absolute;top:24px;left:0;width:22px;height:22px;border-radius:50%;background:#57b33a;border:5px solid #f5f7fa}
+.col:last-child::before{background:#1d3f78}
+.when{font-variation-settings:'opsz' 48;font-weight:600;font-size:34px;line-height:1.05;margin:0 0 22px;white-space:nowrap;color:#1d3f78}
+.col p.t{margin:0 0 18px;font-variation-settings:'opsz' 9;font-size:26px;line-height:1.44;color:#1a2333}
+.col p.t.s{color:#4a566b}
+.foot{position:absolute;left:60px;right:60px;bottom:64px;display:flex;justify-content:space-between;align-items:center}
+.foot p{margin:0;font-size:26px;color:#4a566b}
+.foot img{width:62px;height:62px}
+</style></head><body>
+<img class="bg" src="../../../public/images/przychodnia/sala-endoskopowa.webp" alt="">
+<div class="veil"></div>
+<div class="head"><p>Kolonoskopia</p><h1>Jak się przygotować, dzień po dniu</h1></div>
+<div class="axis"></div>
+<div class="cols">
+  <div class="col">
+    <p class="when">7 dni przed</p>
+    <p class="t">Po konsultacji z&nbsp;lekarzem odstaw preparaty żelaza.</p>
+    <p class="t s">Leki przeciwzakrzepowe i&nbsp;przeciwpłytkowe omów z&nbsp;lekarzem prowadzącym.</p>
+  </div>
+  <div class="col">
+    <p class="when">3 dni przed</p>
+    <p class="t">Dieta ubogoresztkowa.</p>
+    <p class="t s">Bez surowych owoców i&nbsp;warzyw z&nbsp;pestkami (kiwi, maliny, pomidory, winogrona), bez pieczywa z&nbsp;ziarnami i&nbsp;bez buraków.</p>
+  </div>
+  <div class="col">
+    <p class="when">Dzień przed</p>
+    <p class="t">Lekkostrawne śniadanie i&nbsp;obiad: budyń, kisiel, zupa krem, przecedzony bulion.</p>
+    <p class="t s">Po 15:00 tylko klarowne płyny. Po południu zacznij pić preparat przeczyszczający wg ulotki.</p>
+  </div>
+  <div class="col">
+    <p class="when">Dzień badania</p>
+    <p class="t">Nie jedz 6&nbsp;godzin przed badaniem.</p>
+    <p class="t s">Nie pij 3&nbsp;godziny przed, a&nbsp;przy znieczuleniu 4&nbsp;godziny.</p>
+  </div>
+</div>
+<div class="foot"><p>Pytania o&nbsp;przygotowanie: 42 28 90 250</p><img src="../../../public/images/logo.webp" alt="AmiCare"></div>
+</body></html>

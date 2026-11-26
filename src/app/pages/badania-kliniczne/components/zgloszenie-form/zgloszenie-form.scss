@@ -142,3 +142,10 @@
     max-width: 52ch;
   }
 }
+
+/* Zgoda RODO to drobny druk - bez podkreślenia link do polityki ginie w bloku tekstu. */
+.zform__consent a {
+  text-decoration: underline;
+  text-decoration-color: var(--c-mist);
+  text-underline-offset: 0.18em;
+}

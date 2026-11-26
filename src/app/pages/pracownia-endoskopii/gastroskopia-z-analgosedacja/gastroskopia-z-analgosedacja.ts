@@ -12,15 +12,19 @@ import { schematZabiegu } from '../../../utils/schema-zabieg';
   styleUrl: './gastroskopia-z-analgosedacja.scss',
 })
 export class GastroskopiaZAnalgosedacja implements OnInit, AfterViewInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
   private host = inject(ElementRef<HTMLElement>);
   private destroyRef = inject(DestroyRef);
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Gastroskopia w znieczuleniu analgosedacji - Pracownia Endoskopii AmiCare Łódź',
       description:
-        'Gastroskopia w znieczuleniu analgosedacji w AmiCare Łódź - badanie górnego odcinka przewodu pokarmowego w znieczuleniu dożylnym. Przygotowanie, cennik i rezerwacja wizyty.',
+        'Gastroskopia w analgosedacji w Łodzi - znieczulenie dożylne, badanie bez bólu. Przygotowanie, cennik i rezerwacja wizyty.',
       path: '/pracownia-endoskopii/gastroskopia-z-analgosedacja',
     });
 
@@ -37,7 +41,7 @@ export class GastroskopiaZAnalgosedacja implements OnInit, AfterViewInit {
           'Gastroskopia w znieczuleniu analgosedacji w AmiCare Łódź - badanie górnego odcinka przewodu pokarmowego w znieczuleniu dożylnym. Przygotowanie, cennik i rezerwacja wizyty.',
         sciezka: '/pracownia-endoskopii/gastroskopia-z-analgosedacja',
         czescCiala: 'górny odcinek przewodu pokarmowego',
-        cena: 900,
+        cena: 700,
         przygotowanie:
           'Pozostanie na czczo przed znieczuleniem, według zaleceń przekazanych przy rejestracji.',
       }),

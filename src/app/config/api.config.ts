@@ -1,6 +1,6 @@
-// Backend formularzy kontaktowych (katalog server/ w tym repo).
-// Ścieżka względna działa, gdy nginx serwuje front i /api z tej samej domeny.
-// Jeśli backend stoi pod inną domeną, wpisz pełny URL i włącz CORS po stronie serwera.
+// Backend formularzy kontaktowych: public/api/formularz.php (PHP, hosting Plesk).
+// Typ formularza jedzie w query (?typ=kontakt), bo hosting nie przepisuje sciezek.
+// Alternatywny backend w Node (katalog server/) slucha na /api/formularz/:typ.
 export const API_CONFIG = {
-  formularzEndpoint: '/api/formularz',
+  formularzEndpoint: '/api/formularz.php',
 };

@@ -1,6 +1,7 @@
 import { inject, Injectable } from '@angular/core';
 import { DOCUMENT } from '@angular/common';
 import { Meta, Title } from '@angular/platform-browser';
+import { jezykZeSciezki, wersjeJezykowe } from '../i18n/lang';
 
 const DOMENA = 'https://amicare.pl';
 const OBRAZ_DOMYSLNY = `${DOMENA}/images/centrum-020.webp`;
@@ -29,6 +30,34 @@ export class Seo {
     this.meta.updateTag({ name: 'twitter:description', content: opts.description });
     this.meta.updateTag({ name: 'twitter:image', content: obraz });
     this.setCanonical(url);
+    this.setJezyk(opts.path);
+  }
+
+  /* Język strony wynika z adresu (/en/...). Na tej podstawie ustawiamy lang
+     dokumentu, og:locale i pary hreflang - Google łączy wtedy obie wersje
+     zamiast traktować je jak duplikat. */
+  private setJezyk(sciezka: string): void {
+    const jezyk = jezykZeSciezki(sciezka);
+    this.doc.documentElement.setAttribute('lang', jezyk);
+    this.meta.updateTag({ property: 'og:locale', content: jezyk === 'en' ? 'en_GB' : 'pl_PL' });
+
+    this.doc.head
+      .querySelectorAll('link[rel="alternate"][hreflang]')
+      .forEach((el) => el.remove());
+
+    const wersje = wersjeJezykowe(sciezka);
+    if (!wersje) return;
+    for (const [hreflang, cel] of [
+      ['pl', wersje.pl],
+      ['en', wersje.en],
+      ['x-default', wersje.pl],
+    ]) {
+      const link = this.doc.createElement('link');
+      link.setAttribute('rel', 'alternate');
+      link.setAttribute('hreflang', hreflang);
+      link.setAttribute('href', `${DOMENA}${cel}`);
+      this.doc.head.appendChild(link);
+    }
   }
 
   private pelnyUrl(sciezka?: string): string | undefined {
@@ -60,11 +89,12 @@ export class Seo {
 
   /** Okruszki dla Google. `sciezka` bez domeny, np. /o-nas/zespol. */
   setBreadcrumbs(elementy: { nazwa: string; sciezka: string }[]): void {
+    const en = elementy.length > 0 && jezykZeSciezki(elementy[0].sciezka) === 'en';
     this.setJsonLd('ld-breadcrumbs', {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { nazwa: 'Strona główna', sciezka: '/' },
+        en ? { nazwa: 'Home', sciezka: '/en' } : { nazwa: 'Strona główna', sciezka: '/' },
         ...elementy,
       ].map((e, i) => ({
         '@type': 'ListItem',

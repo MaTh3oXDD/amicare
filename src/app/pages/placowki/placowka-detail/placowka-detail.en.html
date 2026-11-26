@@ -1,0 +1,137 @@
+@if (placowka(); as p) {
+  <section class="head" [class.head--noimg]="!p.zdjecie">
+    <div class="container head__inner">
+      <div class="head__text">
+        <nav class="crumbs mono" aria-label="Breadcrumbs">
+          <a routerLink="/en/locations">Locations</a>
+          <span aria-hidden="true">/</span>
+          <span>{{ p.miasto }}</span>
+        </nav>
+        <span class="mono head__typ">{{ typEn[p.typ] }}</span>
+        <h1>{{ p.miasto }}</h1>
+        @if (p.adres) {
+          <p class="head__adres">{{ p.adres }}</p>
+        }
+        <p class="head__opis">{{ p.opis }}</p>
+
+        <dl class="facts">
+          @if (p.godziny) {
+            <div>
+              <dt class="mono">Opening hours</dt>
+              <dd>{{ p.godziny }}</dd>
+            </div>
+          }
+          <div>
+            <dt class="mono">Phone</dt>
+            <dd>
+              <a href="tel:{{ p.telefon.split(' ').join('') }}">{{ p.telefon }}</a>
+            </dd>
+          </div>
+          <div>
+            <dt class="mono">Email</dt>
+            <dd>
+              <a href="mailto:{{ p.email }}">{{ p.email }}</a>
+            </dd>
+          </div>
+        </dl>
+        @if (p.uwaga) {
+          <p class="head__uwaga">{{ p.uwaga }}</p>
+        }
+        <a [routerLink]="['/en/locations', p.slug]" fragment="book" class="btn btn--solid"
+          >Book a visit</a
+        >
+      </div>
+      @if (p.zdjecie) {
+        <img
+          [src]="p.zdjecie"
+          alt="{{ p.nazwa }} - {{ p.miasto }} - interior"
+          [attr.width]="p.zdjecieWidth ?? 1024"
+          [attr.height]="p.zdjecieHeight ?? 775"
+        />
+      }
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="zakres-h">
+    <div class="container">
+      <span class="eyebrow">At this location</span>
+      <h2 id="zakres-h">Services</h2>
+      <ul class="zakres">
+        @for (z of p.zakres; track z.nazwa) {
+          <li>
+            <a [routerLink]="z.link">{{ z.nazwa }} <span aria-hidden="true">→</span></a>
+          </li>
+        }
+      </ul>
+    </div>
+  </section>
+
+  @if (p.wyposazenie?.length) {
+    <section class="section section--tint" aria-labelledby="wyp-h">
+      <div class="container">
+        <span class="eyebrow">Endoscopy unit</span>
+        <h2 id="wyp-h">Equipment at this location</h2>
+        <ul class="wyposazenie">
+          @for (w of p.wyposazenie; track w.nazwa) {
+            <li>
+              <h3>{{ w.nazwa }}</h3>
+              <p>{{ w.opis }}</p>
+            </li>
+          }
+        </ul>
+        <a routerLink="/en/endoscopy" class="btn btn--ghost">Endoscopy unit</a>
+      </div>
+    </section>
+  }
+
+  @if (badaniaEn().length) {
+    <section class="section section--tint" aria-labelledby="bad-h">
+      <div class="container">
+        <span class="eyebrow">Clinical trials - {{ p.miasto }}</span>
+        <h2 id="bad-h">Trials currently running</h2>
+        <ul class="badania">
+          @for (b of badaniaEn(); track b.jednostka) {
+            <li>
+              <span class="mono">{{ b.dziedzina }}</span>
+              <strong>{{ b.jednostka }}</strong>
+            </li>
+          }
+        </ul>
+        <a routerLink="/en/clinical-trials" class="btn btn--ghost">Application forms</a>
+      </div>
+    </section>
+  }
+
+  <!-- Kotwica #book: karty na /en/contact prowadzą prosto tutaj, żeby pacjent
+       trafiał od razu na formularz swojej placówki, a nie na jej opis. -->
+  <section class="section section--cream" id="book" aria-labelledby="zapis-h">
+    <div class="container">
+      <span class="eyebrow">Bookings - {{ p.miasto }}</span>
+      <h2 id="zapis-h">Book a visit at this location</h2>
+      <p class="zapis__lead">
+        {{ p.adres ?? p.miasto }} · phone
+        <a href="tel:{{ p.telefon.split(' ').join('') }}">{{ p.telefon }}</a>
+      </p>
+      <app-formularz-kontaktowy
+        temat="wizyta"
+        [placowka]="p.nazwa + ' · ' + (p.adres ?? p.miasto)"
+      />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="inne-h">
+    <div class="container">
+      <span class="eyebrow">Other locations</span>
+      <h2 id="inne-h">Visit us at our other sites</h2>
+      <div class="grid grid--2">
+        @for (o of inne(); track o.slug) {
+          <a class="other" [routerLink]="['/en/locations', o.slug]">
+            <span class="mono">{{ typEn[o.typ] }}</span>
+            <h3>{{ o.miasto }}{{ o.adres ? ' · ' + o.adres.split(',')[0] : '' }}</h3>
+            <span class="other__arrow" aria-hidden="true">→</span>
+          </a>
+        }
+      </div>
+    </div>
+  </section>
+}

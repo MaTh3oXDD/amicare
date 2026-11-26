@@ -1,10 +1,14 @@
 export interface Doctor {
   name: string;
   title: string;
+  /** Tytuł na stronie profilu, jeśli ma się różnić od listy zespołu */
+  titleProfil?: string;
   bio?: string;
   photo?: string;
   /** Profil na ZnanyLekarz.pl - tylko jeśli lekarz faktycznie tam widnieje */
   znanyLekarz?: string;
+  /** Przyjmuje wyłącznie uczestników badań klinicznych - bez wizyt komercyjnych */
+  tylkoBadaniaKliniczne?: boolean;
 }
 
 export const LEKARZE: Doctor[] = [
@@ -34,6 +38,7 @@ export const LEKARZE: Doctor[] = [
     name: 'Dr n.med. Jacek Przybyła',
     title: 'Lekarz specjalista w zakresie urologii',
     bio: 'Studia medyczne ukończył jako absolwent Wydziału Lekarskiego Akademii Medycznej w Łodzi, w 2008 roku uzyskał tytuł specjalisty europejskiego w dziedzinie urologii.',
+    tylkoBadaniaKliniczne: true,
   },
   {
     name: 'Dr n.med. Krzysztof Grzegorczyk',
@@ -46,6 +51,7 @@ export const LEKARZE: Doctor[] = [
     title: 'Lekarz specjalista w zakresie otolaryngologii dziecięcej',
     bio: 'Ukończyła studia medyczne na Wydziale Wojskowo - Lekarskim Uniwersytetu Medycznego w Łodzi. Aktualnie zajmuje stanowisko Młodszego Asystenta w Klinice Otolaryngologii Audiologii i Foniatrii Dziecięcej.',
     photo: 'images/zespol/karolina-niczyporuk.webp',
+    tylkoBadaniaKliniczne: true,
   },
   {
     name: 'lek. Julia Banasik',
@@ -59,6 +65,7 @@ export const LEKARZE: Doctor[] = [
     title: 'Lekarz specjalista w zakresie pediatrii oraz alergologii',
     bio: 'Studia medyczne ukończyła na Akademii Medycznej w Łodzi, w 2001 r. zdobyła tytuł specjalisty w dziedzinie pediatrii (I st.) jak również tytuł doktora nauk medycznych.',
     photo: 'images/zespol/joanna-jerzynska.webp',
+    tylkoBadaniaKliniczne: true,
   },
   {
     name: 'lek. Łukasz Spadliński',
@@ -73,10 +80,18 @@ export const LEKARZE: Doctor[] = [
     bio: 'Pracuje z dziećmi, młodzieżą i dorosłymi. Specjalizuje się w pracy z małymi dziećmi w zakresie wczesnego wspomagania rozwoju.',
   },
   {
+    name: 'Paulina Wesołek',
+    title: 'Psycholog',
+    titleProfil: 'Psycholog, coach',
+    bio: 'Wspieram osoby dorosłe i młodych dorosłych w trudnych momentach życia, pomagając im radzić sobie ze stresem, lękiem, trudnymi emocjami oraz wyzwaniami, które wpływają na ich codzienne funkcjonowanie.',
+    photo: 'images/zespol/paulina-wesolek.webp',
+  },
+  {
     name: 'Dr n.med. Natalia Zawada-Kornalewicz',
     title: 'Lekarz specjalista w zakresie chorób wewnętrznych, diabetologii i endokrynologii',
     bio: 'Ukończyła studia medyczne jako absolwent Uniwersytetu Medycznego w Łodzi, a następnie uzyskała tytuł doktora nauk medycznych.',
     photo: 'images/zespol/natalia-zawada-kornalewicz.webp',
+    tylkoBadaniaKliniczne: true,
   },
   {
     name: 'dr n. med. Hubert Zatorski',
@@ -95,11 +110,7 @@ export const LEKARZE: Doctor[] = [
     name: 'Dr n.med. Dorota Czech',
     title: 'Lekarz specjalista w zakresie otolaryngologii - w szczególności dziecięcej',
     bio: 'Studia medyczne ukończyła jako absolwentka Wydziału Lekarskiego Uniwersytetu Medycznego w Łodzi, a następnie kontynuowała swoją ścieżkę edukacji na studiach doktoranckich UM w Łodzi.',
-  },
-  {
-    name: 'Dr n.med. Łukasz Przysło',
-    title: 'Specjalista w dziedzinie epileptologii, neurologii dziecięcej i pediatrii',
-    bio: 'Studia medyczne ukończył na Uniwersytecie Medycznym w Łodzi, a kilka lat później zdobył stopień doktora nauk medycznych (2009 r.).',
+    tylkoBadaniaKliniczne: true,
   },
   {
     name: 'Dr Joanna Kowalska-Majka',
@@ -137,15 +148,17 @@ export const LEKARZE: Doctor[] = [
     znanyLekarz: 'https://www.znanylekarz.pl/danuta-domzal-magrowska/gastrolog-internista/lodz',
   },
   {
-    name: 'Dr hab n. med. Mariola Świderek-Matysiak',
+    name: 'Dr hab., prof. uczelni Mariola Świderek-Matysiak',
     title: 'Specjalista w zakresie neurologii oraz lekarz medycyny',
     bio: 'Jest absolwentką Akademii Medycznej w Łodzi, którą ukończyła z wyróżnieniem. W 1998 r. rozpoczęła studia doktoranckie na rodzimej uczelni.',
+    tylkoBadaniaKliniczne: true,
   },
   {
     name: 'Dr Katarzyna Przybyłowska-Kustosik',
     title: 'Lekarz specjalista w zakresie psychiatrii',
     bio: 'Ukończyła studia medyczne na Wydziale Lekarskim Uniwersytetu Medycznego w Białymstoku. Ukończyła kurs psychoterapii w Instytucie Ericksonowskim w Łodzi.',
     photo: 'images/zespol/dr-katarzyna-przybylowska-kustosik.webp',
+    tylkoBadaniaKliniczne: true,
   },
   {
     name: 'Dr n. med. Izabela Kubińska',
@@ -159,6 +172,30 @@ export const LEKARZE: Doctor[] = [
     title: 'Lekarz specjalista w zakresie dermatologii oraz wenerologii',
     bio: 'Ukończyła studia medyczne na Wydziale Wojskowo - Lekarskim Akademii Medycznej w Łodzi. Posiada doświadczenie w prowadzeniu badań klinicznych jako współbadacz od 2008 roku.',
     photo: 'images/zespol/aleksandra-bala-wojsznis-1.webp',
+  },
+  {
+    name: 'Dr n. med. Joanna Zboińska',
+    title: 'Specjalistka chorób zakaźnych, hepatolog',
+    bio: 'Zajmuje się chorobami wątroby i chorobami zakaźnymi, wykonuje elastografię wątroby. Doświadczenie zdobywała w renomowanych ośrodkach europejskich, m.in. w Londynie.',
+    znanyLekarz: 'https://www.znanylekarz.pl/joanna-zboinska/hepatolog-lekarz-chorob-zakaznych/lodz',
+  },
+  {
+    name: 'lek. Natalia Wilińska-Spałka',
+    title: 'Reumatolog',
+    bio: 'Zajmuje się diagnostyką i leczeniem zapalnych chorób stawów, chorób tkanki łącznej, dny moczanowej i osteoporozy. Pracuje w Klinice Reumatologii WWCOiT im. M. Kopernika w Łodzi.',
+    znanyLekarz: 'https://www.znanylekarz.pl/natalia-wilinska-spalka/reumatolog/lodz',
+  },
+  {
+    name: 'lek. Kacper Mazur',
+    title: 'Lekarz rodzinny, lekarz pierwszego kontaktu',
+    bio: 'Prowadzi konsultacje z zakresu medycyny rodzinnej, medycyny podróży i leczenia otyłości. Ukończył z wyróżnieniem Uniwersytet Medyczny w Łodzi oraz studia podyplomowe z medycyny podróży i medycyny ekstremalnej na Uniwersytecie Jagiellońskim.',
+    znanyLekarz: 'https://www.znanylekarz.pl/kacper-mazur-2/lekarz-rodzinny-lekarz-pierwszego-kontaktu/lodz',
+  },
+  {
+    name: 'lek. Klaudia Kubikowska-Mazur',
+    title: 'Dermatolog',
+    bio: 'Leczy ostre i przewlekłe choroby skóry u dorosłych i dzieci - łuszczycę, atopowe zapalenie skóry, trądzik, choroby włosów i paznokci. Specjalizację odbywa w Klinice Dermatologii, Dermatologii Dziecięcej i Onkologicznej szpitala im. Biegańskiego w Łodzi.',
+    znanyLekarz: 'https://www.znanylekarz.pl/klaudia-kubikowska/dermatolog/lodz',
   },
   {
     name: 'Dr n.med. Adam Rafał Poliwczak',
@@ -186,13 +223,13 @@ export const DIETETYCY: Doctor[] = [
 export const KADRA: Doctor[] = [
   {
     name: 'Adam Juszczak',
-    title: 'Dyrektor Zarządzający, Właściciel i współtwórca AmiCare sp. z o.o. sp.k.',
+    title: 'Prezes Zarządu, Właściciel i współtwórca AmiCare sp. z o.o. sp.k.',
     bio: 'Absolwent Uniwersytetu Wrocławskiego. Od 2003 r. aktywnie działający w branży medycznej. Otwarty na nowe wyzwania zarówno w AmiCare jak i w sporcie.',
     photo: 'images/zespol/adam_juszczak.webp',
   },
   {
     name: 'Michał Bytomski',
-    title: 'Prezes Zarządu, Właściciel i współtwórca AmiCare Centrum Medycznego',
+    title: 'Prezes, właściciel i współtwórca AmiCare Centrum Medycznego',
     bio: 'Absolwent Akademii Morskiej w Szczecinie. Wykwalifikowany specjalista od lat działający w branży morskiej.',
     photo: 'images/zespol/michal-bytomski.webp',
   },
@@ -203,16 +240,16 @@ export const KADRA: Doctor[] = [
     photo: 'images/zespol/marlena-serwacinska.webp',
   },
   {
-    name: 'Jakub Majka',
-    title: 'Kierownik Centrum Medycznego ds. usług medycznych',
-    bio: 'Swoją przygodę zawodową rozpoczął właśnie w AmiCare Centrum Medycznym.',
-    photo: 'images/zespol/jakub-majka.webp',
-  },
-  {
     name: 'Anna Góra',
     title: 'Kierownik ośrodka badań klinicznych',
     bio: 'Absolwentka Uniwersytetu Medycznego w Łodzi. Od ponad 20 lat związana z sektorem ochrony zdrowia.',
     photo: 'images/zespol/anna-gora-sm.webp',
+  },
+  {
+    name: 'Jakub Majka',
+    title: 'Kierownik Centrum Medycznego ds. usług medycznych',
+    bio: 'Swoją przygodę zawodową rozpoczął właśnie w AmiCare Centrum Medycznym.',
+    photo: 'images/zespol/jakub-majka.webp',
   },
 ];
 

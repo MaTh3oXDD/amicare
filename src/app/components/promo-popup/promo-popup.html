@@ -1,0 +1,61 @@
+<dialog
+  #dialog
+  class="promo"
+  aria-labelledby="promo-h"
+  (close)="zamknij()"
+  (click)="onBackdropClick($event, dialog)"
+>
+  <div class="promo__panel">
+    <button
+      type="button"
+      class="promo__close"
+      (click)="dialog.close()"
+      [attr.aria-label]="t().zamknij"
+    >
+      ✕
+    </button>
+
+    <span class="mono promo__tag">{{ t().tag }}</span>
+    <h3 id="promo-h" tabindex="-1" autofocus>{{ t().tytul }}</h3>
+    <p class="promo__lead">{{ t().lead }}</p>
+
+    <ul class="promo__lista">
+      @for (p of pozycje; track p.nazwa) {
+        <li class="promo__poz">
+          <span class="promo__nazwa">
+            @if (p.link) {
+              <a [routerLink]="p.link | lnk" (click)="zamknij()">{{
+                t().nazwy[p.nazwa] ?? p.nazwa
+              }}</a>
+            } @else {
+              {{ t().nazwy[p.nazwa] ?? p.nazwa }}
+            }
+          </span>
+          <span class="promo__ceny">
+            <s class="promo__dawniej"
+              ><span class="sr-only">{{ t().wczesniej }}</span
+              >{{ p.dawniej }}</s
+            >
+            <span class="promo__cena"
+              ><span class="sr-only">{{ t().teraz }}</span
+              >{{ p.cena | cena }}</span
+            >
+          </span>
+        </li>
+      }
+    </ul>
+
+    <p class="promo__uwaga">{{ t().uwaga }}</p>
+
+    <div class="promo__akcje">
+      <a href="tel:+48422890250" class="btn btn--solid promo__btn">{{ t().zadzwon }}</a>
+      <a
+        [routerLink]="'/cennik' | lnk"
+        fragment="endoskopia"
+        class="promo__link"
+        (click)="zamknij()"
+        >{{ t().cennik }}</a
+      >
+    </div>
+  </div>
+</dialog>

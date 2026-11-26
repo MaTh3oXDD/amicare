@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;position:relative;color:#1a2333;
+ background:linear-gradient(180deg,#f5f7fa 0%,#eef2f7 22%,#dee5ee 42%,#8fa3c4 62%,#3d5c94 78%,#1d3f78 100%)}
+.scale{position:absolute;top:0;bottom:0;width:150px}
+.scale.l{left:0}.scale.r{right:0}
+.t{position:absolute;display:flex;align-items:center;gap:14px;font-variation-settings:'opsz' 10;font-size:26px;transform:translateY(-50%)}
+.l .t{left:40px}
+.r .t{right:40px;flex-direction:row-reverse}
+.t i{display:block;height:1.5px;background:currentColor;opacity:.55}
+.t.h i{width:22px}.t.m i{width:12px;opacity:.35}
+.l .t b,.r .t b{font-weight:500;font-feature-settings:'tnum'}
+.t.key b{font-weight:700}
+.t.key i{width:44px;opacity:1;height:2px}
+.mid{position:absolute;left:190px;right:190px;top:250px;text-align:center}
+.logo{width:74px;height:74px;display:block;margin:0 auto 54px}
+h1{margin:0;font-weight:640;font-variation-settings:'opsz' 60;font-size:92px;line-height:1.02;letter-spacing:-1.5px;text-wrap:balance;color:#1a2333}
+h1 em{font-style:italic;font-weight:420}
+.lead{margin:40px auto 0;max-width:560px;font-size:31px;line-height:1.42;font-variation-settings:'opsz' 14;color:#4a566b;text-wrap:balance}
+.bottom{position:absolute;left:190px;right:190px;bottom:120px;color:#fff;text-align:center}
+.bottom .row{font-size:30px;line-height:1.5;font-variation-settings:'opsz' 16}
+.bottom .row.big{font-size:40px;font-weight:600;font-variation-settings:'opsz' 40;margin-bottom:6px}
+.bottom .rule{width:60px;height:2px;background:#57b33a;margin:30px auto}
+.bottom .tel{font-size:30px;opacity:.92}
+.bottom .tel b{font-weight:650;letter-spacing:.5px}
+</style></head><body>
+<div class="scale l" id="L"></div>
+<div class="scale r" id="R"></div>
+
+<div class="mid">
+ <img class="logo" src="../../../public/images/logo.webp" alt="">
+ <h1>Na Romanowskiej przyjmujemy <em>do&nbsp;20:00</em></h1>
+ <p class="lead">Wizytę u&nbsp;specjalisty albo badanie można umówić po pracy.</p>
+</div>
+
+<div class="bottom">
+ <div class="row big">Romanowska 55N, Łódź</div>
+ <div class="row">poniedziałek–piątek, 8:00–20:00</div>
+ <div class="rule"></div>
+ <div class="row">Zgierska 249: poniedziałek–piątek, 8:00–16:00</div>
+ <div class="row tel" style="margin-top:14px">Rejestracja <b>42 28 90 250</b>, rejestracja@amicare.pl</div>
+</div>
+
+<script>
+const top0=70,bot=1280,step=(bot-top0)/12;
+function col(h){return h<=13?'#1a2333':(h<=14?'#2a3a5a':'#ffffff')}
+['L','R'].forEach(id=>{
+ const el=document.getElementById(id);
+ for(let h=8;h<=20;h++){
+  const y=top0+(h-8)*step;
+  const d=document.createElement('div');
+  const key=(h===8||h===20||(id==='R'&&h===16));
+  d.className='t h'+(key?' key':'');
+  d.style.top=y+'px';d.style.color=col(h);
+  d.innerHTML='<i></i><b>'+h+':00</b>';
+  el.appendChild(d);
+  if(h<20){const m=document.createElement('div');m.className='t m';m.style.top=(y+step/2)+'px';m.style.color=col(h);m.innerHTML='<i></i>';el.appendChild(m);}
+ }
+});
+</script>
+</body></html>

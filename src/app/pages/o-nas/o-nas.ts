@@ -10,14 +10,20 @@ import { PageHero } from '../../components/page-hero/page-hero';
   styleUrl: './o-nas.scss',
 })
 export class ONas implements OnInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'O nas - AmiCare Centrum Medyczne | Badania kliniczne Łódź, Jelenia Góra',
       description:
-        'AmiCare Centrum Medyczne to nowoczesny ośrodek mający swoje siedziby w Łodzi oraz w Jeleniej Górze. Zajmujemy się głównie badaniami klinicznymi, stale rozszerzając ofertę opieki zdrowotnej.',
+        'AmiCare - centrum medyczne i ośrodek badań klinicznych w Łodzi i Jeleniej Górze. Poznaj zespół, placówki i zakres opieki, jaką prowadzimy.',
       path: '/o-nas',
     });
+
+    this.seo.setBreadcrumbs([{ nazwa: 'O nas', sciezka: '/o-nas' }]);
   }
 }

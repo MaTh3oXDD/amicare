@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;color:#1a2333;position:relative;background:#dee5ee}
+.bg{position:absolute;inset:-60px;background:url(../../../public/images/o-nas/recepcja.webp) center/cover;filter:blur(18px) saturate(.9)}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,63,120,.18),rgba(29,63,120,.45))}
+.card{--r:13px;position:absolute;left:130px;right:130px;top:110px;bottom:110px;background:#fff;
+ -webkit-mask:radial-gradient(var(--r) at 50% 0,#0000 98%,#000) 50% 0/calc(2*var(--r) + 10px) 51% repeat-x,
+       radial-gradient(var(--r) at 50% 100%,#0000 98%,#000) 50% 100%/calc(2*var(--r) + 10px) 51% repeat-x;
+ mask:radial-gradient(var(--r) at 50% 0,#0000 98%,#000) 50% 0/calc(2*var(--r) + 10px) 51% repeat-x,
+       radial-gradient(var(--r) at 50% 100%,#0000 98%,#000) 50% 100%/calc(2*var(--r) + 10px) 51% repeat-x;
+ box-sizing:border-box;padding:84px 70px 0}
+.top{display:flex;justify-content:space-between;align-items:flex-start}
+.top .k{font-style:italic;font-size:27px;color:#3e8424;font-variation-settings:'opsz' 14}
+.top img{width:60px}
+h1{margin:14px 0 50px;font-size:72px;line-height:1.02;font-weight:650;font-variation-settings:'opsz' 60;letter-spacing:-1px}
+.f{margin-bottom:44px}
+.f .l{font-size:28px;color:#4a566b;font-variation-settings:'opsz' 10;margin-bottom:72px}
+.f{margin-bottom:64px!important}
+.opt{display:flex;align-items:center;gap:18px;margin-top:26px;font-size:28px;color:#1a2333;font-variation-settings:'opsz' 12;white-space:nowrap}
+.opt span{flex:none;width:26px;height:26px;border:1.5px solid #4a566b;border-radius:50%}
+.f .line{height:1.5px;background:#1a2333;opacity:.55}
+.f .h{margin-top:12px;font-size:26px;font-style:italic;color:#4a566b;font-variation-settings:'opsz' 10;line-height:1.4}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.perf{position:absolute;left:0;right:0;bottom:290px;height:4px;background:radial-gradient(circle 2.5px,#9aa8bd 98%,transparent) 0 0/18px 4px repeat-x}
+.stub{position:absolute;left:70px;right:70px;bottom:78px;height:180px;display:flex;flex-direction:column;justify-content:flex-end}
+.stub .t{font-size:52px;font-weight:700;font-variation-settings:'opsz' 50;color:#1d3f78;font-feature-settings:'lnum'}
+.stub .s{font-size:26px;color:#4a566b;margin-top:8px;font-variation-settings:'opsz' 10;line-height:1.4}
+</style></head><body>
+<div class="bg"></div>
+<div class="card">
+ <div class="top"><span class="k">karta wizyty</span><img src="../../../public/images/logo.webp" alt=""></div>
+ <h1>Jak umówić wizytę</h1>
+ <div class="row">
+  <div class="f"><div class="l">data</div><div class="line"></div></div>
+  <div class="f"><div class="l">godzina</div><div class="line"></div></div>
+ </div>
+ <div class="f"><div class="l">placówka</div><div class="line"></div>
+  <div class="opt"><span></span>Romanowska 55N, pon–pt 8–20</div>
+  <div class="opt"><span></span>Zgierska 249, pon–pt 8–16</div></div>
+ <div class="perf"></div>
+ <div class="stub">
+  <div class="t">42 28 90 250</div>
+  <div class="s">rejestracja@amicare.pl, amicare.pl<br>Przed wizytą na Romanowskiej prosimy o&nbsp;telefon.</div>
+ </div>
+</div>
+</body></html>

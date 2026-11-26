@@ -10,12 +10,7 @@
     <div class="grid grid--3">
       @for (d of lekarze; track d.name) {
         <div class="osoba">
-          <app-doctor-card [doctor]="d" />
-          @if (hasBiogram(d)) {
-            <a [routerLink]="getDetailUrl(d)" class="osoba__more mono">
-              zobacz więcej +
-            </a>
-          }
+          <app-doctor-card [doctor]="d" [link]="profilUrl(d)" />
         </div>
       }
     </div>
@@ -28,12 +23,7 @@
     <div class="grid grid--3">
       @for (d of kadra; track d.name) {
         <div class="osoba">
-          <app-doctor-card [doctor]="d" />
-          @if (hasBiogram(d)) {
-            <a [routerLink]="getDetailUrl(d)" class="osoba__more mono">
-              zobacz więcej +
-            </a>
-          }
+          <app-doctor-card [doctor]="d" [link]="profilUrl(d)" />
         </div>
       }
     </div>
@@ -46,12 +36,7 @@
     <div class="grid grid--3">
       @for (d of koordynatorzy; track d.name) {
         <div class="osoba">
-          <app-doctor-card [doctor]="d" />
-          @if (hasBiogram(d)) {
-            <a [routerLink]="getDetailUrl(d)" class="osoba__more mono">
-              zobacz więcej +
-            </a>
-          }
+          <app-doctor-card [doctor]="d" [link]="profilUrl(d)" />
         </div>
       }
     </div>
@@ -64,13 +49,15 @@
     <ul class="staff">
       @for (d of pielegniarki; track d.name) {
         <li>
-          <strong>{{ d.name }}</strong>
-          <span class="staff__meta">
-            {{ d.title }}
-            @if (hasBiogram(d)) {
-              <a [routerLink]="getDetailUrl(d)" class="osoba__more mono">więcej +</a>
-            }
-          </span>
+          @if (profilUrl(d); as url) {
+            <a class="staff__link" [routerLink]="url">
+              <strong>{{ d.name }}</strong>
+              <span class="staff__meta">{{ d.title }}</span>
+            </a>
+          } @else {
+            <strong>{{ d.name }}</strong>
+            <span class="staff__meta">{{ d.title }}</span>
+          }
         </li>
       }
     </ul>

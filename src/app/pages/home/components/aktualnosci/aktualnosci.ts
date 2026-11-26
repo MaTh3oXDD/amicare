@@ -4,10 +4,12 @@ import {
   ElementRef,
   NgZone,
   OnDestroy,
+  computed,
   inject,
   viewChild,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { Jezyki } from '../../../../i18n/lang';
 
 const AUTOPLAY_INTERVAL_MS = 3200;
 const END_THRESHOLD_PX = 4;
@@ -18,6 +20,132 @@ interface Wpis {
   link: string;
   tag: string;
 }
+
+const WPISY_PL: Wpis[] = [
+  {
+    tytul: 'Badanie kliniczne - Miastenia Gravis',
+    obraz: 'images/badania/miastenia-gravis.webp',
+    link: '/badania-kliniczne',
+    tag: 'Badania kliniczne',
+  },
+  {
+    tytul: 'Badanie kliniczne - Gastropareza',
+    obraz: 'images/badania/gastropareza.webp',
+    link: '/badania-kliniczne',
+    tag: 'Badania kliniczne',
+  },
+  {
+    tytul: 'Wrzodziejące zapalenie jelita grubego - Jelenia Góra',
+    obraz: 'images/badania/wzjg.webp',
+    link: '/placowki/jelenia-gora',
+    tag: 'Jelenia Góra',
+  },
+  {
+    tytul: 'Choroba Leśniowskiego-Crohna - Jelenia Góra',
+    obraz: 'images/badania/crohn.webp',
+    link: '/placowki/jelenia-gora',
+    tag: 'Jelenia Góra',
+  },
+  {
+    tytul: 'Badanie kliniczne - Łuszczyca',
+    obraz: 'images/badania/luszczyca.webp',
+    link: '/badania-kliniczne',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Badanie kliniczne - Trądzik',
+    obraz: 'images/badania/tradzik.webp',
+    link: '/badania-kliniczne',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Badanie kliniczne - Trądzik odwrócony',
+    obraz: 'images/badania/tradzik-odwrocony.webp',
+    link: '/badania-kliniczne',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Badania wątrobowe - stłuszczenie wątroby',
+    obraz: 'images/badania/watroba.webp',
+    link: '/badania-kliniczne',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Badanie kliniczne - Świerzbiączka guzkowata',
+    obraz: 'images/badania/swierzbiaczka.webp',
+    link: '/badania-kliniczne',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Cennik - dr n. med. Rafał Drozda',
+    obraz: 'images/badania/cennik-drozda.webp',
+    link: '/konsultacje-specjalistyczne/gastroenterologia',
+    tag: 'Cennik',
+  },
+];
+
+const WPISY_EN: Wpis[] = [
+  {
+    tytul: 'Clinical trial - Myasthenia gravis',
+    obraz: 'images/badania/miastenia-gravis.webp',
+    link: '/en/clinical-trials',
+    tag: 'Clinical trials',
+  },
+  {
+    tytul: 'Clinical trial - Gastroparesis',
+    obraz: 'images/badania/gastropareza.webp',
+    link: '/en/clinical-trials',
+    tag: 'Clinical trials',
+  },
+  {
+    tytul: 'Ulcerative colitis - Jelenia Góra',
+    obraz: 'images/badania/wzjg.webp',
+    link: '/en/locations/jelenia-gora',
+    tag: 'Jelenia Góra',
+  },
+  {
+    tytul: 'Crohn’s disease - Jelenia Góra',
+    obraz: 'images/badania/crohn.webp',
+    link: '/en/locations/jelenia-gora',
+    tag: 'Jelenia Góra',
+  },
+  {
+    tytul: 'Clinical trial - Psoriasis',
+    obraz: 'images/badania/luszczyca.webp',
+    link: '/en/clinical-trials',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Clinical trial - Acne',
+    obraz: 'images/badania/tradzik.webp',
+    link: '/en/clinical-trials',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Clinical trial - Hidradenitis suppurativa',
+    obraz: 'images/badania/tradzik-odwrocony.webp',
+    link: '/en/clinical-trials',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Liver trials - fatty liver disease',
+    obraz: 'images/badania/watroba.webp',
+    link: '/en/clinical-trials',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Clinical trial - Prurigo nodularis',
+    obraz: 'images/badania/swierzbiaczka.webp',
+    link: '/en/clinical-trials',
+    tag: 'Łódź',
+  },
+  {
+    tytul: 'Prices - Dr Rafał Drozda, MD, PhD',
+    obraz: 'images/badania/cennik-drozda.webp',
+    link: '/en/specialist-consultations/gastroenterologia',
+    tag: 'Prices',
+  },
+];
 
 @Component({
   selector: 'app-aktualnosci',
@@ -33,68 +161,9 @@ export class Aktualnosci implements AfterViewInit, OnDestroy {
   private reducedMotion =
     typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  protected readonly wpisy: Wpis[] = [
-    {
-      tytul: 'Badanie kliniczne - Miastenia Gravis',
-      obraz: 'images/badania/miastenia-gravis.webp',
-      link: '/badania-kliniczne',
-      tag: 'Badania kliniczne',
-    },
-    {
-      tytul: 'Badanie kliniczne - Gastropareza',
-      obraz: 'images/badania/gastropareza.webp',
-      link: '/badania-kliniczne',
-      tag: 'Badania kliniczne',
-    },
-    {
-      tytul: 'Wrzodziejące zapalenie jelita grubego - Jelenia Góra',
-      obraz: 'images/badania/wzjg.webp',
-      link: '/placowki/jelenia-gora',
-      tag: 'Jelenia Góra',
-    },
-    {
-      tytul: 'Choroba Leśniowskiego-Crohna - Jelenia Góra',
-      obraz: 'images/badania/crohn.webp',
-      link: '/placowki/jelenia-gora',
-      tag: 'Jelenia Góra',
-    },
-    {
-      tytul: 'Badanie kliniczne - Łuszczyca',
-      obraz: 'images/badania/luszczyca.webp',
-      link: '/badania-kliniczne',
-      tag: 'Łódź',
-    },
-    {
-      tytul: 'Badanie kliniczne - Trądzik',
-      obraz: 'images/badania/tradzik.webp',
-      link: '/badania-kliniczne',
-      tag: 'Łódź',
-    },
-    {
-      tytul: 'Badanie kliniczne - Trądzik odwrócony',
-      obraz: 'images/badania/tradzik-odwrocony.webp',
-      link: '/badania-kliniczne',
-      tag: 'Łódź',
-    },
-    {
-      tytul: 'Badania wątrobowe - stłuszczenie wątroby',
-      obraz: 'images/badania/watroba.webp',
-      link: '/badania-kliniczne',
-      tag: 'Łódź',
-    },
-    {
-      tytul: 'Badanie kliniczne - Świerzbiączka guzkowata',
-      obraz: 'images/badania/swierzbiaczka.webp',
-      link: '/badania-kliniczne',
-      tag: 'Łódź',
-    },
-    {
-      tytul: 'Cennik - dr n. med. Rafał Drozda',
-      obraz: 'images/badania/cennik-drozda.webp',
-      link: '/konsultacje-specjalistyczne/gastroenterologia',
-      tag: 'Cennik',
-    },
-  ];
+  private readonly jezyki = inject(Jezyki);
+  protected readonly en = computed(() => this.jezyki.jezyk() === 'en');
+  protected readonly wpisy = computed(() => (this.en() ? WPISY_EN : WPISY_PL));
 
   przewin(kierunek: 1 | -1): void {
     const el = this.track().nativeElement;

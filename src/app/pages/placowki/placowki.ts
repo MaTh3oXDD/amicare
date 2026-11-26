@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 import { Seo } from '../../services/seo';
 import { PageHero } from '../../components/page-hero/page-hero';
 import { PLACOWKI } from '../../models/placowka';
+import { listaPlacowekSchema } from '../../utils/placowka-schema';
 
 @Component({
   selector: 'app-placowki',
@@ -11,7 +12,7 @@ import { PLACOWKI } from '../../models/placowka';
   styleUrl: './placowki.scss',
 })
 export class Placowki implements OnInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
 
   protected readonly placowki = PLACOWKI;
   private readonly openSlugs = signal<ReadonlySet<string>>(new Set());
@@ -29,11 +30,21 @@ export class Placowki implements OnInit {
   }
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Placówki - AmiCare | Łódź Romanowska, Łódź Zgierska, Jelenia Góra',
       description:
-        'Trzy placówki AmiCare: Centrum Medyczne Łódź Romanowska 55N, Centrum Medyczne Łódź Zgierska 249 oraz Ośrodek Badań Klinicznych w Jeleniej Górze. Telefon: +48 42 28 90 250.',
+        'Trzy placówki AmiCare: Łódź Romanowska 55N, Łódź Zgierska 249 i Ośrodek Badań Klinicznych w Jeleniej Górze. Tel. 42 28 90 250.',
       path: '/placowki',
     });
+
+    this.seo.setBreadcrumbs([{ nazwa: 'Placówki', sciezka: '/placowki' }]);
+    this.seo.setJsonLd(
+      'ld-placowki',
+      listaPlacowekSchema(PLACOWKI, 'Placówki AmiCare - Łódź i Jelenia Góra'),
+    );
   }
 }

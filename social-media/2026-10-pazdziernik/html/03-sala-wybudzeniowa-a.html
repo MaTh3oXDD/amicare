@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;color:#1a2333;position:relative;background:radial-gradient(ellipse 80% 55% at 50% 42%,#ffffff 0%,#f5f7fa 60%,#e8eef4 100%)}
+h1{position:absolute;left:96px;right:96px;top:96px;margin:0;text-align:center;font-size:62px;line-height:1.1;font-weight:400;font-variation-settings:'opsz' 54;color:#1d3f78;text-wrap:balance}
+svg{position:absolute;left:190px;top:270px}
+.center{position:absolute;left:190px;top:270px;width:700px;height:700px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.center .ok{font-size:40px;font-style:italic;color:#4a566b;font-variation-settings:'opsz' 30}
+.center .one{font-size:250px;line-height:.9;font-weight:300;font-variation-settings:'opsz' 60;color:#1a2333;margin:4px 0 6px}
+.center .h{font-size:46px;font-weight:400;font-variation-settings:'opsz' 40;color:#1a2333}
+.desc{position:absolute;left:120px;right:120px;top:1020px;margin:0;text-align:center;font-size:31px;line-height:1.5;font-variation-settings:'opsz' 12;color:#4a566b;text-wrap:balance}
+.desc em{color:#1a2333}
+.logo{position:absolute;left:50%;bottom:64px;width:72px;margin-left:-36px}
+</style></head><body>
+<h1>Po sedacji zostajesz pod opieką na sali wybudzeniowej</h1>
+<svg width="700" height="700" viewBox="0 0 700 700">
+ <g id="ticks" stroke="#9aa7bb" stroke-width="1.5"></g>
+ <circle cx="350" cy="350" r="300" fill="none" stroke="#dee5ee" stroke-width="2"/>
+ <circle cx="350" cy="350" r="300" fill="none" stroke="#57b33a" stroke-width="6" stroke-linecap="round"
+  stroke-dasharray="1860 2000" transform="rotate(-90 350 350)"/>
+ <circle cx="350" cy="50" r="10" fill="#fff" stroke="#57b33a" stroke-width="4"/>
+</svg>
+<div class="center"><span class="ok">ok.</span><span class="one">1</span><span class="h">godzina</span></div>
+<p class="desc">Każde stanowisko ma aparaturę do monitorowania czynności życiowych, a&nbsp;personel jest obok. <em>Tego dnia nie prowadzisz auta.</em></p>
+<img class="logo" src="../../../public/images/logo.webp" alt="">
+<script>
+const g=document.getElementById('ticks');
+for(let i=0;i<60;i++){const a=i*6*Math.PI/180,long=i%5===0,r1=long?318:322,r2=long?346:334;
+const l=document.createElementNS('http://www.w3.org/2000/svg','line');
+l.setAttribute('x1',350+r1*Math.sin(a));l.setAttribute('y1',350-r1*Math.cos(a));
+l.setAttribute('x2',350+r2*Math.sin(a));l.setAttribute('y2',350-r2*Math.cos(a));
+if(long)l.setAttribute('stroke','#3d5c94');g.appendChild(l);}
+</script>
+</body></html>

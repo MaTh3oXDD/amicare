@@ -1,5 +1,14 @@
-import { DIAGNOSTYKA } from '../../badania-diagnostyczne/models/diagnostyka-data';
-import { SPECJALIZACJE } from '../../specjalizacja/models/specjalizacja-data';
+import {
+  DIAGNOSTYKA,
+  DiagnostykaEntry,
+} from '../../badania-diagnostyczne/models/diagnostyka-data';
+import {
+  CennikPozycja,
+  SPECJALIZACJE,
+  SpecjalizacjaInfo,
+} from '../../specjalizacja/models/specjalizacja-data';
+import { SPECJALIZACJE_EN } from '../../../i18n/specjalizacje.en';
+import { DIAGNOSTYKA_EN } from '../../../i18n/diagnostyka.en';
 
 export interface CennikWiersz {
   usluga: string;
@@ -63,50 +72,62 @@ function cena(wartosc: string): string {
 
 const NAGLOWKI_ENDOSKOPII = ['Gastroskopia', 'Kolonoskopia', 'Kolonoskopia + Gastroskopia'];
 
-function zbudujKonsultacje(): CennikGrupa[] {
-  return SPECJALIZACJE.flatMap((s) => {
-    const tabele = s.cenniki.filter((t) => !NAGLOWKI_ENDOSKOPII.includes(t.naglowek ?? ''));
-    if (!tabele.length) return [];
+/* Builder dostaje dane w danym języku (`spec`, `diag`) i zawsze dane polskie
+   (`SPECJALIZACJE`, `DIAGNOSTYKA`). Linki i podział na sekcje liczymy z wersji
+   polskiej, a teksty bierzemy z tej samej pozycji (ten sam indeks) w wersji
+   językowej - dlatego pliki *.en.ts muszą trzymać kolejność 1:1. */
+function wiersz(p: CennikPozycja, pPl: CennikPozycja): CennikWiersz {
+  return {
+    usluga: p.usluga,
+    cena: cena(p.cena),
+    cenaWeekend: p.cenaWeekend ? cena(p.cenaWeekend) : undefined,
+    link: podstronaDla(pPl.usluga),
+  };
+}
+
+function zbudujKonsultacje(spec: SpecjalizacjaInfo[]): CennikGrupa[] {
+  return SPECJALIZACJE.flatMap((sPl, i) => {
+    const s = spec[i];
+    const indeksy = sPl.cenniki
+      .map((t, j) => (NAGLOWKI_ENDOSKOPII.includes(t.naglowek ?? '') ? -1 : j))
+      .filter((j) => j >= 0);
+    if (!indeksy.length) return [];
 
     return [
       {
         tytul: s.nazwa,
-        link: `/konsultacje-specjalistyczne/${s.slug}`,
-        weekend: tabele.some((t) => t.weekend),
-        wiersze: tabele.flatMap((t) =>
-          t.pozycje.map((p) => ({
-            usluga: p.usluga,
-            cena: cena(p.cena),
-            cenaWeekend: p.cenaWeekend ? cena(p.cenaWeekend) : undefined,
-            link: podstronaDla(p.usluga),
-          })),
+        link: `/konsultacje-specjalistyczne/${sPl.slug}`,
+        weekend: indeksy.some((j) => sPl.cenniki[j].weekend),
+        wiersze: indeksy.flatMap((j) =>
+          s.cenniki[j].pozycje.map((p, k) => wiersz(p, sPl.cenniki[j].pozycje[k])),
         ),
       },
     ];
   });
 }
 
-function zbudujEndoskopie(): CennikGrupa[] {
-  const gastro = SPECJALIZACJE.find((s) => s.slug === 'gastroenterologia');
-  if (!gastro) return [];
+function zbudujEndoskopie(spec: SpecjalizacjaInfo[]): CennikGrupa[] {
+  const i = SPECJALIZACJE.findIndex((s) => s.slug === 'gastroenterologia');
+  if (i < 0) return [];
+  const gastroPl = SPECJALIZACJE[i];
+  const gastro = spec[i];
 
-  return gastro.cenniki
-    .filter((t) => NAGLOWKI_ENDOSKOPII.includes(t.naglowek ?? ''))
-    .map((t) => ({
-      tytul: t.naglowek ?? '',
-      link: podstronaDla(t.naglowek ?? '') ?? '/pracownia-endoskopii',
-      weekend: t.weekend,
-      wiersze: t.pozycje.map((p) => ({
-        usluga: p.usluga,
-        cena: cena(p.cena),
-        cenaWeekend: p.cenaWeekend ? cena(p.cenaWeekend) : undefined,
-        link: podstronaDla(p.usluga),
-      })),
-    }));
+  return gastroPl.cenniki.flatMap((tPl, j) => {
+    if (!NAGLOWKI_ENDOSKOPII.includes(tPl.naglowek ?? '')) return [];
+    const t = gastro.cenniki[j];
+    return [
+      {
+        tytul: t.naglowek ?? '',
+        link: podstronaDla(tPl.naglowek ?? '') ?? '/pracownia-endoskopii',
+        weekend: tPl.weekend,
+        wiersze: t.pozycje.map((p, k) => wiersz(p, tPl.pozycje[k])),
+      },
+    ];
+  });
 }
 
-function zbudujDiagnostyke(): CennikGrupa[] {
-  return DIAGNOSTYKA.flatMap((d) => {
+function zbudujDiagnostyke(diag: DiagnostykaEntry[]): CennikGrupa[] {
+  return diag.flatMap((d) => {
     const blok = d.bloki.find((b) => b.typ === 'cena');
     if (!blok || blok.typ !== 'cena') return [];
 
@@ -121,26 +142,53 @@ function zbudujDiagnostyke(): CennikGrupa[] {
   });
 }
 
-export const CENNIK: CennikSekcja[] = [
-  {
-    id: 'endoskopia',
+function zbudujCennik(
+  spec: SpecjalizacjaInfo[],
+  diag: DiagnostykaEntry[],
+  t: Record<'endoskopia' | 'konsultacje' | 'diagnostyka', Omit<CennikSekcja, 'id' | 'grupy'>>,
+): CennikSekcja[] {
+  return [
+    { id: 'endoskopia', ...t.endoskopia, grupy: zbudujEndoskopie(spec) },
+    { id: 'konsultacje', ...t.konsultacje, grupy: zbudujKonsultacje(spec) },
+    { id: 'diagnostyka', ...t.diagnostyka, grupy: zbudujDiagnostyke(diag) },
+  ].filter((s) => s.grupy.length);
+}
+
+export const CENNIK: CennikSekcja[] = zbudujCennik(SPECJALIZACJE, DIAGNOSTYKA, {
+  endoskopia: {
     tytul: 'Pracownia endoskopii',
     opis: 'Gastroskopia i kolonoskopia w znieczuleniu miejscowym, analgosedacji lub znieczuleniu ogólnym.',
     etykietaLinku: 'opis badania',
-    grupy: zbudujEndoskopie(),
   },
-  {
-    id: 'konsultacje',
+  konsultacje: {
     tytul: 'Konsultacje specjalistyczne',
     opis: 'Wizyty u specjalistów oraz badania wykonywane podczas konsultacji.',
     etykietaLinku: 'o specjalizacji',
-    grupy: zbudujKonsultacje(),
   },
-  {
-    id: 'diagnostyka',
+  diagnostyka: {
     tytul: 'Badania diagnostyczne i pakiety',
     opis: 'Pakiety diagnostyczne i terapie wyceniane indywidualnie.',
     etykietaLinku: 'co obejmuje',
-    grupy: zbudujDiagnostyke(),
   },
-].filter((s) => s.grupy.length);
+});
+
+export const CENNIK_EN: CennikSekcja[] = zbudujCennik(SPECJALIZACJE_EN, DIAGNOSTYKA_EN, {
+  endoskopia: {
+    tytul: 'Endoscopy unit',
+    opis: 'Gastroscopy and colonoscopy under local anaesthesia, sedation or general anaesthesia.',
+    etykietaLinku: 'about the test',
+  },
+  konsultacje: {
+    tytul: 'Specialist consultations',
+    opis: 'Specialist visits and tests done during consultations.',
+    etykietaLinku: 'about the specialty',
+  },
+  diagnostyka: {
+    tytul: 'Diagnostic tests and packages',
+    opis: 'Diagnostic packages and individually priced therapies.',
+    etykietaLinku: 'what it includes',
+  },
+});
+
+export const cennikDla = (jezyk: 'pl' | 'en'): CennikSekcja[] =>
+  jezyk === 'en' ? CENNIK_EN : CENNIK;

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;color:#1a2333;position:relative;
+ background:radial-gradient(ellipse 620px 520px at 92% 60%,rgba(87,179,58,.13),transparent 70%),
+ radial-gradient(ellipse 700px 500px at 0% 0%,rgba(222,229,238,.9),transparent 70%),#f5f7fa}
+.logo{position:absolute;left:86px;top:86px;width:66px}
+h1{position:absolute;left:86px;right:86px;top:196px;margin:0;font-size:84px;line-height:1.03;font-weight:640;font-variation-settings:'opsz' 60;letter-spacing:-1.2px;text-wrap:balance}
+.paths{position:absolute;left:86px;right:86px;top:540px}
+.path{position:relative;height:190px}
+.path .line{position:absolute;left:0;right:0;top:38px;height:3px;border-radius:2px}
+.dot{position:absolute;top:22px;width:34px;height:34px;border-radius:50%;transform:translateX(-50%)}
+.cap{position:absolute;top:82px;transform:translateX(-50%);text-align:center;font-size:27px;line-height:1.3;font-variation-settings:'opsz' 12;width:300px}
+.old{color:#8a95a8}
+.old .line{background:repeating-linear-gradient(90deg,#b7c2d2 0 14px,transparent 14px 26px)}
+.old .dot{background:#f5f7fa;border:3px solid #b7c2d2}
+.old .strike{position:absolute;left:-10px;right:-10px;top:39px;height:0}
+.old .tag{position:absolute;right:0;top:-38px;font-style:italic;font-size:28px;font-variation-settings:'opsz' 16;color:#8a95a8;text-decoration:line-through;text-decoration-thickness:2px}
+.new .line{background:#3e8424}
+.new .dot{background:#57b33a;width:52px;height:52px;top:13px;box-shadow:0 0 0 10px rgba(87,179,58,.18)}
+.new .cap{color:#1a2333}
+.new .cap b{font-weight:680}
+.new .tag{position:absolute;right:0;top:-38px;font-style:italic;font-size:28px;color:#3e8424;font-variation-settings:'opsz' 16;font-weight:500}
+.text{position:absolute;left:86px;right:86px;top:975px;display:grid;grid-template-columns:1fr 1fr;gap:60px;font-size:28px;line-height:1.45;font-variation-settings:'opsz' 12;color:#4a566b}
+.text p{margin:0}
+.text b{color:#1a2333;font-weight:640}
+.foot{position:absolute;left:86px;right:86px;bottom:70px;white-space:nowrap;border-top:1px solid #dee5ee;padding-top:22px;font-size:26px;color:#4a566b;font-variation-settings:'opsz' 10}
+</style></head><body>
+<img class="logo" src="../../../public/images/logo.webp" alt="">
+<h1>Polip usuwamy podczas tego samego badania</h1>
+
+<div class="paths">
+ <div class="path old">
+  <span class="tag">dwa terminy</span>
+  <div class="line"></div>
+  <span class="dot" style="left:17px"></span>
+  <span class="dot" style="left:calc(100% - 17px)"></span>
+  <div class="cap" style="left:130px">badanie</div>
+  <div class="cap" style="left:calc(100% - 150px)">osobna wizyta na&nbsp;usunięcie polipa</div>
+ </div>
+ <div class="path new" style="margin-top:40px">
+  <span class="tag">jeden termin</span>
+  <div class="line" style="right:auto;width:50%;"></div>
+  <span class="dot" style="left:50%"></span>
+  <div class="cap" style="left:50%;width:520px"><b>gastroskopia lub kolonoskopia</b><br>i&nbsp;usunięcie polipa w&nbsp;trakcie</div>
+ </div>
+</div>
+
+<div class="text">
+ <p><b>Tor wizyjny Fujifilm</b> daje obraz w&nbsp;wysokiej rozdzielczości podczas gastroskopii i&nbsp;kolonoskopii.</p>
+ <p><b>Diatermia EMED</b> pozwala usunąć polipa prądem o&nbsp;wysokiej częstotliwości i&nbsp;zatamować drobne krwawienie w&nbsp;trakcie badania.</p>
+</div>
+<div class="foot">Pracownia endoskopii: Romanowska 55N. Tel. 42 28 90 250</div>
+</body></html>

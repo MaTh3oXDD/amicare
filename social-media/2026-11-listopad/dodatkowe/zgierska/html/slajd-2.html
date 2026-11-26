@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+*{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+body{color:#1a2333;position:relative;
+background:
+radial-gradient(ellipse at 8% 0%,rgba(255,255,255,.85),transparent 55%),
+radial-gradient(ellipse at 105% 105%,rgba(61,92,148,.22),transparent 60%),
+repeating-linear-gradient(0deg,rgba(29,63,120,.03) 0 1px,transparent 1px 3px),
+repeating-linear-gradient(90deg,rgba(29,63,120,.025) 0 1px,transparent 1px 4px),
+#dee5ee}
+.shadow{position:absolute;width:260px;height:1900px;top:-300px;background:rgba(19,40,77,.10);filter:blur(38px);transform:rotate(28deg)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.4;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .14 0 0 0 0 .19 0 0 0 0 .28 0 0 0 .45 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.head{position:absolute;left:96px;top:130px;width:400px}
+.kicker{font-size:34px;color:#3e8424;margin:0 0 22px;letter-spacing:.01em}
+h2{font-size:66px;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance;color:#1d3f78}
+ul{position:absolute;left:560px;right:96px;top:140px;list-style:none;margin:0;padding:0}
+li{font-size:44px;line-height:1;padding:28px 0 28px;border-bottom:1px solid rgba(61,92,148,.35)}
+li:first-child{border-top:1px solid rgba(61,92,148,.35)}
+.note{position:absolute;left:96px;width:600px;bottom:150px;padding-left:24px;border-left:2px solid #57b33a;font-size:36px;line-height:1.45;color:#4a566b;margin:0}
+.count{position:absolute;right:96px;bottom:86px;font-size:31px;color:#7d8aa0}
+</style></head><body>
+<div class="shadow" style="left:560px"></div><div class="shadow" style="left:900px;width:140px"></div>
+<div class="head">
+<p class="kicker">Kto przyjmuje</p>
+<h2>Siedem specjalizacji, jeden adres.</h2>
+</div>
+<ul>
+<li>Gastroenterolog</li><li>Hepatolog</li><li>Kardiolog</li><li>Reumatolog</li><li>Internista</li><li>Psycholog</li><li>Dietetyk</li>
+</ul>
+<p class="note">Gastroskopię i&nbsp;kolonoskopię wykonujemy w&nbsp;pracowni przy Romanowskiej 55N.</p>
+<div class="count">2/3</div>
+<div class="grain"></div>
+</body></html>

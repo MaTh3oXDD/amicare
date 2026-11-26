@@ -1,6 +1,8 @@
 <app-page-hero
   title="Cennik"
   lead="Ceny badań endoskopowych, konsultacji i pakietów diagnostycznych. Kliknij nazwę, aby przejść do opisu badania i przygotowania."
+  photo="images/przychodnia/recepcja-detal.webp"
+  ubezpieczenie="badanie"
 />
 
 <section class="section">
@@ -21,6 +23,8 @@
     </aside>
 
     <div class="cennik-tresc">
+      <app-notka-ubezpieczenie wariant="cennik" />
+
       @for (s of sekcje; track s.id) {
         <section class="cennik-sekcja" [id]="s.id" [attr.aria-labelledby]="s.id + '-h'">
           <span class="eyebrow" [id]="s.id + '-h'">{{ s.tytul }}</span>
@@ -54,13 +58,13 @@
                                a gdy jej nie ma - do strony grupy -->
                           <a [routerLink]="w.link ?? g.link">{{ w.usluga }}</a>
                         </td>
-                        <td [attr.data-etykieta]="g.weekend ? 'Dni robocze' : 'Cena'">{{ w.cena }}</td>
+                        <td [attr.data-etykieta]="g.weekend ? 'Dni robocze' : 'Cena'">{{ w.cena | cena }}</td>
                         @if (g.weekend) {
                           <td data-etykieta="Weekend">
                             @if (w.cenaWeekend === 'n/d') {
                               <span class="cennik__brak">niedostępne</span>
                             } @else {
-                              {{ w.cenaWeekend ?? w.cena }}
+                              {{ w.cenaWeekend ?? w.cena | cena }}
                             }
                           </td>
                         }
@@ -87,3 +91,5 @@
     </div>
   </div>
 </section>
+
+<app-pasek-ubezpieczen pytanie="Sprawdź, czy Twój pakiet obejmuje to świadczenie" />

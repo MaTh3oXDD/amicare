@@ -82,3 +82,22 @@
     color: inherit;
   }
 }
+
+/* Na stronie placówki formularz musi od razu mówić, dokąd trafi zgłoszenie -
+   ten sam formularz obsługuje trzy różne rejestracje. */
+.form__placowka {
+  margin: 0 0 1.2rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--c-mist);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-green-ink);
+}
+
+/* Zgoda RODO to drobny druk - bez podkreślenia link do polityki ginie w bloku tekstu. */
+.form__check a {
+  text-decoration: underline;
+  text-decoration-color: var(--c-mist);
+  text-underline-offset: 0.18em;
+}

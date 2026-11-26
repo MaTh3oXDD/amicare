@@ -15,6 +15,11 @@ export const serverRoutes: ServerRoute[] = [
     getPrerenderParams: async () => PLACOWKI.map((p) => ({ slug: p.slug })),
   },
   {
+    path: 'en/locations/:slug',
+    renderMode: RenderMode.Prerender,
+    getPrerenderParams: async () => PLACOWKI.map((p) => ({ slug: p.slug })),
+  },
+  {
     path: 'konsultacje-specjalistyczne/:slug',
     renderMode: RenderMode.Prerender,
     getPrerenderParams: async () => SPECJALIZACJE.map((s) => ({ slug: s.slug })),
@@ -23,8 +28,7 @@ export const serverRoutes: ServerRoute[] = [
     /* Tylko badania z opisem mają slug - reszta żyje wyłącznie na liście. */
     path: 'badania-kliniczne/:slug',
     renderMode: RenderMode.Prerender,
-    getPrerenderParams: async () =>
-      BADANIA.filter((b) => b.slug).map((b) => ({ slug: b.slug! })),
+    getPrerenderParams: async () => BADANIA.filter((b) => b.slug).map((b) => ({ slug: b.slug! })),
   },
   {
     path: 'badania-diagnostyczne/:slug',
@@ -35,6 +39,29 @@ export const serverRoutes: ServerRoute[] = [
     /* Dietetycy celowo pominięci - pokazuje ich strona specjalizacji,
        ale zespol-detail ich nie obsługuje, więc nie mają własnego adresu. */
     path: 'o-nas/zespol/:slug',
+    renderMode: RenderMode.Prerender,
+    getPrerenderParams: async () =>
+      [...LEKARZE, ...KADRA, ...KOORDYNATORZY, ...PIELEGNIARKI].map((d) => ({
+        slug: slugify(d.name),
+      })),
+  },
+  {
+    path: 'en/specialist-consultations/:slug',
+    renderMode: RenderMode.Prerender,
+    getPrerenderParams: async () => SPECJALIZACJE.map((s) => ({ slug: s.slug })),
+  },
+  {
+    path: 'en/clinical-trials/:slug',
+    renderMode: RenderMode.Prerender,
+    getPrerenderParams: async () => BADANIA.filter((b) => b.slug).map((b) => ({ slug: b.slug! })),
+  },
+  {
+    path: 'en/diagnostic-tests/:slug',
+    renderMode: RenderMode.Prerender,
+    getPrerenderParams: async () => DIAGNOSTYKA.map((b) => ({ slug: b.slug })),
+  },
+  {
+    path: 'en/about-us/team/:slug',
     renderMode: RenderMode.Prerender,
     getPrerenderParams: async () =>
       [...LEKARZE, ...KADRA, ...KOORDYNATORZY, ...PIELEGNIARKI].map((d) => ({

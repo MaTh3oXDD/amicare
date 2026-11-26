@@ -12,11 +12,15 @@ import { schematZabiegu } from '../../../utils/schema-zabieg';
   styleUrl: './kolonoskopia.scss',
 })
 export class Kolonoskopia implements OnInit, AfterViewInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
   private host = inject(ElementRef<HTMLElement>);
   private destroyRef = inject(DestroyRef);
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Kolonoskopia - Pracownia Endoskopii AmiCare Łódź',
       description:

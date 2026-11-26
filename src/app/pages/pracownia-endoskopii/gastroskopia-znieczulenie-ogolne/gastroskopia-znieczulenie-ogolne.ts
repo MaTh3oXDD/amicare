@@ -12,15 +12,19 @@ import { schematZabiegu } from '../../../utils/schema-zabieg';
   styleUrl: './gastroskopia-znieczulenie-ogolne.scss',
 })
 export class GastroskopiaZnieczulenieOgolne implements OnInit, AfterViewInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
   private host = inject(ElementRef<HTMLElement>);
   private destroyRef = inject(DestroyRef);
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Gastroskopia w znieczuleniu ogólnym - Pracownia Endoskopii AmiCare Łódź',
       description:
-        'Gastroskopia w znieczuleniu ogólnym w AmiCare Łódź - badanie górnego odcinka przewodu pokarmowego z udziałem anestezjologa. Przygotowanie, badania przed zabiegiem, cennik i rezerwacja wizyty.',
+        'Gastroskopia w znieczuleniu ogólnym w Łodzi, z anestezjologiem. Przygotowanie, badania przed zabiegiem, cennik i rezerwacja.',
       path: '/pracownia-endoskopii/gastroskopia-znieczulenie-ogolne',
     });
 

@@ -52,3 +52,7 @@ public/amicare-zrodla-foto/
 # Sekrety backendu formularzy
 server/.env
 server/node_modules/
+
+# Konfiguracja formularzy PHP - hasło skrzynki, nigdy w repo
+/amicare-config.php
+/deploy/amicare-config.php

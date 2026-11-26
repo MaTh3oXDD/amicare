@@ -66,7 +66,7 @@
   RewriteRule ^dziekujemy-za-wiadomosc/?$ /kontakt [R=301,L]
   RewriteRule ^dziekujemy-za-zgloszenie/?$ /badania-kliniczne [R=301,L]
   RewriteRule ^en/about-clinical-trials/?$ /badania-kliniczne [R=301,L]
-  RewriteRule ^en/about-us/?$ /o-nas [R=301,L]
+  # /en/about-us/ -> /en/about-us (obsluguje ogolna regula obcinajaca ukosnik)
   RewriteRule ^en/clinical-trials-currently-in-progress-and-eligibility-surveys/?$ /badania-kliniczne [R=301,L]
   RewriteRule ^en/contact-us/?$ /kontakt [R=301,L]
   RewriteRule ^en/home-2/?$ / [R=301,L]
@@ -136,7 +136,7 @@
   RewriteRule ^o-nas/gratulacje-dla-glownego-badacza-i-calego-zespolu/?$ /o-nas [R=301,L]
   # /o-nas/zespol/ -> /o-nas/zespol (obsluguje ogolna regula obcinajaca ukosnik)
   # /o-nas/zespol/dominika-buczynska/ -> /o-nas/zespol/dominika-buczynska (obsluguje ogolna regula obcinajaca ukosnik)
-  # /o-nas/zespol/dr-hab-n-med-mariola-swiderek-matysiak/ -> /o-nas/zespol/dr-hab-n-med-mariola-swiderek-matysiak (obsluguje ogolna regula obcinajaca ukosnik)
+  RewriteRule ^o-nas/zespol/dr-hab-n-med-mariola-swiderek-matysiak/?$ /o-nas/zespol/dr-hab-prof-uczelni-mariola-swiderek-matysiak [R=301,L]
   # /o-nas/zespol/dr-joanna-kowalska-majka/ -> /o-nas/zespol/dr-joanna-kowalska-majka (obsluguje ogolna regula obcinajaca ukosnik)
   # /o-nas/zespol/dr-karolina-niczyporuk/ -> /o-nas/zespol/dr-karolina-niczyporuk (obsluguje ogolna regula obcinajaca ukosnik)
   # /o-nas/zespol/dr-katarzyna-przybylowska-kustosik/ -> /o-nas/zespol/dr-katarzyna-przybylowska-kustosik (obsluguje ogolna regula obcinajaca ukosnik)
@@ -145,7 +145,7 @@
   # /o-nas/zespol/dr-n-med-dorota-czech/ -> /o-nas/zespol/dr-n-med-dorota-czech (obsluguje ogolna regula obcinajaca ukosnik)
   # /o-nas/zespol/dr-n-med-izabela-kubinska/ -> /o-nas/zespol/dr-n-med-izabela-kubinska (obsluguje ogolna regula obcinajaca ukosnik)
   # /o-nas/zespol/dr-n-med-jacek-przybyla/ -> /o-nas/zespol/dr-n-med-jacek-przybyla (obsluguje ogolna regula obcinajaca ukosnik)
-  # /o-nas/zespol/dr-n-med-lukasz-przyslo/ -> /o-nas/zespol/dr-n-med-lukasz-przyslo (obsluguje ogolna regula obcinajaca ukosnik)
+  RewriteRule ^o-nas/zespol/dr-n-med-lukasz-przyslo/?$ /o-nas/zespol [R=301,L]
   # /o-nas/zespol/dr-n-med-natalia-zawada-kornalewicz/ -> /o-nas/zespol/dr-n-med-natalia-zawada-kornalewicz (obsluguje ogolna regula obcinajaca ukosnik)
   RewriteRule ^o-nas/zespol/kadra-zarzadzajaca/?$ /o-nas/zespol [R=301,L]
   RewriteRule ^o-nas/zespol/kadra-zarzadzajaca/adam-juszczak/?$ /o-nas/zespol/adam-juszczak [R=301,L]

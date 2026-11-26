@@ -4,7 +4,7 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "npm run sitemap && ng build",
+    "build": "npm run sitemap && ng build && node scripts/pages-404.mjs",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "deploy": "npm run build:pages && node scripts/pages-404.mjs && ng deploy --no-build",

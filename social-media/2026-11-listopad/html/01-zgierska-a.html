@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;overflow:hidden;margin:0}
+body{background:#1d3f78;font-family:"Source Serif 4",serif;color:#f5f7fa;position:relative}
+body::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 600px at 85% -10%,rgba(61,92,148,.55),transparent 70%),radial-gradient(700px 500px at -10% 110%,rgba(16,36,70,.6),transparent 70%)}
+.board{position:absolute;inset:56px;border:1px solid rgba(245,247,250,.28);padding:64px 72px 56px}
+.top{display:flex;justify-content:space-between;align-items:flex-start}
+.addr{font-variation-settings:"opsz" 60;font-weight:600;font-size:96px;line-height:.95;letter-spacing:-.02em;margin:0}
+.addr small{display:block;font-weight:300;font-size:34px;letter-spacing:0;margin-top:18px;color:#dee5ee;font-variation-settings:"opsz" 18}
+.plaque{width:92px;height:92px;background:#f5f7fa;border-radius:6px;display:grid;place-items:center}
+.plaque img{width:70px}
+.lead{margin:64px 0 18px;font-style:italic;font-weight:400;font-size:34px;color:#dee5ee;font-variation-settings:"opsz" 30}
+ul{list-style:none;margin:0;padding:0;border-top:1px solid rgba(245,247,250,.55)}
+li{display:flex;justify-content:space-between;align-items:baseline;height:84px;align-items:center;border-bottom:1px solid rgba(245,247,250,.2);font-size:44px;font-weight:400;font-variation-settings:"opsz" 36}
+li span{font-size:26px;font-weight:300;color:#b9c7dc;font-style:italic;font-variation-settings:"opsz" 12}
+.foot{position:absolute;left:72px;right:72px;bottom:56px;display:flex;justify-content:space-between;align-items:flex-end;font-size:28px;font-variation-settings:"opsz" 14;line-height:1.4}
+.foot b{font-weight:600;font-size:34px;display:block;color:#fff}
+.foot .r{text-align:right;color:#dee5ee}
+.note{position:absolute;left:72px;right:72px;bottom:190px;font-size:27px;font-weight:300;color:#c9d4e4;font-variation-settings:"opsz" 12;line-height:1.4}
+.note i{color:#fff}
+</style></head><body>
+<div class="board">
+  <div class="top">
+    <h1 class="addr">Zgierska 249<small>91-495 Łódź, Bałuty</small></h1>
+    <div class="plaque"><img src="../../../public/images/logo.webp" alt=""></div>
+  </div>
+  <p class="lead">Przychodnia konsultacyjna AmiCare</p>
+  <ul>
+    <li>Gastroenterolog</li>
+    <li>Hepatolog</li>
+    <li>Kardiolog</li>
+    <li>Reumatolog</li>
+    <li>Internista</li>
+    <li>Psycholog</li>
+    <li>Dietetyk</li>
+  </ul>
+  <p class="note">Gastroskopię i&nbsp;kolonoskopię wykonujemy w&nbsp;placówce <i>Romanowska 55N</i>.</p>
+  <div class="foot">
+    <div><b>pon–pt 8:00–16:00</b>godziny przyjęć</div>
+    <div class="r">rejestracja<b>42 28 90 250</b></div>
+  </div>
+</div>
+</body></html>

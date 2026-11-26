@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>Endoskop 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body,body *{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+body{position:relative;-webkit-font-smoothing:antialiased;background:#f5f7fa;color:#1a2333}
+h1,h2,h3{text-wrap:balance;font-weight:600}
+p{text-wrap:pretty}
+.abs{position:absolute}
+.grain{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.12 0 0 0 0 0.17 0 0 0 0 0.28 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.14;mix-blend-mode:multiply;pointer-events:none;z-index:50}
+.grain.dark{mix-blend-mode:screen;opacity:.06}
+.count{position:absolute;top:92px;right:96px;font-size:34px;letter-spacing:.04em;z-index:60}
+svg{position:absolute;overflow:visible}
+
+body{background:linear-gradient(160deg,#f5f7fa 0%,#e9eff7 60%,#dee5ee 100%)}
+.count{color:#4a566b;opacity:.6}
+.eyebrow{left:96px;top:120px;font-size:36px;color:#3e8424}
+h2{position:absolute;left:96px;top:168px;width:800px;font-size:62px;line-height:1.1;color:#1d3f78;letter-spacing:-.01em}
+.shadow{left:88px;top:560px;width:420px;height:420px;border-radius:50%;box-shadow:0 60px 90px -30px rgba(15,30,58,.28),0 20px 40px -20px rgba(15,30,58,.18)}
+.c{position:absolute;left:656px;width:400px}
+.c b{display:block;font-size:35px;color:#1d3f78;line-height:1.12;margin-bottom:6px}
+.c span{display:block;font-size:34px;line-height:1.24;color:#4a566b}
+.note{left:96px;top:1190px;width:560px;font-size:34px;line-height:1.4;color:#4a566b;opacity:.8}
+</style></head>
+<body>
+<div class="count">2/4</div>
+<div class="abs eyebrow">Przekrój końcówki</div>
+<h2>Cztery elementy na&nbsp;powierzchni mniejszej niż opuszek palca</h2>
+<div class="abs shadow"></div>
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" style="left:0;top:0">
+  <defs>
+    <radialGradient id="face" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f5f7fa"/><stop offset="1" stop-color="#dee5ee"/></radialGradient>
+    <radialGradient id="lens2" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#c9d5e6"/><stop offset=".25" stop-color="#3d5c94"/><stop offset=".8" stop-color="#13284d"/><stop offset="1" stop-color="#0f1e3a"/></radialGradient>
+    <radialGradient id="lg"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e9eff7"/><stop offset="1" stop-color="#c9d5e6"/></radialGradient>
+  </defs>
+  <circle cx="298" cy="770" r="210" fill="url(#face)" stroke="#3d5c94" stroke-opacity=".55" stroke-width="1.5"/>
+  <circle cx="298" cy="770" r="195" fill="none" stroke="#3d5c94" stroke-opacity=".18" stroke-width="1"/>
+  <!-- dysza -->
+  <rect x="246" y="587" width="47" height="25" rx="11" fill="#e9eff7" stroke="#1d3f78" stroke-width="1.5"/>
+  <!-- kamera -->
+  <circle cx="269" cy="694" r="71" fill="none" stroke="#1d3f78" stroke-opacity=".35" stroke-width="1.2"/>
+  <circle cx="269" cy="694" r="59" fill="url(#lens2)"/>
+  <ellipse cx="251" cy="674" rx="13" ry="8" fill="#ffffff" opacity=".6" transform="rotate(-35 251 674)"/>
+  <!-- światłowody -->
+  <circle cx="404" cy="644" r="25" fill="url(#lg)" stroke="#3d5c94" stroke-width="1.3"/>
+  <circle cx="397" cy="819" r="25" fill="url(#lg)" stroke="#3d5c94" stroke-width="1.3"/>
+  <!-- kanał roboczy -->
+  <circle cx="241" cy="854" r="44" fill="#13284d" stroke="#1d3f78" stroke-width="1.5"/>
+  <circle cx="241" cy="854" r="32" fill="none" stroke="#3d5c94" stroke-opacity=".6" stroke-width="1"/>
+  <!-- linie odniesienia -->
+  <g stroke="#3d5c94" stroke-width="1.2" fill="none">
+    <polyline points="293,600 420,470 636,470"/><circle cx="293" cy="600" r="4" fill="#3d5c94"/>
+    <polyline points="340,694 480,694 500,700 636,700"/><circle cx="340" cy="694" r="4" fill="#3d5c94"/>
+    <polyline points="427,819 500,880 636,880"/><circle cx="427" cy="819" r="4" fill="#3d5c94"/>
+    <polyline points="420,663 500,880" stroke-dasharray="3 5"/><circle cx="420" cy="663" r="3" fill="#3d5c94"/><polyline points="262,893 330,1060 636,1060"/><circle cx="262" cy="893" r="4" fill="#3d5c94"/>
+    <polyline points="279,890 360,1000 500,1000" stroke="none"/>
+  </g>
+</svg>
+<div class="c" style="top:420px"><b>Kanał powietrza i&nbsp;wody</b><span>Dysza rozpręża jelito gazem i&nbsp;przemywa obiektyw.</span></div>
+<div class="c" style="top:640px"><b>Mikrokamera</b><span>Czip na końcówce przesyła obraz na monitor.</span></div>
+<div class="c" style="top:840px"><b>Światło</b><span>Światłowody oświetlają wnętrze przewodu pokarmowego.</span></div>
+<div class="c" style="top:1030px"><b>Kanał roboczy</b><span>Tędy lekarz wprowadza narzędzia, np. kleszczyki do pobrania wycinka.</span></div>
+<div class="grain"></div>
+</body></html>

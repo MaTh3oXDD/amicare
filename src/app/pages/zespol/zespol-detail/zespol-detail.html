@@ -5,8 +5,11 @@
       <div class="container">
         <!-- Header with name and specialty -->
         <header class="doctor-detail__header">
-          <div class="doctor-detail__badge">{{ d.title }}</div>
+          <div class="doctor-detail__badge">{{ d.titleProfil ?? d.title }}</div>
           <h1 class="doctor-detail__name">{{ d.name }}</h1>
+          @if (d.tylkoBadaniaKliniczne) {
+            <p class="doctor-detail__trials-tag mono">Tylko badania kliniczne</p>
+          }
         </header>
 
         <div class="doctor-detail__grid">
@@ -62,16 +65,27 @@
             }
 
             <div class="doctor-detail__contact-card">
-              <h2 class="doctor-detail__section-title">Zarezerwuj wizytę</h2>
-              <div class="doctor-detail__contact-item">
-                <span class="label">Telefon</span>
-                <a href="tel:+48422890250" class="contact-link">42 28 90 250</a>
-              </div>
-              <div class="doctor-detail__contact-item">
-                <span class="label">Email</span>
-                <a href="mailto:rejestracja@amicare.pl" class="contact-link">rejestracja@amicare.pl</a>
-              </div>
-              <a href="tel:+48422890250" class="btn btn--solid">Zadzwoń teraz</a>
+              @if (d.tylkoBadaniaKliniczne) {
+                <h2 class="doctor-detail__section-title">Badania kliniczne</h2>
+                <p class="doctor-detail__trials-note">
+                  Przyjmuje wyłącznie uczestników badań klinicznych - nie prowadzi wizyt
+                  komercyjnych.
+                </p>
+                <a [routerLink]="['/badania-kliniczne']" class="btn btn--solid">
+                  Zobacz badania kliniczne
+                </a>
+              } @else {
+                <h2 class="doctor-detail__section-title">Zarezerwuj wizytę</h2>
+                <div class="doctor-detail__contact-item">
+                  <span class="label">Telefon</span>
+                  <a href="tel:+48422890250" class="contact-link">42 28 90 250</a>
+                </div>
+                <div class="doctor-detail__contact-item">
+                  <span class="label">Email</span>
+                  <a href="mailto:rejestracja@amicare.pl" class="contact-link">rejestracja@amicare.pl</a>
+                </div>
+                <a href="tel:+48422890250" class="btn btn--solid">Zadzwoń teraz</a>
+              }
               @if (znanyLekarzSlug(); as zlSlug) {
                 <a
                   id="zl-url"

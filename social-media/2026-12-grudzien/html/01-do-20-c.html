@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..800;1,8..60,300..800&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{font-family:'Source Serif 4',serif;background:#f5f7fa;color:#1a2333;position:relative}
+.head{position:absolute;left:84px;right:84px;top:88px}
+.logo{position:absolute;right:84px;top:88px;width:70px}
+h1{margin:0;font-size:74px;line-height:1.04;font-weight:620;font-variation-settings:'opsz' 60;letter-spacing:-1px;max-width:780px;text-wrap:balance}
+.lead{margin:26px 0 0;font-size:30px;line-height:1.4;color:#4a566b;font-variation-settings:'opsz' 14;max-width:700px;text-wrap:balance}
+.chart{position:absolute;left:84px;right:84px;top:470px;height:560px}
+.axis{position:absolute;left:150px;right:0;top:0;bottom:0}
+.grid{position:absolute;top:34px;bottom:0;width:1px;background:#dee5ee}
+.grid.k{background:#b9c6d8}
+.lab{position:absolute;top:0;transform:translateX(-50%);font-size:26px;color:#4a566b;font-feature-settings:'tnum';font-variation-settings:'opsz' 10}
+.day{position:absolute;left:0;right:0;height:84px}
+.day .n{position:absolute;left:0;top:50%;transform:translateY(-50%);font-size:30px;font-weight:560;font-variation-settings:'opsz' 20}
+.bar{position:absolute;left:150px;height:24px;border-radius:12px}
+.bar.g{top:14px;right:0;background:#57b33a}
+.bar.s{top:48px;width:calc((100% - 150px)*8/12);background:#3d5c94}
+.legend{position:absolute;left:84px;right:84px;top:1080px;display:flex;gap:56px;font-size:28px;line-height:1.35;font-variation-settings:'opsz' 12;color:#1a2333}
+.legend div{display:flex;gap:18px;align-items:flex-start}
+.sw{flex:none;width:42px;height:18px;border-radius:9px;margin-top:9px}
+.legend b{font-weight:640}
+.foot{position:absolute;left:84px;right:84px;bottom:74px;border-top:1px solid #dee5ee;padding-top:24px;font-size:28px;color:#4a566b;font-variation-settings:'opsz' 12}
+.foot b{color:#1a2333;font-weight:640}
+</style></head><body>
+<img class="logo" src="../../../public/images/logo.webp" alt="">
+<div class="head">
+ <h1>Na Romanowskiej przyjmujemy do&nbsp;20:00</h1>
+ <p class="lead">Wizytę u&nbsp;specjalisty albo badanie można umówić po pracy.</p>
+</div>
+<div class="chart" id="c"><div class="axis" id="ax"></div></div>
+<div class="legend">
+ <div><span class="sw" style="background:#57b33a"></span><span><b>Romanowska 55N</b><br>od 8:00 do 20:00</span></div>
+ <div><span class="sw" style="background:#3d5c94"></span><span><b>Zgierska 249</b><br>od 8:00 do 16:00</span></div>
+</div>
+<div class="foot">Rejestracja <b>42 28 90 250</b> lub rejestracja@amicare.pl</div>
+<script>
+const ax=document.getElementById('ax'),c=document.getElementById('c');
+for(let h=8;h<=20;h+=2){const x=((h-8)/12*100)+'%';
+ const g=document.createElement('div');g.className='grid'+((h===16||h===20||h===8)?' k':'');g.style.left=x;ax.appendChild(g);
+ const l=document.createElement('div');l.className='lab';l.style.left=x;l.textContent=h+':00';ax.appendChild(l);}
+['poniedziałek','wtorek','środa','czwartek','piątek'].forEach((d,i)=>{
+ const r=document.createElement('div');r.className='day';r.style.top=(62+i*100)+'px';
+ r.innerHTML='<span class="n">'+d.slice(0,3).replace('pon','pon').replace('śro','śr').replace('czw','czw').replace('pią','pt').replace('wto','wt')+'</span><span class="bar g"></span><span class="bar s"></span>';
+ c.appendChild(r);});
+</script>
+</body></html>

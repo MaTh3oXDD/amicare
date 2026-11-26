@@ -1,0 +1,202 @@
+<section class="hero" aria-label="AmiCare Medical Centre">
+  <img
+    class="hero__photo"
+    src="images/przychodnia/wejscie-parking-1200.webp"
+    srcset="
+      images/przychodnia/wejscie-parking-800.webp   800w,
+      images/przychodnia/wejscie-parking-1200.webp 1200w
+    "
+    sizes="100vw"
+    width="1200"
+    height="801"
+    alt=""
+    aria-hidden="true"
+    fetchpriority="high"
+  />
+  @if (wideoTla()) {
+    <video
+      #wideo
+      class="hero__wideo"
+      [class.hero__wideo--widoczne]="wideoGra()"
+      src="videos/wizyta-u-lekarza.mp4"
+      autoplay
+      [muted]="true"
+      loop
+      playsinline
+      preload="auto"
+      aria-hidden="true"
+      tabindex="-1"
+      (loadeddata)="gotoweDoGrania($event)"
+      (canplay)="gotoweDoGrania($event)"
+      (playing)="wideoGra.set(true)"
+    ></video>
+  }
+  <div class="hero__maska" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <div class="hero__card">
+      <span class="eyebrow">Colonoscopy, gastroscopy and private specialist consultations</span>
+      <h1>AmiCare Medical Centre<br />in Łódź, Poland</h1>
+      <p class="hero__lead">
+        We focus on gastroenterology diagnostics and private specialist consultations. Our endoscopy
+        unit performs gastroscopy, colonoscopy and combined procedures under local anaesthesia,
+        sedation or general anaesthesia.
+      </p>
+      <p class="hero__lead">
+        Book a test or consultation by phone. After endoscopy under sedation, our staff look after
+        you in the recovery room, and you receive the report straight after the procedure.
+      </p>
+      <div class="hero__actions">
+        <a routerLink="/en/contact" class="btn btn--solid">Book a visit</a>
+        <a href="tel:+48422890250" class="btn btn--ghost hero__tel mono">Call us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paths" aria-label="Where to start">
+  <div class="container">
+    <p class="paths__q">Where to start?</p>
+    <div class="grid grid--2">
+      <a class="path" routerLink="/en/specialist-consultations">
+        <span class="path__photo">
+          <img
+            src="images/przychodnia/recepcja-lada.webp"
+            alt="Reception desk at AmiCare Medical Centre, Romanowska 55N, Łódź"
+            loading="lazy"
+            width="640"
+            height="420"
+          />
+        </span>
+        <span class="mono">I am a patient</span>
+        <h2>I need a consultation or a test</h2>
+        <p>
+          Specialist consultations, an endoscopy unit and diagnostic tests at our private clinics in
+          Łódź.
+        </p>
+        <span class="path__go mono">See consultations →</span>
+      </a>
+      <a class="path" routerLink="/en/clinical-trials">
+        <span class="path__photo">
+          <img
+            src="images/przychodnia/sprzet-endoskopowy.webp"
+            alt="Fujifilm endoscopy equipment at the AmiCare endoscopy unit in Łódź"
+            loading="lazy"
+            width="640"
+            height="420"
+          />
+        </span>
+        <span class="mono">Clinical trials</span>
+        <h2>I want to join a clinical trial</h2>
+        <p>
+          Information about the clinical trials we are currently running and pre-screening
+          questionnaires you can fill in.
+        </p>
+        <span class="path__go mono">See trials →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint tri-intro" aria-labelledby="tri-h">
+  <div class="container">
+    <span class="eyebrow">Locations</span>
+    <h2 id="tri-h">Three locations - choose yours</h2>
+    <p class="tri-intro__lead">
+      Two medical centres in Łódź and a clinical research site in Jelenia Góra.
+    </p>
+  </div>
+</section>
+<section class="tri" aria-label="Our locations">
+  @for (p of placowki; track p.slug; let i = $index) {
+    <article class="tri__panel">
+      <span
+        class="tri__photo"
+        aria-hidden="true"
+        [style.background-image]="'url(' + (p.zdjecie || 'images/centrum-015.webp') + ')'"
+      ></span>
+      <span class="tri__scrim" aria-hidden="true"></span>
+      <span class="mono tri__no">{{ i + 1 }} / 3</span>
+      <div class="tri__body">
+        <span class="mono tri__typ">{{ typEn[p.typ] }}</span>
+        <h3>{{ p.miasto }}</h3>
+        @if (p.adres) {
+          <p class="tri__adres">{{ p.adres.split(',')[0] }}</p>
+        } @else {
+          <p class="tri__adres">{{ p.uwaga }}</p>
+        }
+        @if (p.godziny) {
+          <span class="mono tri__hours">{{ p.godziny }}</span>
+        }
+        <a class="mono tri__tel" href="tel:{{ p.telefon.split(' ').join('') }}">
+          {{ p.telefon }}
+        </a>
+      </div>
+      <a class="tri__cta mono" [routerLink]="['/en/locations', p.slug]">Explore this location →</a>
+    </article>
+  }
+</section>
+
+<app-aktualnosci />
+
+<section class="section" aria-labelledby="onas-h">
+  <div class="container grid grid--2 about">
+    <div>
+      <span class="eyebrow">About us</span>
+      <h2 id="onas-h">A clinical research site with FDA inspections</h2>
+      <p>
+        We run clinical trials in Łódź and Jelenia Góra, and alongside them we have built specialist
+        outpatient clinics and an endoscopy unit.
+      </p>
+      <p>
+        Our site has passed two inspections by the US Food and Drug Administration (FDA), in 2023
+        and 2026, both with a positive outcome. The FDA checks how a trial is conducted, above all
+        the safety and rights of participants.
+      </p>
+      <a routerLink="/en/about-us" class="btn btn--ghost">See more</a>
+    </div>
+    <div class="about__media">
+      <img
+        src="images/przychodnia/gabinet-konsultacyjny.webp"
+        alt="AmiCare Medical Centre - consulting room interior"
+        loading="lazy"
+        width="1600"
+        height="1200"
+      />
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint spec-section" aria-labelledby="spec-h">
+  <div class="container">
+    <span class="eyebrow">Specialist consultations</span>
+    <h2 id="spec-h">Specialties</h2>
+    <ul class="speclist">
+      <li>
+        <a routerLink="/en/endoscopy">
+          <span>Endoscopy unit</span>
+          <span class="speclist__arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      @for (s of specjalizacje; track s.slug) {
+        <li>
+          <a [routerLink]="['/en/specialist-consultations', s.slug]">
+            <span>{{ s.label }}</span>
+            <span class="speclist__arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="section section--dark badania-cta" aria-labelledby="badania-h">
+  <div class="container cta">
+    <span class="eyebrow">Clinical trials</span>
+    <h2 id="badania-h">Current clinical trials and pre-screening questionnaires</h2>
+    <p>
+      See the list of conditions we are recruiting participants for and fill in a pre-screening
+      questionnaire.
+    </p>
+    <a routerLink="/en/clinical-trials" class="btn btn--light">See more</a>
+  </div>
+</section>

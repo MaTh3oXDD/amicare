@@ -17,7 +17,10 @@ export class Formularze {
   async wyslij(typ: TypFormularza, dane: Record<string, unknown>): Promise<boolean> {
     try {
       const odp = await firstValueFrom(
-        this.http.post<OdpowiedzApi>(`${API_CONFIG.formularzEndpoint}/${typ}`, dane),
+        this.http.post<OdpowiedzApi>(
+          `${API_CONFIG.formularzEndpoint}?typ=${typ}`,
+          dane,
+        ),
       );
       return odp.ok === true;
     } catch {

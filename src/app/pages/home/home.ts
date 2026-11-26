@@ -1,8 +1,21 @@
-import { Component, inject, OnInit } from '@angular/core';
+import {
+  Component,
+  DestroyRef,
+  ElementRef,
+  PLATFORM_ID,
+  effect,
+  inject,
+  signal,
+  viewChild,
+  OnInit,
+} from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { Seo } from '../../services/seo';
 import { PLACOWKI } from '../../models/placowka';
+import { medicalClinicSchema } from '../../utils/placowka-schema';
 import { Aktualnosci } from './components/aktualnosci/aktualnosci';
+import { SOCIAL_SAME_AS } from '../../config/social';
 
 @Component({
   selector: 'app-home',
@@ -11,7 +24,16 @@ import { Aktualnosci } from './components/aktualnosci/aktualnosci';
   styleUrl: './home.scss',
 })
 export class Home implements OnInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
+  private platformId = inject(PLATFORM_ID);
+  private destroyRef = inject(DestroyRef);
+
+  /** Wideo w tle hero: tylko w przegladarce, na szerokim ekranie i gdy uzytkownik
+      nie prosil o ograniczenie ruchu. Na komorce kilka MB klipow sie nie zwraca. */
+  protected readonly wideoTla = signal(false);
+  protected readonly wideoGra = signal(false);
+
+  private readonly wideo = viewChild<ElementRef<HTMLVideoElement>>('wideo');
 
   protected readonly placowki = PLACOWKI;
 
@@ -25,14 +47,81 @@ export class Home implements OnInit {
     { slug: 'proktologia', label: 'Proktologia' },
   ];
 
+  constructor() {
+    // Zaczepienie przez effect, a nie ngAfterViewInit: przy wejsciu z linku strona
+    // przychodzi z serwera i blok @if z wideo powstaje dopiero po hydracji, wiec
+    // w ngAfterViewInit referencja byla jeszcze pusta i odtwarzanie nigdy nie ruszalo.
+    // Przy przejsciu z podstrony element istnial od razu - stad ta roznica.
+    effect((sprzataj) => {
+      const element = this.wideo()?.nativeElement;
+      if (!element) return;
+
+      this.sprobujGrac(element);
+
+      // Chrome zatrzymuje wyciszone wideo, gdy hero zjedzie z ekranu albo karta pojdzie
+      // w tlo, i samo go nie wznawia - film zostaje zamrozony na ostatniej klatce.
+      const obserwator = new IntersectionObserver(
+        ([wpis]) => {
+          if (wpis.isIntersecting) this.sprobujGrac(element);
+          else if (!element.paused) element.pause();
+        },
+        { threshold: 0.1 },
+      );
+      obserwator.observe(element);
+
+      const przyPowrocie = () => {
+        if (document.visibilityState === 'visible') this.sprobujGrac(element);
+      };
+      document.addEventListener('visibilitychange', przyPowrocie);
+
+      sprzataj(() => {
+        obserwator.disconnect();
+        document.removeEventListener('visibilitychange', przyPowrocie);
+      });
+    });
+  }
+
+  /**
+   * Wyciszenie ustawiamy z kodu, bo atrybut `muted` w szablonie ustawia tylko
+   * `defaultMuted`. Element tworzony przez `createElement` - a tak robi to Angular -
+   * ma wtedy `muted === false`, wiec Chrome traktuje klip jak dzwiekowy i blokuje
+   * autoodtwarzanie bez gestu uzytkownika. Wejscie z podstrony dzialalo tylko dlatego,
+   * ze klikniecie w link samo w sobie bylo tym gestem.
+   */
+  protected sprobujGrac(element: HTMLVideoElement): void {
+    element.muted = true;
+    if (element.paused) void element.play().catch(() => undefined);
+  }
+
+  /** Wolane z `canplay` - domyka przypadek, gdy dane dojda po zaczepieniu efektu. */
+  protected gotoweDoGrania(zdarzenie: Event): void {
+    this.wideoGra.set(true);
+    this.sprobujGrac(zdarzenie.target as HTMLVideoElement);
+  }
+
   ngOnInit(): void {
+    if (isPlatformBrowser(this.platformId)) {
+      const ruchOk = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const szeroko = matchMedia('(min-width: 768px)').matches;
+      this.wideoTla.set(ruchOk && szeroko);
+    }
+
+    this.ustawSeo();
+  }
+
+  /** Nadpisywane w HomeEn - reszta logiki strony jest wspólna. */
+  protected ustawSeo(): void {
     this.seo.set({
-      title: 'AmiCare Centrum Medyczne- kolonoskopia, gastroskopia, poradnie specjalistyczne',
+      title: 'Kolonoskopia i gastroskopia Łódź - AmiCare Centrum Medyczne',
       description:
-        'AmiCare Łódź - centrum medyczne z dwiema przychodniami (ul. Romanowska 55N i ul. Zgierska 249). Konsultacje specjalistyczne, badania kliniczne, endoskopia i diagnostyka w jednym miejscu.',
+        'Kolonoskopia, gastroskopia i konsultacje specjalistyczne w Łodzi. Dwie przychodnie: Romanowska 55N i Zgierska 249. Rejestracja: 42 28 90 250.',
       path: '/',
     });
+    this.ustawOrganizacje();
+  }
 
+  /* Ten sam obiekt organizacji w obu językach - Google ma dostać jeden NAP. */
+  protected ustawOrganizacje(): void {
     this.seo.setJsonLd('ld-org', {
       '@context': 'https://schema.org',
       '@type': 'MedicalOrganization',
@@ -48,48 +137,8 @@ export class Home implements OnInit {
         { '@type': 'City', name: 'Łódź' },
         { '@type': 'City', name: 'Jelenia Góra' },
       ],
-      sameAs: ['https://www.facebook.com/profile.php?id=100063902769454'],
-      department: [
-        {
-          '@type': 'MedicalClinic',
-          name: 'Amicare Centrum Medyczne - Łódź, Romanowska',
-          url: 'https://amicare.pl/placowki/lodz-romanowska/',
-          address: {
-            '@type': 'PostalAddress',
-            streetAddress: 'Ul. Romanowska 55N',
-            postalCode: '91-174',
-            addressLocality: 'Łódź',
-            addressCountry: 'PL',
-          },
-          telephone: '+48 42 28 90 250',
-          openingHours: 'Mo-Fr 08:00-20:00',
-        },
-        {
-          '@type': 'MedicalClinic',
-          name: 'Amicare Centrum Medyczne - Łódź, Zgierska',
-          url: 'https://amicare.pl/placowki/lodz-zgierska/',
-          address: {
-            '@type': 'PostalAddress',
-            streetAddress: 'Ul. Zgierska 249',
-            postalCode: '91-495',
-            addressLocality: 'Łódź',
-            addressCountry: 'PL',
-          },
-          telephone: '+48 42 28 90 250',
-          openingHours: 'Mo-Fr 08:00-16:00',
-        },
-        {
-          '@type': 'MedicalClinic',
-          name: 'Amicare Ośrodek Badań Klinicznych - Jelenia Góra',
-          url: 'https://amicare.pl/placowki/jelenia-gora/',
-          address: {
-            '@type': 'PostalAddress',
-            addressLocality: 'Jelenia Góra',
-            addressCountry: 'PL',
-          },
-          telephone: '+48 786 086 331',
-        },
-      ],
+      sameAs: SOCIAL_SAME_AS,
+      department: PLACOWKI.map(medicalClinicSchema),
     });
   }
 }

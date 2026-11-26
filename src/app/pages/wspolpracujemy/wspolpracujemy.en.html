@@ -1,0 +1,90 @@
+<app-page-hero
+  title="Our partners"
+  lead="We see patients under medical insurance policies and subscription plans, and we share patient care with local organisations in Łódź. Below is the full list of AmiCare Medical Centre partners."
+  photo="images/o-nas/recepcja.webp"
+/>
+
+@for (g of grupy; track g.id; let odd = $odd) {
+  <section
+    class="section"
+    [class.section--cream]="odd"
+    [id]="g.id"
+    [attr.aria-labelledby]="g.id + '-h'"
+  >
+    <div class="container">
+      <span class="eyebrow">Partners</span>
+      <h2 [id]="g.id + '-h'">{{ g.tytul }}</h2>
+      <p class="partnerzy__lead">{{ g.lead }}</p>
+
+      <ul
+        class="partnerzy"
+        [class.partnerzy--dwie]="kolumny(g) === 2"
+        [class.partnerzy--jedna]="kolumny(g) === 1"
+      >
+        @for (p of g.partnerzy; track p.nazwa) {
+          <li class="partner">
+            <div class="partner__logo-box">
+              @if (p.logo) {
+                <img
+                  class="partner__logo"
+                  [src]="p.logo"
+                  [alt]="p.nazwa + ' logo'"
+                  loading="lazy"
+                  decoding="async"
+                  [width]="p.logoWidth ?? 200"
+                  height="80"
+                />
+              } @else {
+                <span class="partner__logo-zastepczy" aria-hidden="true">{{ p.nazwa }}</span>
+              }
+            </div>
+            <h3 class="partner__nazwa">
+              @if (p.url) {
+                <a [href]="p.url" target="_blank" rel="noopener">{{ p.nazwa }}</a>
+              } @else {
+                {{ p.nazwa }}
+              }
+            </h3>
+            <p class="partner__opis">{{ p.opis }}</p>
+          </li>
+        }
+      </ul>
+    </div>
+  </section>
+}
+
+<section class="section" aria-labelledby="jak-h">
+  <div class="container grid grid--2 block">
+    <div>
+      <span class="eyebrow">How to book</span>
+      <h2 id="jak-h">A visit under a policy or subscription plan</h2>
+      <p>
+        When booking, give the name of your insurer and your policy or subscription card number.
+        Reception will check whether the service is included in your package and tell you about any
+        additional payment. A referral from your doctor may be required for endoscopic examinations
+        - ask about this before your visit.
+      </p>
+      <p>
+        Services not covered by your package are charged according to the
+        <a routerLink="/en/prices">price list</a>. We describe the tests in the
+        <a routerLink="/en/endoscopy">Endoscopy unit</a> and
+        <a routerLink="/en/diagnostic-tests">Diagnostic tests</a> sections.
+      </p>
+      <a routerLink="/en/contact" class="btn btn--ghost">Book a visit</a>
+    </div>
+    <div>
+      <span class="eyebrow">For companies and facilities</span>
+      <h2>Want to work with us?</h2>
+      <p>
+        We run clinical trials for Sponsors and CROs, rent out consulting rooms and provide
+        diagnostic services for external organisations. We describe the terms and scope on the
+        <a routerLink="/en/work-with-us">Work with us</a> page.
+      </p>
+      <p>
+        We offer endoscopic diagnostics to care homes and medical providers in Łódź at our
+        <a routerLink="/en/locations/lodz-romanowska">clinic at Romanowska 55N</a>.
+      </p>
+      <a routerLink="/en/work-with-us" class="btn btn--ghost">Partnership terms</a>
+    </div>
+  </div>
+</section>

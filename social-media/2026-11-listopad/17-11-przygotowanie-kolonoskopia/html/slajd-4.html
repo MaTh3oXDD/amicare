@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>Kolonoskopia 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+:root{--por:#f5f7fa;--por2:#f8fafc;--ice:#e9eff7;--mist:#dee5ee;--pale:#c9d5e6;--cob:#1d3f78;--steel:#3d5c94;--deep:#13284d;--night:#0f1e3a;--green:#57b33a;--green2:#3e8424;--sage:#9fcf8a;--text:#1a2333;--text2:#4a566b;--line:#8ea3c4}
+*{box-sizing:border-box;font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{background:var(--por);color:var(--deep);position:relative;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2{text-wrap:balance}
+h1,h2,p,.col,.row{z-index:10}
+.abs{position:absolute;z-index:10}
+.grain{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.16 0 0 0 0 0.21 0 0 0 0 0.3 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.2;mix-blend-mode:multiply;pointer-events:none;z-index:40}
+.marble{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1080' height='1350'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0025 0.009' numOctaves='6' seed='11'/%3E%3CfeColorMatrix values='0 0 0 0 0.40 0 0 0 0 0.48 0 0 0 0 0.60 9 0 0 0 -4.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");opacity:.08;pointer-events:none;z-index:0}
+.light{position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 42%,rgba(29,63,120,.05) 100%);pointer-events:none;z-index:1}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse 90% 80% at 35% 40%,transparent 55%,rgba(15,30,58,.10) 100%);pointer-events:none;z-index:39}
+.count{position:absolute;top:88px;right:90px;font-size:29px;letter-spacing:.08em;color:var(--steel);z-index:30}
+.hl{position:absolute;background:var(--line);z-index:5}
+.photo{position:absolute;overflow:hidden;z-index:3}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.5) contrast(1.03) brightness(1.02)}
+.photo::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 30%,transparent 50%,rgba(15,30,58,.22) 100%),linear-gradient(105deg,rgba(233,239,247,.14),rgba(29,63,120,.12))}
+.disp{letter-spacing:-.02em;line-height:1.04}
+.lab{font-size:27px;letter-spacing:.14em;text-transform:uppercase;color:var(--steel)}
+.small{font-size:35px;line-height:1.5}
+.acc{color:var(--green2)}
+.sec{color:var(--steel)}
+
+body{background:var(--por2)}
+.num{letter-spacing:-.04em;line-height:.8}
+.txt{font-size:36px;line-height:1.5;color:var(--text)}
+.row{position:absolute;left:90px;width:900px;display:grid;grid-template-columns:250px 1fr;column-gap:40px}
+.row .t{font-size:34px;line-height:1.5;color:var(--steel)}
+body{background:var(--deep);color:var(--por)}
+.nv{position:absolute;inset:0;background:linear-gradient(110deg,#1d3f78 0%,#13284d 45%,#0f1e3a 100%)}
+.nv::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px)}
+.count{color:var(--pale)}
+</style></head><body>
+
+<div class="nv"></div>
+<span class="count">4/4</span>
+<h2 class="abs disp" style="left:90px;top:376px;font-size:102px;color:var(--por)">W&nbsp;dniu badania</h2>
+<div class="hl" style="left:0px;top:600px;width:540px;height:1px;background:var(--pale);opacity:.7"></div><div class="abs" style="left:81px;top:591px;width:19px;height:19px;border-radius:50%;border:1px solid var(--pale);background:#13284d;z-index:6"></div><div class="abs" style="left:531px;top:591px;width:19px;height:19px;border-radius:50%;border:1px solid var(--green);background:var(--green);z-index:6"></div>
+<div class="abs" style="left:90px;top:740px"><span class="num" style="font-size:190px;color:var(--por)">6</span><span style="font-size:41px;margin-left:14px;color:var(--sage)">godzin</span></div>
+<p class="abs txt" style="left:90px;top:960px;width:400px;color:var(--por)">Przed badaniem nie jesz.</p>
+<div class="hl" style="left:540px;top:730px;width:1px;height:420px;opacity:.45;background:var(--pale)"></div>
+<div class="abs" style="left:600px;top:740px"><span class="num" style="font-size:190px;color:var(--por)">3</span><span style="font-size:41px;margin-left:14px;color:var(--sage)">godziny</span></div>
+<p class="abs txt" style="left:600px;top:960px;width:400px;color:var(--por)">Przed badaniem nie pijesz.</p>
+<p class="abs txt" style="left:600px;top:1060px;width:400px;color:var(--sage)">Przy znieczuleniu 4&nbsp;godziny.</p>
+<div class="grain"></div>
+</body></html>

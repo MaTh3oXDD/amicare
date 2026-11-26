@@ -12,11 +12,15 @@ import { schematZabiegu } from '../../../utils/schema-zabieg';
   styleUrl: './gastroskopia.scss',
 })
 export class Gastroskopia implements OnInit, AfterViewInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
   private host = inject(ElementRef<HTMLElement>);
   private destroyRef = inject(DestroyRef);
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Gastroskopia - Pracownia Endoskopii AmiCare Łódź',
       description:

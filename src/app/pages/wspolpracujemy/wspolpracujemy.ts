@@ -11,7 +11,7 @@ import { GRUPY_PARTNEROW, GrupaPartnerow } from './models/partnerzy';
   styleUrl: './wspolpracujemy.scss',
 })
 export class Wspolpracujemy implements OnInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
 
   protected readonly grupy = GRUPY_PARTNEROW;
 
@@ -22,10 +22,14 @@ export class Wspolpracujemy implements OnInit {
   }
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Współpracujemy - ubezpieczyciele i partnerzy | AmiCare Łódź',
       description:
-        'AmiCare realizuje świadczenia w ramach polis i abonamentów: Allianz, Generali Zdrowie, JP Medica, LUX MED, Medicover, POLMED, PZU Zdrowie, Saneo, Telemedi. Współpracujemy też z Ostoją Seniora i DASMED w Łodzi.',
+        'AmiCare przyjmuje na polisy i abonamenty: Allianz, Generali, LUX MED, Medicover, POLMED, PZU Zdrowie, Saneo, Telemedi.',
       path: '/o-nas/wspolpracujemy',
     });
 

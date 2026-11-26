@@ -5,8 +5,8 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1788020667.1819324,
-    "ast_hash": "1a885ec292b398b58beabd3c33f10c64",
+    "mtime": 1788300270.5146923,
+    "ast_hash": "d95b2bf29c34e227d0b8311c535892cf",
     "semantic_hash": ""
   },
   "src/app/app.config.ts": {
@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "src/app/app.routes.ts": {
-    "mtime": 1788084204.361923,
-    "ast_hash": "62234f3355446993600e41971a848bf8",
+    "mtime": 1794773228.4401522,
+    "ast_hash": "f2105686674c60bcc19b94ffaa6ad6c9",
     "semantic_hash": ""
   },
   "src/app/app.spec.ts": {
@@ -25,58 +25,58 @@
     "semantic_hash": "c652cedc22b85b9a113eb3d959433bca"
   },
   "src/app/app.ts": {
-    "mtime": 1787572706.2320557,
-    "ast_hash": "bcf6634a14a25945aa5767d5f0398b92",
+    "mtime": 1793737404.0289297,
+    "ast_hash": "1b8d084c78df53c8971b2fdf542ecf78",
     "semantic_hash": ""
   },
   "src/app/components/doctor-card/doctor-card.ts": {
-    "mtime": 1784403150.6705935,
-    "ast_hash": "076d0fc55a5edfeefae32dc7ef103287",
-    "semantic_hash": "076d0fc55a5edfeefae32dc7ef103287"
+    "mtime": 1794773227.6565049,
+    "ast_hash": "bb22c10461effc99861aaf3efb76f369",
+    "semantic_hash": ""
   },
   "src/app/components/footer/footer.ts": {
-    "mtime": 1786304830.8382528,
-    "ast_hash": "5310032f5177b94bd7fd77ae1dcbfdbe",
+    "mtime": 1794773305.5756526,
+    "ast_hash": "0f7ffbd58a0447e5d6ab2b13bfd8caae",
     "semantic_hash": ""
   },
   "src/app/components/header/header.ts": {
-    "mtime": 1788012348.1741135,
-    "ast_hash": "6d4dce3701aa25da9d461a46275800c6",
+    "mtime": 1794773227.7493448,
+    "ast_hash": "0c1af1b9aa47941d3eec169fac6ab03a",
     "semantic_hash": ""
   },
   "src/app/components/page-hero/page-hero.ts": {
-    "mtime": 1786304830.8432517,
-    "ast_hash": "da8479486f0fc3d95f2b74d4a2443751",
+    "mtime": 1794773227.9649968,
+    "ast_hash": "67fcff58a96e281377ced909dd2493de",
     "semantic_hash": ""
   },
   "src/app/components/placowka-card/placowka-card.ts": {
-    "mtime": 1784405100.6538777,
-    "ast_hash": "deb2636e0b56c424e483ba55ae45824f",
-    "semantic_hash": "deb2636e0b56c424e483ba55ae45824f"
+    "mtime": 1794773228.0539405,
+    "ast_hash": "92ab29290e4f68e5314f7150f64e3689",
+    "semantic_hash": ""
   },
   "src/app/models/doctor.ts": {
-    "mtime": 1787568592.3807678,
-    "ast_hash": "62a468229719509b965d420a2ab2cd27",
+    "mtime": 1795721337.8430836,
+    "ast_hash": "907644817aa9abd27fa8f64e2b5a487e",
     "semantic_hash": ""
   },
   "src/app/models/placowka.ts": {
-    "mtime": 1788041883.9291155,
-    "ast_hash": "78912a8b1b6fed424be4a5e24e71915c",
+    "mtime": 1788299056.1265695,
+    "ast_hash": "54f907f5e86878d08587a76464443bd3",
     "semantic_hash": ""
   },
   "src/app/pages/badania-diagnostyczne/badania-diagnostyczne.ts": {
-    "mtime": 1788043336.1446147,
-    "ast_hash": "24ecd536cd7bcaff5846729415cc3a33",
+    "mtime": 1794772763.8408048,
+    "ast_hash": "10e6e9629e0dde30915e91bba13d248f",
     "semantic_hash": ""
   },
   "src/app/pages/badania-kliniczne/badania-kliniczne.ts": {
-    "mtime": 1788084189.0927317,
-    "ast_hash": "2e54d2d3a6be2a945e7d71e87a548b29",
+    "mtime": 1794772600.2857556,
+    "ast_hash": "73ed9fae1ddbf715a0c068bec95af600",
     "semantic_hash": ""
   },
   "src/app/pages/badania-kliniczne/components/study-card/study-card.ts": {
-    "mtime": 1788084640.5460112,
-    "ast_hash": "2b5a88dd69e9b50b4c42843190d110b7",
+    "mtime": 1794773228.2942512,
+    "ast_hash": "25e63f3d6cfbb1623494e338068f7f13",
     "semantic_hash": ""
   },
   "src/app/pages/badania-kliniczne/models/study.ts": {
@@ -85,63 +85,63 @@
     "semantic_hash": ""
   },
   "src/app/pages/home/components/aktualnosci/aktualnosci.ts": {
-    "mtime": 1787568592.3880074,
-    "ast_hash": "db965e431e5396ac8828bc99969a644f",
+    "mtime": 1794773227.5364454,
+    "ast_hash": "64d2d63c6e31edaa21171c4be9827c9d",
     "semantic_hash": ""
   },
   "src/app/pages/home/home.ts": {
-    "mtime": 1785943085.8707166,
-    "ast_hash": "ac7026b5051c326398a46ea4ab4481ee",
+    "mtime": 1794769782.558947,
+    "ast_hash": "81b5530269b7b8cfbf8920ed6423b651",
     "semantic_hash": ""
   },
   "src/app/pages/konsultacje/konsultacje.ts": {
-    "mtime": 1788012145.2120347,
-    "ast_hash": "41454034463c3ea3a6addf1907d56925",
+    "mtime": 1794772081.8054824,
+    "ast_hash": "f9f99c13a16fcb125e0d2c98f71fe1b7",
     "semantic_hash": ""
   },
   "src/app/pages/kontakt/components/formularz-kontaktowy/formularz-kontaktowy.ts": {
-    "mtime": 1787567432.9468076,
-    "ast_hash": "a5489b258db58c9b7db1b8166a24cf3c",
+    "mtime": 1794773277.4837923,
+    "ast_hash": "cebaf86530156491b3c3cb1e7502fd9f",
     "semantic_hash": ""
   },
   "src/app/pages/kontakt/kontakt.ts": {
-    "mtime": 1788012145.2120347,
-    "ast_hash": "ec23db0f739336e398b4c61caa9a97b8",
+    "mtime": 1794769869.5695765,
+    "ast_hash": "7639f0480d7816272bec0edcb8b96f22",
     "semantic_hash": ""
   },
   "src/app/pages/o-nas/o-nas.ts": {
-    "mtime": 1788012145.2130365,
-    "ast_hash": "ce35a09235484ad58dab9bd4090e870a",
+    "mtime": 1794772495.436707,
+    "ast_hash": "0b5a63f2e6be47bf4db046bd0a9789c6",
     "semantic_hash": ""
   },
   "src/app/pages/placowki/placowka-detail/placowka-detail.ts": {
-    "mtime": 1788020663.2080083,
-    "ast_hash": "62890f8a4d2dbc8bc98deff9e5275cbe",
+    "mtime": 1794769915.1140254,
+    "ast_hash": "18a84aa6d2b62d2e49f5c98a26985be7",
     "semantic_hash": ""
   },
   "src/app/pages/placowki/placowki.ts": {
-    "mtime": 1788012145.2140384,
-    "ast_hash": "5753e1e139af2fc0ad613605c8bdf474",
+    "mtime": 1794769897.6626182,
+    "ast_hash": "8b9e891ae3fb1667457c8ac31cf4889b",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/pracownia-endoskopii.ts": {
-    "mtime": 1788012145.2170343,
-    "ast_hash": "15474c5d7ca6252cccaf7265e51454dd",
+    "mtime": 1794772570.8044589,
+    "ast_hash": "8abbe562c14a0287369392f242d4c5f0",
     "semantic_hash": ""
   },
   "src/app/pages/specjalizacja/models/specjalizacja-data.ts": {
-    "mtime": 1788041980.4592652,
-    "ast_hash": "27a2eccbd99ee4ee3d72d8cd10cc1974",
+    "mtime": 1794248930.726735,
+    "ast_hash": "19f078255f69fe9b815ea5d5f21560be",
     "semantic_hash": ""
   },
   "src/app/pages/specjalizacja/specjalizacja.ts": {
-    "mtime": 1788013338.5272715,
-    "ast_hash": "3e80c5efcce79e9e5209e5edaa9edfdb",
+    "mtime": 1794772460.9038494,
+    "ast_hash": "424d3e8c79947089598c5b4167e9b6a1",
     "semantic_hash": ""
   },
   "src/app/pages/wspolpraca/wspolpraca.ts": {
-    "mtime": 1788012145.2250404,
-    "ast_hash": "2fd967fab96b52743a7a5c1f68a01862",
+    "mtime": 1794772570.7994733,
+    "ast_hash": "87bce0f2de1711a401ab9901f379e9e1",
     "semantic_hash": ""
   },
   "src/app/pages/zespol/components/biogram-dialog/biogram-dialog.ts": {
@@ -150,18 +150,18 @@
     "semantic_hash": "b7d1b3ea5b8443de1e09edc22501b698"
   },
   "src/app/pages/zespol/models/biogramy.ts": {
-    "mtime": 1785526760.962684,
-    "ast_hash": "e764a1acc9bfa95f7d8675e567124424",
+    "mtime": 1795721337.851084,
+    "ast_hash": "7ab84f8666a6d283d5f79c056f128c3e",
     "semantic_hash": ""
   },
   "src/app/pages/zespol/zespol.ts": {
-    "mtime": 1788012145.2260373,
-    "ast_hash": "aa1d70d9db7a4c1ff95d3bc08d78772b",
+    "mtime": 1794772386.0274606,
+    "ast_hash": "6634792abae01a6627e6bac1995c7f50",
     "semantic_hash": ""
   },
   "src/app/services/seo.ts": {
-    "mtime": 1788013204.9911907,
-    "ast_hash": "a72ef9552f1e99a39fea49ef8ff0ed6e",
+    "mtime": 1794769606.594259,
+    "ast_hash": "b4d5489233a99c179694d6f2bef9bd29",
     "semantic_hash": ""
   },
   "src/main.ts": {
@@ -190,8 +190,8 @@
     "semantic_hash": ""
   },
   "src/app/pages/polityka-prywatnosci/polityka-prywatnosci.ts": {
-    "mtime": 1788012145.216037,
-    "ast_hash": "8720c8d552d3e0ed8a8030e68a28dd98",
+    "mtime": 1794772570.805459,
+    "ast_hash": "36496b773345b4cc2a6d0a1d70fac909",
     "semantic_hash": ""
   },
   "README.md": {
@@ -205,83 +205,83 @@
     "semantic_hash": ""
   },
   "src/app/app.html": {
-    "mtime": 1787572706.2270465,
-    "ast_hash": "0c4db189af4ee0d5edb0c2b37a60731c",
+    "mtime": 1793737404.088461,
+    "ast_hash": "54dd13674549201c24959847735ab236",
     "semantic_hash": ""
   },
   "src/app/components/footer/footer.html": {
-    "mtime": 1788012348.175117,
-    "ast_hash": "61a3037e8153bb4db8348102a684ac0f",
+    "mtime": 1794773300.2003827,
+    "ast_hash": "4c04bcdc5877947458e9a56ef909111a",
     "semantic_hash": ""
   },
   "src/app/components/header/header.html": {
-    "mtime": 1787572601.022098,
-    "ast_hash": "c912135175bc72899d98f21d01e5d8be",
+    "mtime": 1794773228.2245245,
+    "ast_hash": "bb9deb6816888f3a5ab2f051406b74f8",
     "semantic_hash": ""
   },
   "src/app/pages/badania-diagnostyczne/badania-diagnostyczne.html": {
-    "mtime": 1787680840.9113817,
-    "ast_hash": "5aa4233745bd57ef4f78cc45a13c2bde",
+    "mtime": 1788382275.395763,
+    "ast_hash": "bde8336548e5f5e88d9fcf7541fa887f",
     "semantic_hash": ""
   },
   "src/app/pages/badania-kliniczne/badania-kliniczne.html": {
-    "mtime": 1788087274.6813612,
-    "ast_hash": "9aa94a41071c880c55f14a6c5d08f9cd",
+    "mtime": 1788380623.3301208,
+    "ast_hash": "e79c987e4d6a44ca2dd8c322c224e580",
     "semantic_hash": ""
   },
   "src/app/pages/home/components/aktualnosci/aktualnosci.html": {
-    "mtime": 1784406458.75761,
-    "ast_hash": "0fec4bbbcf4f472d5a32084ebd842db3",
+    "mtime": 1794771772.91908,
+    "ast_hash": "f71a89777dea1ac706938cf27d5e3154",
     "semantic_hash": ""
   },
   "src/app/pages/home/home.html": {
-    "mtime": 1787569860.8960352,
-    "ast_hash": "bcd680806cd05548a6d6bd15817b6537",
+    "mtime": 1788346081.0670424,
+    "ast_hash": "557c2dee0e11aa102c59d29498814a5c",
     "semantic_hash": ""
   },
   "src/app/pages/konsultacje/konsultacje.html": {
-    "mtime": 1785946661.5192742,
-    "ast_hash": "ccd01cfb8987b9ad821257dfb1dece94",
+    "mtime": 1788379511.269054,
+    "ast_hash": "eeed341c4f805ac4820fcd010ffd65fb",
     "semantic_hash": ""
   },
   "src/app/pages/kontakt/components/formularz-kontaktowy/formularz-kontaktowy.html": {
-    "mtime": 1787567444.2999442,
-    "ast_hash": "4a0ad759b0ffa36afc8584b258a0b7c8",
+    "mtime": 1794773228.4011524,
+    "ast_hash": "bcd95c06c6e9f83f7d667f1d187b517e",
     "semantic_hash": ""
   },
   "src/app/pages/kontakt/kontakt.html": {
-    "mtime": 1788022713.795241,
-    "ast_hash": "4f8f794119f7e42850b23247d1cbcda4",
+    "mtime": 1794769862.1311278,
+    "ast_hash": "a3bdb5fc69111f3a655add0281e4e4c3",
     "semantic_hash": ""
   },
   "src/app/pages/o-nas/o-nas.html": {
-    "mtime": 1788043793.1346421,
-    "ast_hash": "fdc5d3013751d4917e511ed270f5756e",
+    "mtime": 1788299114.527074,
+    "ast_hash": "a3f2181f9cbb14a43790eac94f87d5e9",
     "semantic_hash": ""
   },
   "src/app/pages/placowki/placowka-detail/placowka-detail.html": {
-    "mtime": 1788041651.6709175,
-    "ast_hash": "1fb258d536742fc9d1e556657a62bd21",
+    "mtime": 1788275495.168768,
+    "ast_hash": "3ac11771ed15bbc5abbbc098fa579616",
     "semantic_hash": ""
   },
   "src/app/pages/placowki/placowki.html": {
-    "mtime": 1785946776.4330235,
-    "ast_hash": "742d71b0ff3573fcbba409829af9e49e",
+    "mtime": 1788373103.0227149,
+    "ast_hash": "486246bfce13045525a9af6f1a86a8f9",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/pracownia-endoskopii.html": {
-    "mtime": 1788042893.5771441,
-    "ast_hash": "e39cbf48a2fa4f600b21395bba8c7f24",
+    "mtime": 1788379511.268085,
+    "ast_hash": "8be7d2882660807aa6c7516ded368f3e",
     "semantic_hash": ""
   },
   "src/app/pages/specjalizacja/specjalizacja.html": {
-    "mtime": 1785607975.3537836,
-    "ast_hash": "4e6cc71324aabc344260efcbcdfbd331",
+    "mtime": 1789906142.110358,
+    "ast_hash": "a864cec036fb685d724a0b4b18847edd",
     "semantic_hash": ""
   },
   "src/app/pages/wspolpraca/wspolpraca.html": {
-    "mtime": 1788043793.1366475,
-    "ast_hash": "a6f2893ccb22bb63eb3f8ac45a520c53",
+    "mtime": 1788299377.0731485,
+    "ast_hash": "b1986e02b8298cc609495243c5115e68",
     "semantic_hash": ""
   },
   "src/app/pages/zespol/components/biogram-dialog/biogram-dialog.html": {
@@ -290,18 +290,18 @@
     "semantic_hash": ""
   },
   "src/app/pages/zespol/zespol.html": {
-    "mtime": 1784452014.8617113,
-    "ast_hash": "e5096cd087449e8859ab854ceea8903e",
+    "mtime": 1789916749.8635106,
+    "ast_hash": "8f281d50546d85817a9a6ba7d94a6e2e",
     "semantic_hash": ""
   },
   "src/index.html": {
-    "mtime": 1788022641.8410177,
-    "ast_hash": "2b12de41086cab8ca94c3659444494de",
+    "mtime": 1788297899.323484,
+    "ast_hash": "d3c3648a23e4833fc7aad93650d5e717",
     "semantic_hash": ""
   },
   "uwagi.txt": {
-    "mtime": 1786557669.1191201,
-    "ast_hash": "acdcffcfc862d8395e6664659b4a9f7c",
+    "mtime": 1788548940.8463438,
+    "ast_hash": "8e891c3083f4464b85ac718ad5c096c5",
     "semantic_hash": ""
   },
   "public/images/amicare-bg.webp": {
@@ -345,18 +345,18 @@
     "semantic_hash": ""
   },
   "public/images/zespol/agnieszka-bala.webp": {
-    "mtime": 1784402925.241742,
-    "ast_hash": "9d1d32d52888124a718cdc57fbf18263",
+    "mtime": 1788185999.5300846,
+    "ast_hash": "8448eaf11b308e322c24b19647d20a88",
     "semantic_hash": ""
   },
   "public/images/zespol/danuta-domzal-magrowska.webp": {
-    "mtime": 1784402925.771665,
-    "ast_hash": "c6673df0146a2d38692aa7ff8c9c0699",
+    "mtime": 1788185999.7734525,
+    "ast_hash": "3edf82eb2c7f168b1ceddff56eb56e28",
     "semantic_hash": ""
   },
   "public/images/zespol/dariusz-krzyczmanik.webp": {
-    "mtime": 1784402925.5494654,
-    "ast_hash": "c4a9506035c6f9d14ac528ed2f9893a3",
+    "mtime": 1788185999.6788507,
+    "ast_hash": "83b584e7350b685dfa3b882ad5e4bf75",
     "semantic_hash": ""
   },
   "public/images/zespol/dorota-sobczyk-clapa.webp": {
@@ -365,8 +365,8 @@
     "semantic_hash": ""
   },
   "public/images/zespol/izabela-kubinska.webp": {
-    "mtime": 1784402925.9927294,
-    "ast_hash": "451f2c95fd19df1f6fcb8cecd337bf10",
+    "mtime": 1788185999.86697,
+    "ast_hash": "11925def5c83340f1da8cc758c6366bc",
     "semantic_hash": ""
   },
   "public/images/zespol/joanna-jerzynska.webp": {
@@ -375,18 +375,18 @@
     "semantic_hash": ""
   },
   "public/images/zespol/julia-banasik.webp": {
-    "mtime": 1784402924.8122227,
-    "ast_hash": "fb238672a97b5a12fef831c75e913130",
+    "mtime": 1788185999.4820876,
+    "ast_hash": "70e07583d52939b9068cde0a0495cb5a",
     "semantic_hash": ""
   },
   "public/images/zespol/karolina-szczesniak.webp": {
-    "mtime": 1784402927.1054313,
-    "ast_hash": "35c8171049fd8cb5c564b747b81f20e5",
+    "mtime": 1788185999.9140158,
+    "ast_hash": "13840cc2362940e874834c366b63d097",
     "semantic_hash": ""
   },
   "public/images/zespol/magdalena-baranska.webp": {
-    "mtime": 1784402924.620229,
-    "ast_hash": "89c1cbe120058881577db180f7f618eb",
+    "mtime": 1788185999.4360857,
+    "ast_hash": "7fe7e1cd070708a323da9b0d4e02bf4c",
     "semantic_hash": ""
   },
   "public/images/zespol/marlena-serwacinska.webp": {
@@ -395,28 +395,28 @@
     "semantic_hash": ""
   },
   "public/images/zespol/michal-bytomski.webp": {
-    "mtime": 1784402926.550432,
-    "ast_hash": "71f6c050068679b3d2934ff26d14f2a0",
+    "mtime": 1788185999.8204515,
+    "ast_hash": "9646f6f239729ecca6921d48b0f56234",
     "semantic_hash": ""
   },
   "public/images/zespol/michal-stasiak.webp": {
-    "mtime": 1784402925.4407375,
-    "ast_hash": "5dee55206bc3ce05722791d8386e9aa9",
+    "mtime": 1788185999.628849,
+    "ast_hash": "73eff7b45224401ab8a9e6c36e2b6ce1",
     "semantic_hash": ""
   },
   "public/images/zespol/milena-padysz.webp": {
-    "mtime": 1784402925.643476,
-    "ast_hash": "c6b28fc134d7c0efcdf551e087f97926",
+    "mtime": 1788185999.7249112,
+    "ast_hash": "470c36b332c88d6e1a163a501c25bb72",
     "semantic_hash": ""
   },
   "public/images/zespol/rafal-drozda.webp": {
-    "mtime": 1784402924.5262322,
-    "ast_hash": "4177134a1b333870179cc5349c059915",
+    "mtime": 1788185999.389565,
+    "ast_hash": "17a812c2c4f508ed76adcadd38207f6f",
     "semantic_hash": ""
   },
   "src/app/pages/regulamin-platnosci/regulamin-platnosci.ts": {
-    "mtime": 1788012145.2240393,
-    "ast_hash": "e9d78d63540473edf83404a584266c1c",
+    "mtime": 1794772570.8064606,
+    "ast_hash": "95f776aac134e3ca5d0ea33ad998e6aa",
     "semantic_hash": ""
   },
   "src/app/pages/polityka-prywatnosci/polityka-prywatnosci.html": {
@@ -430,13 +430,13 @@
     "semantic_hash": ""
   },
   "src/app/pages/zespol/zespol-detail/zespol-detail.ts": {
-    "mtime": 1788013338.5272715,
-    "ast_hash": "1cba340640f8f2a4ced643e49e97bf65",
+    "mtime": 1794772410.3126752,
+    "ast_hash": "eb385f963fee356f842a5f357ee2e2a5",
     "semantic_hash": ""
   },
   "src/app/pages/zespol/zespol-detail/zespol-detail.html": {
-    "mtime": 1785608091.8272223,
-    "ast_hash": "5d20d2ab0f2c166fbf2798445af1585a",
+    "mtime": 1789916739.2580879,
+    "ast_hash": "1d2690c8e2583a860c63856482798c77",
     "semantic_hash": ""
   },
   "AUDYT-UI-UX.md": {
@@ -460,23 +460,23 @@
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/gastroskopia/gastroskopia.ts": {
-    "mtime": 1788020695.711989,
-    "ast_hash": "d88a5da4a7cacec5153db291f7c55120",
+    "mtime": 1794772825.1876132,
+    "ast_hash": "807204982b2b122779dc22d96c440c82",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/kolonoskopia/kolonoskopia.ts": {
-    "mtime": 1788020683.6664965,
-    "ast_hash": "8daf3cf3288f22aa968d741789ce6730",
+    "mtime": 1794772825.1906135,
+    "ast_hash": "3ba1b3822b0fb37eb8b93ba43b34ab71",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/gastroskopia/gastroskopia.html": {
-    "mtime": 1787574828.2449048,
-    "ast_hash": "a41a617bb18f71bdb68f1d9395dda19e",
+    "mtime": 1788291622.5941718,
+    "ast_hash": "3494ceba94edf14dc20b280dd7e0ae0f",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/kolonoskopia/kolonoskopia.html": {
-    "mtime": 1787574828.2504601,
-    "ast_hash": "3477e004ccd59c40f76ddf32493d1272",
+    "mtime": 1788291622.5971754,
+    "ast_hash": "29b47d54286dbd898253c2eb2d7a274a",
     "semantic_hash": ""
   },
   ".vscode/extensions.json": {
@@ -515,43 +515,43 @@
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/gastroskopia-z-analgosedacja/gastroskopia-z-analgosedacja.ts": {
-    "mtime": 1788041980.4542675,
-    "ast_hash": "fd949ff09eed537d69b930f78c7a9436",
+    "mtime": 1794772825.1886122,
+    "ast_hash": "9e69f11538ecf5ea2ef494569b889546",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/gastroskopia-znieczulenie-ogolne/gastroskopia-znieczulenie-ogolne.ts": {
-    "mtime": 1788020695.7129908,
-    "ast_hash": "f36532a79a383e020dfa5c65ea9fc1c5",
+    "mtime": 1794772825.189615,
+    "ast_hash": "dc409690f590b878a31d032c0df71ecd",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/gastroskopia-z-analgosedacja/gastroskopia-z-analgosedacja.html": {
-    "mtime": 1788041980.5198843,
-    "ast_hash": "0aa9f07c722f4c9f7c3b3af51a44cd05",
+    "mtime": 1788299293.2064252,
+    "ast_hash": "cbb3336225ecf141209d1e9413d1b678",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/gastroskopia-znieczulenie-ogolne/gastroskopia-znieczulenie-ogolne.html": {
-    "mtime": 1787574828.2504601,
-    "ast_hash": "d63121d0994bcba0685d3f854815d9ca",
+    "mtime": 1788299293.2074249,
+    "ast_hash": "d813cbc687cbc857db339dae4af88c87",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/kolonoskopia-w-analgosedacji/kolonoskopia-w-analgosedacji.ts": {
-    "mtime": 1788041980.4572742,
-    "ast_hash": "86302d2399a4bd3331f40daf792a2215",
+    "mtime": 1794772825.1916196,
+    "ast_hash": "76c4fc59aa0031776e0f181a4e166917",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/kolonoskopia-znieczulenie-ogolne/kolonoskopia-znieczulenie-ogolne.ts": {
-    "mtime": 1788020683.6675496,
-    "ast_hash": "83a50cbbccaee64de16628736ae5945d",
+    "mtime": 1794772825.1926153,
+    "ast_hash": "b3e3699b1fa0ef400350e66f69d992f5",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/kolonoskopia-w-analgosedacji/kolonoskopia-w-analgosedacji.html": {
-    "mtime": 1788041980.5218792,
-    "ast_hash": "b08c9d15b561d857ae1a6f0cfa739e0d",
+    "mtime": 1788299293.2094197,
+    "ast_hash": "a5451a92a6dbabca766f84eeaa7d0573",
     "semantic_hash": ""
   },
   "src/app/pages/pracownia-endoskopii/kolonoskopia-znieczulenie-ogolne/kolonoskopia-znieczulenie-ogolne.html": {
-    "mtime": 1787574828.2589927,
-    "ast_hash": "ac9e935a46ab1351fb2b73274a604b27",
+    "mtime": 1788299293.2104216,
+    "ast_hash": "721296afe34c948e18ed4ef48fb49ed4",
     "semantic_hash": ""
   },
   "public/images/o-nas/budynek.webp": {
@@ -575,18 +575,18 @@
     "semantic_hash": ""
   },
   "src/app/pages/badania-diagnostyczne/models/diagnostyka-data.ts": {
-    "mtime": 1788043336.1446147,
-    "ast_hash": "ca25a0937be351be63d7c09a68c9161d",
+    "mtime": 1788272594.0495894,
+    "ast_hash": "718fb18698808a530d8c3b3dd3baf319",
     "semantic_hash": ""
   },
   "src/app/pages/badania-diagnostyczne/badanie-detail/badanie-detail.ts": {
-    "mtime": 1788013338.5282757,
-    "ast_hash": "8fa85d96563114dc5f3076268f5138e5",
+    "mtime": 1794772697.5696075,
+    "ast_hash": "a1f37b1c0d04ba9407876cc6ead071b4",
     "semantic_hash": ""
   },
   "src/app/pages/badania-diagnostyczne/badanie-detail/badanie-detail.html": {
-    "mtime": 1785611862.3620389,
-    "ast_hash": "a599624d43d64fb7cb9312c7e3fe8739",
+    "mtime": 1788291609.7330875,
+    "ast_hash": "45e67535cf7c483c62423fdaa9c0fc8f",
     "semantic_hash": ""
   },
   "public/images/przychodnia/gabinet-konsultacyjny.webp": {
@@ -630,18 +630,18 @@
     "semantic_hash": ""
   },
   "src/app/components/entry-survey/entry-survey.ts": {
-    "mtime": 1787680798.246941,
-    "ast_hash": "a21372c04b2d4a92576f8769e2f393f0",
+    "mtime": 1794773277.4767888,
+    "ast_hash": "e75dd00ebb1357b0edaf9a54d154b882",
     "semantic_hash": ""
   },
   "src/app/components/entry-survey/entry-survey.html": {
-    "mtime": 1787567473.202076,
-    "ast_hash": "0f70005de2bd00722abf9dc5c6a1836a",
+    "mtime": 1794773228.1504638,
+    "ast_hash": "32c6d300aea5fec35b03a64b48aacf2e",
     "semantic_hash": ""
   },
   "src/app/config/api.config.ts": {
-    "mtime": 1787567420.4834857,
-    "ast_hash": "ae6222ccf0ec1bcee7a491113c162be6",
+    "mtime": 1788276016.1166513,
+    "ast_hash": "198995c41e269e8768b4c757b852a55f",
     "semantic_hash": ""
   },
   "docs/chunk-2AMYQ2AC.js": {
@@ -1355,13 +1355,13 @@
     "semantic_hash": ""
   },
   "server/server.js": {
-    "mtime": 1788087268.507289,
-    "ast_hash": "54460e30de91db238c1aa020957279b4",
+    "mtime": 1788275528.4657993,
+    "ast_hash": "7ebef5a5a5219bf35eaad0bbd61ff567",
     "semantic_hash": ""
   },
   "src/app/services/formularze.ts": {
-    "mtime": 1787567420.5270052,
-    "ast_hash": "c301a69ece05c49119f12dd89e03efc9",
+    "mtime": 1788276016.1176496,
+    "ast_hash": "4c9fefd0ed88bb8eb93f0cf3e9de46c6",
     "semantic_hash": ""
   },
   "server/README.md": {
@@ -1425,8 +1425,8 @@
     "semantic_hash": ""
   },
   "public/images/zespol/aleksandra-bala-wojsznis-1.webp": {
-    "mtime": 1787568574.6921608,
-    "ast_hash": "86c5d11799dfce44f144773d46c0e22c",
+    "mtime": 1788186000.0580597,
+    "ast_hash": "427a5e7bf7adbecd1965e89aa4c6e10d",
     "semantic_hash": ""
   },
   "public/images/zespol/amicare-angelika-jurkiewicz-sm.webp": {
@@ -1435,8 +1435,8 @@
     "semantic_hash": ""
   },
   "public/images/zespol/anna-gora-sm.webp": {
-    "mtime": 1787568574.7376828,
-    "ast_hash": "3639d77c82669538fd18b458bd4464f1",
+    "mtime": 1788186000.0115426,
+    "ast_hash": "5c477201eb5ddab43b94b3a9c3b11ecc",
     "semantic_hash": ""
   },
   "public/images/zespol/dr-katarzyna-przybylowska-kustosik.webp": {
@@ -1450,13 +1450,13 @@
     "semantic_hash": ""
   },
   "public/images/zespol/jakub-majka.webp": {
-    "mtime": 1787568574.8457353,
+    "mtime": 1788804098.5308228,
     "ast_hash": "d552eea7e2e865244fcf49ea26f12243",
     "semantic_hash": ""
   },
   "public/images/zespol/joanna-kowalska-majka.webp": {
-    "mtime": 1787568574.858735,
-    "ast_hash": "c225107213c6eb3ff3cd4656a3adc8b5",
+    "mtime": 1788185999.5791748,
+    "ast_hash": "b0fc9e4ff9c9e6416b18f5bdcb5a5c78",
     "semantic_hash": ""
   },
   "public/images/zespol/karolina-niczyporuk.webp": {
@@ -1475,33 +1475,33 @@
     "semantic_hash": ""
   },
   "src/app/directives/autolink-badania.ts": {
-    "mtime": 1788022937.9728224,
-    "ast_hash": "d921b7fadad9bea9badf5ead1e914427",
+    "mtime": 1794773488.6172953,
+    "ast_hash": "9ab9f5cc3022bdb14675060365c38a9a",
     "semantic_hash": ""
   },
   "src/app/pages/cennik/models/cennik-data.ts": {
-    "mtime": 1788041980.4462676,
-    "ast_hash": "1a36b1d3f75f560bc376874efc6a45f8",
+    "mtime": 1794771929.0169792,
+    "ast_hash": "a15f00da1c83b06318cba1edd5115466",
     "semantic_hash": ""
   },
   "src/app/pages/cennik/cennik.ts": {
-    "mtime": 1788012145.2100353,
-    "ast_hash": "9d232c42fb695aac449f6e6dd2ec15b5",
+    "mtime": 1794772784.6015122,
+    "ast_hash": "f00b8bcd214b1caaaed7f498f2d5e955",
     "semantic_hash": ""
   },
   "src/app/pages/cennik/cennik.html": {
-    "mtime": 1787576654.169567,
-    "ast_hash": "d582084d380932207ce1abe2cb9dc392",
+    "mtime": 1788291155.6318724,
+    "ast_hash": "de4a0f4ebcfe2c26b08b92e57a55607e",
     "semantic_hash": ""
   },
   "src/app/components/cennik-panel/cennik-panel.ts": {
-    "mtime": 1787575905.7836597,
-    "ast_hash": "593ef3a0a372c6eaf61734b321f03945",
+    "mtime": 1794773227.5614245,
+    "ast_hash": "02639fcbc0523d05574f26b2e8b416cf",
     "semantic_hash": ""
   },
   "src/app/components/cennik-panel/cennik-panel.html": {
-    "mtime": 1787575905.8417213,
-    "ast_hash": "417ecbddd5a1abaa0058543bfbe0f33d",
+    "mtime": 1794773228.112468,
+    "ast_hash": "9a5d9104af20a31b6e0383b70430a152",
     "semantic_hash": ""
   },
   "public/amicare-zrodla-foto-webp/README.md": {
@@ -2345,28 +2345,28 @@
     "semantic_hash": ""
   },
   "src/app/pages/wspolpracujemy/models/partnerzy.ts": {
-    "mtime": 1788039121.568854,
-    "ast_hash": "1f251d3f9fce3857218b46f3828347f5",
+    "mtime": 1788346523.9759603,
+    "ast_hash": "52c58d36dd9444b9c9affaed756075e2",
     "semantic_hash": ""
   },
   "src/app/pages/wspolpracujemy/wspolpracujemy.ts": {
-    "mtime": 1788041412.1928723,
-    "ast_hash": "882afc3479e6592c3792ff9afa7e7653",
+    "mtime": 1794772570.7989354,
+    "ast_hash": "7706b4f5798564d0e2bc538ad04912fc",
     "semantic_hash": ""
   },
   "src/app/pages/wspolpracujemy/wspolpracujemy.html": {
-    "mtime": 1788041451.583711,
-    "ast_hash": "919900f751bb42f4bd7307f5da161b9e",
+    "mtime": 1788344827.6708446,
+    "ast_hash": "fe34d1ed12636e8abda78cd87dba82df",
     "semantic_hash": ""
   },
   "scripts/sitemap.mjs": {
-    "mtime": 1788084204.3635197,
-    "ast_hash": "39458ceb63e3db75b41ab45f0084b2e9",
+    "mtime": 1794773228.5406747,
+    "ast_hash": "afef994075200cb5fdb82fde9f4c9e5d",
     "semantic_hash": ""
   },
   "src/app/app.routes.server.ts": {
-    "mtime": 1788084204.361923,
-    "ast_hash": "0809cc2bbb0ded8185c241eff90b1476",
+    "mtime": 1794773228.463152,
+    "ast_hash": "84458b3adfb390bc30eea99b48ae6217",
     "semantic_hash": ""
   },
   "src/app/app.config.server.ts": {
@@ -2375,13 +2375,13 @@
     "semantic_hash": ""
   },
   "src/app/pages/nie-znaleziono/nie-znaleziono.ts": {
-    "mtime": 1788013189.4040406,
-    "ast_hash": "4c2e883729ae384ad25c6833854685ff",
+    "mtime": 1794773948.4939528,
+    "ast_hash": "b40883c345542101e7f235d0f6d5ab2f",
     "semantic_hash": ""
   },
   "src/app/utils/schema-zabieg.ts": {
-    "mtime": 1788020683.6654954,
-    "ast_hash": "64cdcd87c4e7530d20ed3c201d7d5579",
+    "mtime": 1794772824.9790483,
+    "ast_hash": "f8fea9dc72935b920013965d43dfcf0f",
     "semantic_hash": ""
   },
   "src/main.server.ts": {
@@ -2395,8 +2395,8 @@
     "semantic_hash": ""
   },
   "scripts/redirects.mjs": {
-    "mtime": 1788043336.1456156,
-    "ast_hash": "c0a104ad42c3421835eec8aae69436f4",
+    "mtime": 1795721341.6723754,
+    "ast_hash": "27712f393a696dcd68c87a1abfc729b0",
     "semantic_hash": ""
   },
   "public/llms.txt": {
@@ -2465,23 +2465,2163 @@
     "semantic_hash": ""
   },
   "src/app/pages/badania-kliniczne/components/zgloszenie-form/zgloszenie-form.ts": {
-    "mtime": 1788084042.0656476,
-    "ast_hash": "76241d7c9472fc2e4c5292c8f1574d4d",
+    "mtime": 1794773228.315153,
+    "ast_hash": "63d13ae44ea25d0d68a18a8fcddb58da",
     "semantic_hash": ""
   },
   "src/app/pages/badania-kliniczne/components/zgloszenie-form/zgloszenie-form.html": {
-    "mtime": 1788084059.5267518,
-    "ast_hash": "4effba4dec60533ad729c745a4e54436",
+    "mtime": 1794773228.34215,
+    "ast_hash": "0c3b80388fd69f3d53404535b85739bb",
     "semantic_hash": ""
   },
   "src/app/pages/badania-kliniczne/badanie-kliniczne-detail/badanie-kliniczne-detail.ts": {
-    "mtime": 1788084089.29172,
-    "ast_hash": "92464b5cba784bd4fa30cf95ba543082",
+    "mtime": 1794772652.5063474,
+    "ast_hash": "4603223ca9caa8cb37d26d11eb6ed843",
     "semantic_hash": ""
   },
   "src/app/pages/badania-kliniczne/badanie-kliniczne-detail/badanie-kliniczne-detail.html": {
-    "mtime": 1788084440.881045,
-    "ast_hash": "9ca751c2639aec88165e166b47e49d6e",
+    "mtime": 1788291067.3513067,
+    "ast_hash": "d63d97d11c00a1a33759cf6324513db4",
+    "semantic_hash": ""
+  },
+  "public/api/formularz.php": {
+    "mtime": 1788346671.4262066,
+    "ast_hash": "dd7cd07ba36fd71578b4237fa705dfdb",
+    "semantic_hash": ""
+  },
+  "public/api/lib/smtp.php": {
+    "mtime": 1788276016.1156478,
+    "ast_hash": "ef9c6d54f4267192c86cf6620e2c9d51",
+    "semantic_hash": ""
+  },
+  "src/app/utils/cena-pipe.ts": {
+    "mtime": 1788274019.7524514,
+    "ast_hash": "47624e83b4d2898370010263a6b498a9",
+    "semantic_hash": ""
+  },
+  "src/app/utils/cena.ts": {
+    "mtime": 1788274019.7078598,
+    "ast_hash": "6638b322d3d1930e57e9cadbafae157b",
+    "semantic_hash": ""
+  },
+  "20260830-1428-0736-wniosek.pdf": {
+    "mtime": 1788092958.664573,
+    "ast_hash": "51f3d43a9f2e0d8fcd5c4ff5a05c2d2e",
+    "semantic_hash": ""
+  },
+  "20260830-1439-0736-wniosek.pdf": {
+    "mtime": 1788093568.6249833,
+    "ast_hash": "bf5b5e92afd872fe27cb4fdcf4e051b9",
+    "semantic_hash": ""
+  },
+  "carnomed-podglad_compressed.pdf": {
+    "mtime": 1788117511.3079524,
+    "ast_hash": "44fd0ab73c8170b316e651c53e98de38",
+    "semantic_hash": ""
+  },
+  "cregaatine-podglad_compressed.pdf": {
+    "mtime": 1788117634.2866914,
+    "ast_hash": "ed6cfd85ebccf2383292c4eb0cbd989b",
+    "semantic_hash": ""
+  },
+  "zus_zza_001 (1).pdf": {
+    "mtime": 1788093563.4765236,
+    "ast_hash": "1617bddb32c8b30e2c2ee27865720456",
+    "semantic_hash": ""
+  },
+  "zus_zza_001.pdf": {
+    "mtime": 1788092969.9251192,
+    "ast_hash": "572744b5ad802f86ba3ae3606b1463d3",
+    "semantic_hash": ""
+  },
+  "public/images/zespol/oliwia-scigalska.webp": {
+    "mtime": 1788186000.10606,
+    "ast_hash": "26dc221acb6f58237b2379983bca5a01",
+    "semantic_hash": ""
+  },
+  "deploy/README.md": {
+    "mtime": 1788276178.0986872,
+    "ast_hash": "b4cd63b98f392567f1d9c40666912642",
+    "semantic_hash": ""
+  },
+  "deploy/sprawdz-smtp.php": {
+    "mtime": 1788279411.5770893,
+    "ast_hash": "9de1495f5c333d3a6d416cb40280b6cd",
+    "semantic_hash": ""
+  },
+  "deploy/WDROZENIE.md": {
+    "mtime": 1788281322.778674,
+    "ast_hash": "264766b6295691841728f23a67cd5f7e",
+    "semantic_hash": ""
+  },
+  "src/app/components/pasek-ubezpieczen/pasek-ubezpieczen.ts": {
+    "mtime": 1794773228.0159,
+    "ast_hash": "53348c2df5f69db12eb969389eb5064f",
+    "semantic_hash": ""
+  },
+  "public/apple-touch-icon.png": {
+    "mtime": 1788281665.3383927,
+    "ast_hash": "6f08525a0979b8957154ce76ffdee086",
+    "semantic_hash": ""
+  },
+  "public/favicon-16x16.png": {
+    "mtime": 1788281665.276353,
+    "ast_hash": "ce024cf8a6c7e67a4c7280c3ba17471a",
+    "semantic_hash": ""
+  },
+  "public/favicon-192x192.png": {
+    "mtime": 1788281665.2938755,
+    "ast_hash": "262cadc26a414c711b59a0127b96603c",
+    "semantic_hash": ""
+  },
+  "public/favicon-32x32.png": {
+    "mtime": 1788281665.2793546,
+    "ast_hash": "47ac173b2329ebb0de3d151d8cd5591f",
+    "semantic_hash": ""
+  },
+  "public/favicon-48x48.png": {
+    "mtime": 1788281665.2833529,
+    "ast_hash": "13bfc38c6489c4385abae51e62d2b930",
+    "semantic_hash": ""
+  },
+  "public/favicon-512x512.png": {
+    "mtime": 1788281665.3308735,
+    "ast_hash": "4d9c100251b8b2a10b80e72500baf159",
+    "semantic_hash": ""
+  },
+  "public/favicon-maskable-512x512.png": {
+    "mtime": 1788281665.3623936,
+    "ast_hash": "bd49fd125ff87f959af659830bb36a6c",
+    "semantic_hash": ""
+  },
+  "public/favicon.svg": {
+    "mtime": 1788281665.4369187,
+    "ast_hash": "3edcaccbf5d0ca5cecacd9f775b88408",
+    "semantic_hash": ""
+  },
+  "public/images/logo-ikona.png": {
+    "mtime": 1788281584.942432,
+    "ast_hash": "99280f6b42225856bb1dbc9b28c58fd7",
+    "semantic_hash": ""
+  },
+  "src/app/components/notka-ubezpieczenie/notka-ubezpieczenie.ts": {
+    "mtime": 1794773227.7783406,
+    "ast_hash": "9bee1de15813308f4fc955780ecf3c82",
+    "semantic_hash": ""
+  },
+  "src/app/utils/zdjecie-tla.ts": {
+    "mtime": 1788291588.278234,
+    "ast_hash": "f6dbcc13291c21c0418ccde6e7eb55c2",
+    "semantic_hash": ""
+  },
+  "public/images/ikony/facebook.svg": {
+    "mtime": 1788292953.3490715,
+    "ast_hash": "febbf55c14b427ad70bc48143f07a07a",
+    "semantic_hash": ""
+  },
+  "src/app/utils/placowka-schema.ts": {
+    "mtime": 1794769596.0464313,
+    "ast_hash": "99686629fe2529675ae6755461bfcabc",
+    "semantic_hash": ""
+  },
+  "deploy/htaccess-do-wgrania.txt": {
+    "mtime": 1788297491.5826485,
+    "ast_hash": "5c0ed6fe4e45542df3dab7a7d913a69e",
+    "semantic_hash": ""
+  },
+  "src/app/utils/specjalizacja-tytul.ts": {
+    "mtime": 1788298077.910208,
+    "ast_hash": "dfe9af9e15e970552dca92e87c83ade5",
+    "semantic_hash": ""
+  },
+  "public/images/partnerzy/zapalency.png": {
+    "mtime": 1788343617.3503869,
+    "ast_hash": "3bd04dc6a79a5e2660b1d698a3910cf8",
+    "semantic_hash": ""
+  },
+  "public/videos/wizyta-u-lekarza.mp4": {
+    "mtime": 1788345773.7297597,
+    "ast_hash": "6d12b232fbd3f9ead0a952392f7735a3",
+    "semantic_hash": ""
+  },
+  "src/app/models/opinie.ts": {
+    "mtime": 1788382275.231311,
+    "ast_hash": "f94df6e13930c396c6269fc336c7db9d",
+    "semantic_hash": ""
+  },
+  "src/app/components/opinie-strumien/opinie-strumien.ts": {
+    "mtime": 1794773227.8944044,
+    "ast_hash": "53d9dcc9814070598c8703401a073e12",
+    "semantic_hash": ""
+  },
+  "public/images/zespol/paulina-wesolek.webp": {
+    "mtime": 1788984789.4029634,
+    "ast_hash": "5fbf97752fe12fab88f60bca8ddda78c",
+    "semantic_hash": ""
+  },
+  "zdjecia-do-strony.html": {
+    "mtime": 1789314541.4331956,
+    "ast_hash": "99adf2eccb83a82d824aea7a92913106",
+    "semantic_hash": ""
+  },
+  "zdjecia-do-strony.txt": {
+    "mtime": 1789314541.4337237,
+    "ast_hash": "aa84aecdcc47da0087c182d5895bff95",
+    "semantic_hash": ""
+  },
+  "zdjecia-nazwy.txt": {
+    "mtime": 1789314541.4348128,
+    "ast_hash": "2fcc075a66c64b0ab8ae512020e645b3",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/01-dwie-placowki-w-lodzi.html": {
+    "mtime": 1789494590.6662672,
+    "ast_hash": "b8e048a3293e6304db637924e169c2dc",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/02-bezplatny-parking.html": {
+    "mtime": 1789494595.4719412,
+    "ast_hash": "bb08065604194ca5b77b5c02e7d6d029",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/03-kolonoskopia-przygotowanie.html": {
+    "mtime": 1789494598.6103575,
+    "ast_hash": "6e51848e9d8f7d11e4650b2bdbc555c6",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/01-insuflator-co2.html": {
+    "mtime": 1789494600.9975965,
+    "ast_hash": "cf4de7feba8b1982619ce40198a4f66b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/02-badania-kliniczne-wzjg-crohn.html": {
+    "mtime": 1789494603.4854147,
+    "ast_hash": "6230d01fedaeb870d2fbb0d9f0265354",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/03-sala-wybudzeniowa.html": {
+    "mtime": 1789494605.8278103,
+    "ast_hash": "816e0c80176a4d17814367d4502aa2bd",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/01-specjalisci-zgierska.html": {
+    "mtime": 1789494608.166475,
+    "ast_hash": "3121d2f3d978efe77f937acf9743b9a5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/02-gastroskopia-przygotowanie.html": {
+    "mtime": 1789494610.6219568,
+    "ast_hash": "474a41bf90f783a41643c7534e7da519",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/03-co-zabrac-na-badanie.html": {
+    "mtime": 1789494612.9397967,
+    "ast_hash": "0f55052b19611cba2c862e5ee80ba165",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/01-otwarte-do-20.html": {
+    "mtime": 1789494615.1176262,
+    "ast_hash": "5574b8c37adf872de65073c68657a71a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/02-polipy-w-trakcie-badania.html": {
+    "mtime": 1789494617.213837,
+    "ast_hash": "2389b3788f1c1af003fc3fa35ac80b22",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/03-jak-sie-umowic.html": {
+    "mtime": 1789494619.7108715,
+    "ast_hash": "0b9584aefa65d620fac52712b6d5f976",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/01-dwie-placowki-w-lodzi.png": {
+    "mtime": 1789494593.3947055,
+    "ast_hash": "bec766d3754ca20019d46ea4a05d36ed",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/02-bezplatny-parking.png": {
+    "mtime": 1789494598.2691443,
+    "ast_hash": "42e1661ae9e9e9e1cc2a384102c50d5b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/03-kolonoskopia-przygotowanie.png": {
+    "mtime": 1789494600.673339,
+    "ast_hash": "205158f81291eea8c82afc0ee82bf73f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/01-insuflator-co2.png": {
+    "mtime": 1789494603.175572,
+    "ast_hash": "72cbd773ea0d96b18913f0f0dedfae8f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/02-badania-kliniczne-wzjg-crohn.png": {
+    "mtime": 1789494605.527713,
+    "ast_hash": "ea6de30c7843979a74ef40d83e6425f3",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/03-sala-wybudzeniowa.png": {
+    "mtime": 1789494607.838573,
+    "ast_hash": "ee76081cb7082432f6e121d0c739b102",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/01-specjalisci-zgierska.png": {
+    "mtime": 1789494610.3417697,
+    "ast_hash": "35ef33b66ef0e7ab0092a17fd3a347cd",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/02-gastroskopia-przygotowanie.png": {
+    "mtime": 1789494612.626607,
+    "ast_hash": "030558108b35dabc7e3915160a3bb097",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/03-co-zabrac-na-badanie.png": {
+    "mtime": 1789494614.8488655,
+    "ast_hash": "a2c2aa6a4d978819f2dbe8f08617ed8e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/01-otwarte-do-20.png": {
+    "mtime": 1789494616.964276,
+    "ast_hash": "b724be9210395746f0d91e4e0ba0121e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/02-polipy-w-trakcie-badania.png": {
+    "mtime": 1789494619.4322684,
+    "ast_hash": "1928d914ae32087334f2747d3034f8d5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/03-jak-sie-umowic.png": {
+    "mtime": 1789494621.7237048,
+    "ast_hash": "45831d35ee1f1c44d9d9de5287c8c1ea",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/rolki/propozycje.md": {
+    "mtime": 1789494503.178986,
+    "ast_hash": "43a92201970a956d3853f8d279768afb",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/rolki/propozycje.md": {
+    "mtime": 1789494508.6118007,
+    "ast_hash": "afe844401226546e150fc82c3b1c46d7",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/rolki/propozycje.md": {
+    "mtime": 1789494515.2174895,
+    "ast_hash": "d9120a33b8715146aa7a359d77053ead",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/rolki/propozycje.md": {
+    "mtime": 1789494524.160111,
+    "ast_hash": "8a6b4091bc0540fb6b04456ac4de1d27",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/rolki/zdjecia/budynek.webp": {
+    "mtime": 1785606358.882003,
+    "ast_hash": "23c31230cd79d4c2a421072ed8b85dd9",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/rolki/zdjecia/recepcja.webp": {
+    "mtime": 1785606355.3811994,
+    "ast_hash": "cc38f9c5fb573bb723ea4850900c6216",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/rolki/zdjecia/sala-endoskopowa.webp": {
+    "mtime": 1785946208.695,
+    "ast_hash": "58e406143459a8ba972c73a4d516b83f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/rolki/zdjecia/sprzet-endoskopowy.webp": {
+    "mtime": 1785945029.463,
+    "ast_hash": "d79c344d84e85cff10ae1617ff6619c0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/rolki/zdjecia/wejscie-parking.webp": {
+    "mtime": 1788020764.4773722,
+    "ast_hash": "6a621c3c5f0bba436ca2cb7fa4e594e6",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/rolki/zdjecia/gabinet-konsultacyjny.webp": {
+    "mtime": 1785945027.882,
+    "ast_hash": "968e5f70a3af1b49dba22eeae6d23fed",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/rolki/zdjecia/gabinet.webp": {
+    "mtime": 1785606356.5231607,
+    "ast_hash": "fc9ccd56db86e3e4bc7025361f0ed399",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/rolki/zdjecia/insuflator-co2.webp": {
+    "mtime": 1785946208.272,
+    "ast_hash": "d189c3773f6126c7bcb1589416bcb489",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/rolki/zdjecia/sala-zabiegowa.webp": {
+    "mtime": 1785945028.703,
+    "ast_hash": "f1c58664cee3eb51bf85abb6315a82f4",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/rolki/zdjecia/centrum-015.webp": {
+    "mtime": 1784402899.3372617,
+    "ast_hash": "793230264c55677dc8ce7d002812c088",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/rolki/zdjecia/centrum-020.webp": {
+    "mtime": 1784402899.5682702,
+    "ast_hash": "f1ba34f0323a7e98259a5e2bfb01ce2d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/rolki/zdjecia/endoskopia-sprzet.webp": {
+    "mtime": 1785606357.7981803,
+    "ast_hash": "55e7931a904c717ac64c97cf3aa2ad79",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/rolki/zdjecia/recepcja-lada.webp": {
+    "mtime": 1785945026.409,
+    "ast_hash": "b67c87721291e688f0e0c87c5b175bd1",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/rolki/zdjecia/endoskopia-sprzet.webp": {
+    "mtime": 1785606357.7981803,
+    "ast_hash": "55e7931a904c717ac64c97cf3aa2ad79",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/rolki/zdjecia/recepcja-detal.webp": {
+    "mtime": 1785945027.033,
+    "ast_hash": "ea6b18eb888e51b7848747ab2e6c384c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/rolki/zdjecia/recepcja-lada.webp": {
+    "mtime": 1785945026.409,
+    "ast_hash": "b67c87721291e688f0e0c87c5b175bd1",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/rolki/zdjecia/sprzet-endoskopowy.webp": {
+    "mtime": 1785945029.463,
+    "ast_hash": "d79c344d84e85cff10ae1617ff6619c0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/01-dwie-placowki-a.html": {
+    "mtime": 1789495177.4567237,
+    "ast_hash": "f2363e735f9e163d6aee277f43595a9c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/01-dwie-placowki-b.html": {
+    "mtime": 1789495180.9692483,
+    "ast_hash": "0b798015050e890996e0ceab0fb190a5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/01-dwie-placowki-c.html": {
+    "mtime": 1789495003.207682,
+    "ast_hash": "6bfdee3c37e73e201f605f0c52520988",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/01-zgierska-a.html": {
+    "mtime": 1789495008.5889616,
+    "ast_hash": "c950a46d04ce5a8487380226a4d9304f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/02-parking-a.html": {
+    "mtime": 1789495183.944722,
+    "ast_hash": "6e3c4ee6f5bab6fc1009c119a3b74078",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/01-insuflator-co2-a.html": {
+    "mtime": 1789495230.4224255,
+    "ast_hash": "2e7f6a17657aefc13475ee6853020be3",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/01-zgierska-b.html": {
+    "mtime": 1789495425.4071016,
+    "ast_hash": "60ac5b2e21559097a0b6866600b53fa4",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/02-parking-b.html": {
+    "mtime": 1789495188.47434,
+    "ast_hash": "ca553bdb3f5c310ba0c56acc01307ef8",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/01-insuflator-co2-b.html": {
+    "mtime": 1789495366.5564737,
+    "ast_hash": "f7b51590ae8411c675bcbed49f50e5af",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/01-zgierska-c.html": {
+    "mtime": 1789495216.7691758,
+    "ast_hash": "60e89202e37390cfe0b2c88bcae7a9a1",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/02-parking-c.html": {
+    "mtime": 1789495190.2150645,
+    "ast_hash": "80524c4a3b5af5b4b6381d5c43a524a2",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/01-insuflator-co2-c.html": {
+    "mtime": 1789495256.072092,
+    "ast_hash": "cf183101b124f169f43219dcb21b4150",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/01-do-20-a.html": {
+    "mtime": 1789495048.667948,
+    "ast_hash": "04520620450a86749130edb5ef533a0d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/02-gastroskopia-a.html": {
+    "mtime": 1789495211.5944793,
+    "ast_hash": "b48e1a6d9c1eec1959a592dd35dab0aa",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/03-kolonoskopia-a.html": {
+    "mtime": 1789495332.182295,
+    "ast_hash": "e2fc1158a08bd605f9b62bbe1e86703d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/02-badania-kliniczne-a.html": {
+    "mtime": 1789495057.5416307,
+    "ast_hash": "879e3ea8d8644785f2e2ec040b043fc0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/01-do-20-b.html": {
+    "mtime": 1789495381.2308717,
+    "ast_hash": "1db412805a48b883f415c29e419031dc",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/02-gastroskopia-b.html": {
+    "mtime": 1789495067.2694902,
+    "ast_hash": "38111d4d5034177a6a337a74ee2ab01a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/03-kolonoskopia-b.html": {
+    "mtime": 1789495070.4588454,
+    "ast_hash": "aa74ca06adf4fcad4ca4aaff984903d9",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/02-badania-kliniczne-b.html": {
+    "mtime": 1789495260.3319101,
+    "ast_hash": "6656ce44a241d1b13ed46363c871318f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/html/03-kolonoskopia-c.html": {
+    "mtime": 1789495082.453303,
+    "ast_hash": "a2584e8413afdf8c814553bf1d7791da",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/02-badania-kliniczne-c.html": {
+    "mtime": 1789495262.003969,
+    "ast_hash": "46f0431ada1f11e7543a676c93f2a1b7",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/02-gastroskopia-c.html": {
+    "mtime": 1789495214.349583,
+    "ast_hash": "8b74bde4776cf3a77de6bdf79bc569a4",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/01-do-20-c.html": {
+    "mtime": 1789495346.120028,
+    "ast_hash": "d96c36df22adf424ec6f58ff4c541aee",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/03-sala-wybudzeniowa-a.html": {
+    "mtime": 1789495096.2598958,
+    "ast_hash": "415007c4469c1de1eb40e1590a3c0bf1",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/03-co-zabrac-a.html": {
+    "mtime": 1789495226.9588623,
+    "ast_hash": "126da17be34cba7cd2ae3025faf0d30e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/02-polipy-a.html": {
+    "mtime": 1789495351.4267576,
+    "ast_hash": "8f2ab319a6fca2362c2bc99c598d2568",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/03-sala-wybudzeniowa-b.html": {
+    "mtime": 1789495105.687479,
+    "ast_hash": "026941db0a30866c0fd54382f95f7a0b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/03-co-zabrac-b.html": {
+    "mtime": 1789495232.0508537,
+    "ast_hash": "4105599323703ee7bef75259c6d7652c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/02-polipy-b.html": {
+    "mtime": 1789495361.287146,
+    "ast_hash": "4836874f9a9fc3c6bcc6dd930dcf6c71",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/01-dwie-placowki-a.png": {
+    "mtime": 1789495213.4670484,
+    "ast_hash": "d2ddddfd1fce611769c1880ca97a0a53",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/01-dwie-placowki-b.png": {
+    "mtime": 1789495230.3494267,
+    "ast_hash": "8589defa28aaf1a2a7c4faa58c8b751a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/01-dwie-placowki-c.png": {
+    "mtime": 1789495110.5363195,
+    "ast_hash": "2f2453e3b25eb57f3da00637c7c03831",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/html/03-sala-wybudzeniowa-c.html": {
+    "mtime": 1789495368.1459913,
+    "ast_hash": "98f1cd20c2955ae61158bd9f28c9c567",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/02-parking-a.png": {
+    "mtime": 1789495240.4364092,
+    "ast_hash": "46fc717adb493e232afe38b5ccd86d1b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/02-parking-b.png": {
+    "mtime": 1789495248.882768,
+    "ast_hash": "64aba7d1e896dadabc0cd440b08ce6ea",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/html/03-co-zabrac-c.html": {
+    "mtime": 1789495239.926407,
+    "ast_hash": "01c8f75d94e2a4a04f5dd720a6d9091d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/02-polipy-c.html": {
+    "mtime": 1789495450.757168,
+    "ast_hash": "72d8aa78a9086bb02191171f6bea75c4",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/02-parking-c.png": {
+    "mtime": 1789495275.9684901,
+    "ast_hash": "af0abbe106cd80e008f496231af55fb9",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/03-kolonoskopia-a.png": {
+    "mtime": 1789495354.7771132,
+    "ast_hash": "1d18a4b174f6ac2017c25ff205870827",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/03-kolonoskopia-b.png": {
+    "mtime": 1789495127.7181923,
+    "ast_hash": "b23b0552498cd8d799a0de9746d93edd",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/03-jak-sie-umowic-a.html": {
+    "mtime": 1789495133.1392517,
+    "ast_hash": "d60f006c97096344220c8c14d7744746",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/png/03-kolonoskopia-c.png": {
+    "mtime": 1789495131.1463406,
+    "ast_hash": "1944dca62645e80c84a76d62c19c490a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/03-jak-sie-umowic-b.html": {
+    "mtime": 1789495143.2324238,
+    "ast_hash": "52d31a351b5e8d9b9709285dd875bd90",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/01-insuflator-co2-a.png": {
+    "mtime": 1789495283.1462328,
+    "ast_hash": "a8e6fba35e3c36a9022fe1e3719186e6",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/01-insuflator-co2-b.png": {
+    "mtime": 1789495383.5829265,
+    "ast_hash": "d7d7094822062055c13a18017762ca6a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/01-insuflator-co2-c.png": {
+    "mtime": 1789495323.3705604,
+    "ast_hash": "85444cf269e5a1c2cb0f2e255e727357",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/01-zgierska-a.png": {
+    "mtime": 1789495275.6934206,
+    "ast_hash": "e10e40c21ba64b5811efd1cfad94b4f4",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/html/03-jak-sie-umowic-c.html": {
+    "mtime": 1789495372.3506541,
+    "ast_hash": "347374af8229bd65788bcaa82b74d5d2",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/02-badania-kliniczne-a.png": {
+    "mtime": 1789495326.3764646,
+    "ast_hash": "29c14bc141c450b714e4527b5a85a901",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/02-badania-kliniczne-b.png": {
+    "mtime": 1789495329.2441976,
+    "ast_hash": "e977b380e9dd576cb53c5053de3d5066",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/02-badania-kliniczne-c.png": {
+    "mtime": 1789495332.3898156,
+    "ast_hash": "4fe3b7552854660c7876d7ae4bb3d8aa",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/03-sala-wybudzeniowa-a.png": {
+    "mtime": 1789495335.4895148,
+    "ast_hash": "74a43a9ff1eb5fc47079014b344478b8",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/01-zgierska-b.png": {
+    "mtime": 1789495439.298138,
+    "ast_hash": "2543a92d12da41302d7ab0cb884c2589",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/01-zgierska-c.png": {
+    "mtime": 1789495323.7006414,
+    "ast_hash": "5490964759a991fd76db61b0a0f8e9e5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/02-gastroskopia-a.png": {
+    "mtime": 1789495326.804195,
+    "ast_hash": "ab861aa3da164fc7c7be916700f76b06",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/02-gastroskopia-b.png": {
+    "mtime": 1789495329.633081,
+    "ast_hash": "7c423814ec3c1ade7eb7b896522ecec5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/03-sala-wybudzeniowa-b.png": {
+    "mtime": 1789495338.3381193,
+    "ast_hash": "55cbca543f6abff865c25223c857520c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/png/03-sala-wybudzeniowa-c.png": {
+    "mtime": 1789495386.899256,
+    "ast_hash": "2597a6f878161ad4a068e17b2d99104a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/02-gastroskopia-c.png": {
+    "mtime": 1789495332.4398108,
+    "ast_hash": "b906e9f8feaef95e03958d969a0b8b08",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/03-co-zabrac-a.png": {
+    "mtime": 1789495335.689517,
+    "ast_hash": "e8c271817628066ab8dac07a269676ed",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/03-co-zabrac-b.png": {
+    "mtime": 1789495338.8688521,
+    "ast_hash": "9032b6b82fc4b1c6a81c8fd11d791b90",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/png/03-co-zabrac-c.png": {
+    "mtime": 1789495348.534914,
+    "ast_hash": "917ab591339466dbf20fd987699de0df",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/01-do-20-a.png": {
+    "mtime": 1789495175.7575,
+    "ast_hash": "9c9d43402f9e64573ddb4687e5a42221",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/01-do-20-b.png": {
+    "mtime": 1789495394.8420396,
+    "ast_hash": "7a5ce4b8f59f8df39463624addc62657",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/01-do-20-c.png": {
+    "mtime": 1789495399.3720255,
+    "ast_hash": "679e9b685f90c7083f470b5cf01e4e08",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/02-polipy-a.png": {
+    "mtime": 1789495403.5693443,
+    "ast_hash": "edb8c5c3117ac8ada8300503a0b9c694",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/02-polipy-b.png": {
+    "mtime": 1789495407.8827803,
+    "ast_hash": "a30a925584d3e7dcbef64ca2a93f1d42",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/02-polipy-c.png": {
+    "mtime": 1789495458.3471453,
+    "ast_hash": "58d39ce1fa22ae00395eb1c616731635",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/03-jak-sie-umowic-a.png": {
+    "mtime": 1789495240.0843978,
+    "ast_hash": "092adba83c06fb9af9b5548c39dc46b2",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/03-jak-sie-umowic-b.png": {
+    "mtime": 1789495250.1225996,
+    "ast_hash": "fd6a7b3f6ca7b90c38864a7c0cc88f9e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/png/03-jak-sie-umowic-c.png": {
+    "mtime": 1789495424.608203,
+    "ast_hash": "55327cb3d48474bee5ce8727a45db126",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/28-09-specjalista-1/html/slajd-1.html": {
+    "mtime": 1789584259.9659138,
+    "ast_hash": "1ec789a9ba12bd65a557d091ee83b49f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/28-09-specjalista-1/html/slajd-2.html": {
+    "mtime": 1789584793.5117693,
+    "ast_hash": "17fa8aa48ce8a0f57fd7bf99d36987cf",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/28-09-specjalista-1/html/slajd-3.html": {
+    "mtime": 1789584823.927113,
+    "ast_hash": "a1ab56f80665306ab9064b23cefd47a9",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/dwie-placowki/html/slajd-1.html": {
+    "mtime": 1789584260.0167143,
+    "ast_hash": "9ebda77ba154d541a8498b16be8e6317",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/dwie-placowki/html/slajd-2.html": {
+    "mtime": 1789584260.0177145,
+    "ast_hash": "725f1b43fa13c995a8ce02bf4aaee835",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/dwie-placowki/html/slajd-3.html": {
+    "mtime": 1789584260.0177145,
+    "ast_hash": "ff1e32db038d52e470d3950217be7138",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/parking/html/slajd-1.html": {
+    "mtime": 1789584260.018971,
+    "ast_hash": "723e898509317af799a0fa2d71882fed",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/parking/html/slajd-2.html": {
+    "mtime": 1789584260.0197122,
+    "ast_hash": "30212dddf9ce8ab9e21438051da4f86b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/06-10-objawy/html/slajd-1.html": {
+    "mtime": 1789584259.9709148,
+    "ast_hash": "70b9f444d2924c2dcf14e96b4e54606d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/06-10-objawy/html/slajd-2.html": {
+    "mtime": 1789584259.9715047,
+    "ast_hash": "2b0aef9774881a2ffd39b01417ecbd3b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/06-10-objawy/html/slajd-3.html": {
+    "mtime": 1789584259.972028,
+    "ast_hash": "03e4cc3441671d8246dde561cfed42c5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/06-10-objawy/html/slajd-4.html": {
+    "mtime": 1789584897.7159548,
+    "ast_hash": "9b2b487cef83e33ba6aea7b89a2ac25a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/13-10-czym-jest-kolonoskopia/html/slajd-1.html": {
+    "mtime": 1789584259.974079,
+    "ast_hash": "143011a510f5f1fcba29fba7abccf69c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/13-10-czym-jest-kolonoskopia/html/slajd-2.html": {
+    "mtime": 1789584259.975025,
+    "ast_hash": "6fa630b5eb357bee124293f2763711db",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/13-10-czym-jest-kolonoskopia/html/slajd-3.html": {
+    "mtime": 1789584259.9761498,
+    "ast_hash": "6adfb2c9a6bfc431aad483180f86db39",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/13-10-czym-jest-kolonoskopia/html/slajd-4.html": {
+    "mtime": 1789584259.9771461,
+    "ast_hash": "cc3e2a9b85361fbd73df5309d54d3982",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/15-10-gastroskopia-fakty-mity/html/slajd-1.html": {
+    "mtime": 1789584933.9135318,
+    "ast_hash": "a3504ead40e00016f21bfe3403a8fd78",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/15-10-gastroskopia-fakty-mity/html/slajd-2.html": {
+    "mtime": 1789584259.9781463,
+    "ast_hash": "ffee1587d51f6e26dafee79d5e16692f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/15-10-gastroskopia-fakty-mity/html/slajd-3.html": {
+    "mtime": 1789584960.9796827,
+    "ast_hash": "a80e175b8c37304b7288823e02852c81",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/15-10-gastroskopia-fakty-mity/html/slajd-4.html": {
+    "mtime": 1789584997.2101016,
+    "ast_hash": "624dd26759c9a856588b8faf300935fd",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/22-10-specjalista-2/html/slajd-1.html": {
+    "mtime": 1789584259.9811459,
+    "ast_hash": "f3723df3580b96efd86d9190b2d1d0c0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/22-10-specjalista-2/html/slajd-2.html": {
+    "mtime": 1789584259.9818418,
+    "ast_hash": "117bf8ad97988ace16603fcdedd3c586",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/22-10-specjalista-2/html/slajd-3.html": {
+    "mtime": 1789584259.9828362,
+    "ast_hash": "1667e3e3e878014bf7d91b7b7c75747a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/27-10-insuflacja-co2/html/slajd-1.html": {
+    "mtime": 1789584259.9838352,
+    "ast_hash": "10f62948167e0979c7ae5e51dd438c36",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/27-10-insuflacja-co2/html/slajd-2.html": {
+    "mtime": 1789584259.984833,
+    "ast_hash": "b9a20cf741b9d2ed8896c33ed70a4273",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/27-10-insuflacja-co2/html/slajd-3.html": {
+    "mtime": 1789584259.984833,
+    "ast_hash": "1d94e36a7f72fb09b2326ebe56fbf005",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/dodatkowe/badania-kliniczne/html/slajd-1.html": {
+    "mtime": 1789584260.0207138,
+    "ast_hash": "2be70b46b3917ee61b56db21d1117836",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/dodatkowe/badania-kliniczne/html/slajd-2.html": {
+    "mtime": 1789584260.0207138,
+    "ast_hash": "acef42c7ab3d8c19e8ac925a944506ab",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/dodatkowe/badania-kliniczne/html/slajd-3.html": {
+    "mtime": 1789584260.0227144,
+    "ast_hash": "d757b00ab6c5fec0033e1490a274d91a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/05-11-specjalista-3/html/slajd-1.html": {
+    "mtime": 1789584259.985834,
+    "ast_hash": "371f1a4c1fd246956cae73473747e824",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/05-11-specjalista-3/html/slajd-2.html": {
+    "mtime": 1789584259.9868357,
+    "ast_hash": "4560af294152dbb4d7f33c2166ee9f4d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/05-11-specjalista-3/html/slajd-3.html": {
+    "mtime": 1789584259.9878342,
+    "ast_hash": "d793a9a75ceeacbe8bbf21d282a9494f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/12-11-sala-wybudzen/html/slajd-1.html": {
+    "mtime": 1789584259.9878342,
+    "ast_hash": "1b56764af566c292fe9188d9d982e9de",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/12-11-sala-wybudzen/html/slajd-2.html": {
+    "mtime": 1789584259.9888353,
+    "ast_hash": "e0e445b61da94d6426c82ac7e44475d2",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/17-11-przygotowanie-kolonoskopia/html/slajd-1.html": {
+    "mtime": 1789584259.9898334,
+    "ast_hash": "ced2ecc005e42d2a7edf7323ed4fa205",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/17-11-przygotowanie-kolonoskopia/html/slajd-2.html": {
+    "mtime": 1789585036.3297539,
+    "ast_hash": "936f4a69f7e561137bbbde297e6f4ef3",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/17-11-przygotowanie-kolonoskopia/html/slajd-3.html": {
+    "mtime": 1789584259.9917421,
+    "ast_hash": "419a7f25befca463a5d1368764a97701",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/17-11-przygotowanie-kolonoskopia/html/slajd-4.html": {
+    "mtime": 1789584259.992736,
+    "ast_hash": "05862fe527aa7d706d1600e7f0956a24",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/19-11-specjalista-4/html/slajd-1.html": {
+    "mtime": 1789584259.992736,
+    "ast_hash": "6846daa97fca4e7322b0b3caadfbb696",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/19-11-specjalista-4/html/slajd-2.html": {
+    "mtime": 1789584259.9940765,
+    "ast_hash": "61d5d503d5469c79145a94e15e6ea744",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/26-11-badanie-w-sedacji/html/slajd-1.html": {
+    "mtime": 1789584259.9957366,
+    "ast_hash": "ff81b239f1999b67567b84d910bd6638",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/26-11-badanie-w-sedacji/html/slajd-2.html": {
+    "mtime": 1789584259.9967346,
+    "ast_hash": "8f68aba8e2e931065c8953593ec20fb0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/26-11-badanie-w-sedacji/html/slajd-3.html": {
+    "mtime": 1789585073.4393969,
+    "ast_hash": "6c4ff862dde5416ae088fbf1788e216b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/26-11-badanie-w-sedacji/html/slajd-4.html": {
+    "mtime": 1789585126.6151295,
+    "ast_hash": "07eba4702e11a0dfd046a6939ab753de",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/30-11-rak-zoladka/html/slajd-1.html": {
+    "mtime": 1789584259.9987378,
+    "ast_hash": "af4ff4243e1828a9295f7a574127c51d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/30-11-rak-zoladka/html/slajd-2.html": {
+    "mtime": 1789585170.7070458,
+    "ast_hash": "5df80e2e3a3377b0eaeecdc5e008530e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/30-11-rak-zoladka/html/slajd-3.html": {
+    "mtime": 1789584259.9997363,
+    "ast_hash": "a611737c36f02dc3fab80cd5ee7c7d4e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/30-11-rak-zoladka/html/slajd-4.html": {
+    "mtime": 1789584260.0007348,
+    "ast_hash": "199b3f2f49f86432faf2ac4c8ea79239",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/co-zabrac/html/slajd-1.html": {
+    "mtime": 1789584260.0227144,
+    "ast_hash": "1bbcea4df7b4b9b5cca860f15168e8c6",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/co-zabrac/html/slajd-2.html": {
+    "mtime": 1789584260.0240848,
+    "ast_hash": "93205dc838d0feb33f590324aadca303",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/gastroskopia-przygotowanie/html/slajd-1.html": {
+    "mtime": 1789584260.0247126,
+    "ast_hash": "4695a1a6b7f603dd6babf7efd7c723da",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/gastroskopia-przygotowanie/html/slajd-2.html": {
+    "mtime": 1789584260.025713,
+    "ast_hash": "bbf45872a6db07d0df391c36cfcf94e5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/gastroskopia-przygotowanie/html/slajd-3.html": {
+    "mtime": 1789584260.0267134,
+    "ast_hash": "d962e24b97b546346349c2be55ac0367",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/gastroskopia-przygotowanie/html/slajd-4.html": {
+    "mtime": 1789584260.0277133,
+    "ast_hash": "76b42255c9f595f57f188c322aaaf699",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/zgierska/html/slajd-1.html": {
+    "mtime": 1789584260.0277133,
+    "ast_hash": "92ebeab1e70bdab03d26e867f93e3bc1",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/zgierska/html/slajd-2.html": {
+    "mtime": 1789584260.028713,
+    "ast_hash": "f6c80242dc30dcfc2c8d4197b01394f1",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/zgierska/html/slajd-3.html": {
+    "mtime": 1789584260.0297136,
+    "ast_hash": "77f037212c3f6c53ff282c3cb7fa9fcd",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/03-12-endoskop-od-srodka/html/slajd-1.html": {
+    "mtime": 1789584260.0017352,
+    "ast_hash": "0ab236a0c3425b3e4f3c08190b48975e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/03-12-endoskop-od-srodka/html/slajd-2.html": {
+    "mtime": 1789585967.7781875,
+    "ast_hash": "e7cff12a4b4a1364c2984695009c53d0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/03-12-endoskop-od-srodka/html/slajd-3.html": {
+    "mtime": 1789584260.0036564,
+    "ast_hash": "35635e1f97586c5313366d2288000059",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/03-12-endoskop-od-srodka/html/slajd-4.html": {
+    "mtime": 1789584260.0046551,
+    "ast_hash": "14ef7e3655d76865dace27253a65fd14",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/do-20/html/slajd-1.html": {
+    "mtime": 1789584260.0297136,
+    "ast_hash": "48ab5d27be6001130965648def617474",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/do-20/html/slajd-2.html": {
+    "mtime": 1789584260.0307138,
+    "ast_hash": "49cfe3e179205766b860a0b5c0202499",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/jak-sie-umowic/html/slajd-1.html": {
+    "mtime": 1789584260.031713,
+    "ast_hash": "ede9eeff53487e5f12472de1a9f6c613",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/jak-sie-umowic/html/slajd-2.html": {
+    "mtime": 1789584260.0327134,
+    "ast_hash": "49336b1a32fa1c0e8b945bc5fb99e27d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/jak-sie-umowic/html/slajd-3.html": {
+    "mtime": 1789584260.0337129,
+    "ast_hash": "3d3868a1f83e013c77b6e11666a8a962",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/polipy/html/slajd-1.html": {
+    "mtime": 1789584260.0337129,
+    "ast_hash": "14c5fba79af3fe8405f2634ea1951522",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/polipy/html/slajd-2.html": {
+    "mtime": 1789584260.0347133,
+    "ast_hash": "b6e9acae1f95d99966fb095479000b06",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/polipy/html/slajd-3.html": {
+    "mtime": 1789584260.0357137,
+    "ast_hash": "d9cf1595544eef964b95c9a0990fbe1e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/28-09-specjalista-1/png/slajd-1.png": {
+    "mtime": 1789585389.716764,
+    "ast_hash": "d77b7e2017d5e71aa5e718a0719c9fb2",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/28-09-specjalista-1/png/slajd-2.png": {
+    "mtime": 1789585389.7865222,
+    "ast_hash": "7cab75fa5298b33a7e2c6fbe0ba98a1b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/28-09-specjalista-1/png/slajd-3.png": {
+    "mtime": 1789585389.6851053,
+    "ast_hash": "3516f4072454e93e05f71b40ada19ab2",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/dwie-placowki/png/slajd-1.png": {
+    "mtime": 1789585434.0389013,
+    "ast_hash": "917f77f2e7e3a98eb4dab778e9b8a4c0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/dwie-placowki/png/slajd-2.png": {
+    "mtime": 1789585433.936903,
+    "ast_hash": "468ee78c15c714a461b0501944a52c46",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/dwie-placowki/png/slajd-3.png": {
+    "mtime": 1789585433.9899018,
+    "ast_hash": "9b732e3250778e9b559cc5507b802e7d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/parking/png/slajd-1.png": {
+    "mtime": 1789585435.820734,
+    "ast_hash": "d78f9bffcb755a1e02f71702dfc1eba9",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/dodatkowe/parking/png/slajd-2.png": {
+    "mtime": 1789585435.8622563,
+    "ast_hash": "b25b7a3c198a451c6e2b85f1bd43fec0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/06-10-objawy/png/slajd-1.png": {
+    "mtime": 1789585394.8589218,
+    "ast_hash": "28147973f330b005fb775459685b9c9f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/06-10-objawy/png/slajd-2.png": {
+    "mtime": 1789585394.8847916,
+    "ast_hash": "4e5c1e49f14fdc724f38249f754f2069",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/06-10-objawy/png/slajd-3.png": {
+    "mtime": 1789585394.921549,
+    "ast_hash": "08134a662eebc65e93291d1125bbcb3f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/06-10-objawy/png/slajd-4.png": {
+    "mtime": 1789585392.6845484,
+    "ast_hash": "6d877a1afb63084fb470aed4dbd4787a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/13-10-czym-jest-kolonoskopia/png/slajd-1.png": {
+    "mtime": 1789585394.9577925,
+    "ast_hash": "4f00e3bac7722dc418adce239dffbf82",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/13-10-czym-jest-kolonoskopia/png/slajd-2.png": {
+    "mtime": 1789585396.4487846,
+    "ast_hash": "f43f7c3c66434ecc1e51b50cd5d3d058",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/13-10-czym-jest-kolonoskopia/png/slajd-3.png": {
+    "mtime": 1789585397.3665378,
+    "ast_hash": "5d525288ad088c83ab2b525192b9ba2f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/13-10-czym-jest-kolonoskopia/png/slajd-4.png": {
+    "mtime": 1789585399.5975587,
+    "ast_hash": "4e5d792fcf75f1cadbe3b5fd0020ec62",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/15-10-gastroskopia-fakty-mity/png/slajd-1.png": {
+    "mtime": 1789585399.6576002,
+    "ast_hash": "2de388f178819c856444e6ca68e6ba1f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/15-10-gastroskopia-fakty-mity/png/slajd-2.png": {
+    "mtime": 1789585399.621559,
+    "ast_hash": "12f0fc2ff9f3fcc94db9f0768f2cc748",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/15-10-gastroskopia-fakty-mity/png/slajd-3.png": {
+    "mtime": 1789585399.7045991,
+    "ast_hash": "a4952487ef41f89e5c1eedc7f807488e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/22-10-specjalista-2/png/slajd-1.png": {
+    "mtime": 1789585401.9468465,
+    "ast_hash": "1f413a0ac48729be453042a2d6cb10cf",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/22-10-specjalista-2/png/slajd-2.png": {
+    "mtime": 1789585403.607612,
+    "ast_hash": "cb0d2941c729904c739b89abd0a77560",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/22-10-specjalista-2/png/slajd-3.png": {
+    "mtime": 1789585403.6006083,
+    "ast_hash": "c6e8116b67cdd7479116f448b3cef5de",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/27-10-insuflacja-co2/png/slajd-1.png": {
+    "mtime": 1789585402.8296616,
+    "ast_hash": "bbe70af9e18389dd9b77de9cac77f556",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/27-10-insuflacja-co2/png/slajd-2.png": {
+    "mtime": 1789585403.595609,
+    "ast_hash": "940bbaa913850f6cd0a000726b5907e5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/27-10-insuflacja-co2/png/slajd-3.png": {
+    "mtime": 1789585404.9687788,
+    "ast_hash": "ec7b8a7aa23a309cb232e347a1d512d8",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/dodatkowe/badania-kliniczne/png/slajd-1.png": {
+    "mtime": 1789585436.794814,
+    "ast_hash": "fad02211471d37af36180bbe87508c19",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/dodatkowe/badania-kliniczne/png/slajd-2.png": {
+    "mtime": 1789585437.9505959,
+    "ast_hash": "8c8e219bc69ff188f5dc8b39a6f75b7f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/dodatkowe/badania-kliniczne/png/slajd-3.png": {
+    "mtime": 1789585437.927828,
+    "ast_hash": "584600a7037ef6c49100129555ad9d63",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/05-11-specjalista-3/png/slajd-1.png": {
+    "mtime": 1789585405.4539814,
+    "ast_hash": "ba3c0dbcdccd4c9c4bc183cd07996343",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/05-11-specjalista-3/png/slajd-2.png": {
+    "mtime": 1789585407.3970456,
+    "ast_hash": "63a48d88a2047a23e499ef47df1c4b65",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/05-11-specjalista-3/png/slajd-3.png": {
+    "mtime": 1789585407.4074843,
+    "ast_hash": "1d93025360b5c92660091a53321f49d6",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/12-11-sala-wybudzen/png/slajd-1.png": {
+    "mtime": 1789585406.5096645,
+    "ast_hash": "39d248d8ce34807de8ee609bd35fada5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/12-11-sala-wybudzen/png/slajd-2.png": {
+    "mtime": 1789585407.4457924,
+    "ast_hash": "517acd41e2c1d3f9aa3810160bf8dd2c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/17-11-przygotowanie-kolonoskopia/png/slajd-1.png": {
+    "mtime": 1789585408.8073053,
+    "ast_hash": "bb7ba178e91a688aec7b2e28789d4721",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/17-11-przygotowanie-kolonoskopia/png/slajd-2.png": {
+    "mtime": 1789585409.4206648,
+    "ast_hash": "ff2978cc2a2e7562760ebd8125223f9f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/17-11-przygotowanie-kolonoskopia/png/slajd-3.png": {
+    "mtime": 1789585410.5156229,
+    "ast_hash": "c000042f3075800ffb4c276927503a3e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/17-11-przygotowanie-kolonoskopia/png/slajd-4.png": {
+    "mtime": 1789585411.9720912,
+    "ast_hash": "49715bf365e67aa47b84945aa0f21b8d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/19-11-specjalista-4/png/slajd-1.png": {
+    "mtime": 1789585412.0016072,
+    "ast_hash": "d68464451f7d0fc08a08453eea447456",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/co-zabrac/png/slajd-1.png": {
+    "mtime": 1789585438.8774784,
+    "ast_hash": "2de4bcfd4c054c5b95dfa6f81ca60f66",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/co-zabrac/png/slajd-2.png": {
+    "mtime": 1789585440.1178448,
+    "ast_hash": "6d8ddc3f443a14790e00a157345a93bd",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/gastroskopia-przygotowanie/png/slajd-1.png": {
+    "mtime": 1789585878.9428115,
+    "ast_hash": "0c84e102d4b75a4ba23041e20d29bde0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/gastroskopia-przygotowanie/png/slajd-2.png": {
+    "mtime": 1789585878.362752,
+    "ast_hash": "542a3fceba2921c97c7b8b31065afadd",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/gastroskopia-przygotowanie/png/slajd-3.png": {
+    "mtime": 1789585879.9480858,
+    "ast_hash": "a813a07f2ca9a4a9537da84876f0f525",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/gastroskopia-przygotowanie/png/slajd-4.png": {
+    "mtime": 1789585879.9992397,
+    "ast_hash": "57c7ce376d6b65199c0b71945fd3f066",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/zgierska/png/slajd-1.png": {
+    "mtime": 1789585444.5214505,
+    "ast_hash": "7f5af9033c426047230ea8b15f4a7956",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/zgierska/png/slajd-2.png": {
+    "mtime": 1789585444.4881704,
+    "ast_hash": "9a8b4cd836f8238eb3242de0a2055f23",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/dodatkowe/zgierska/png/slajd-3.png": {
+    "mtime": 1789585444.4181337,
+    "ast_hash": "d2ccf5d55db5799e8063676b2aeacde8",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/03-12-endoskop-od-srodka/png/slajd-1.png": {
+    "mtime": 1789585697.860917,
+    "ast_hash": "a0b6a6b1b6590e033bc3d4a3930149c3",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/03-12-endoskop-od-srodka/png/slajd-2.png": {
+    "mtime": 1789585971.4803429,
+    "ast_hash": "0b66583bafeea6fdc340f6ad68f30499",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/03-12-endoskop-od-srodka/png/slajd-3.png": {
+    "mtime": 1789585697.833917,
+    "ast_hash": "b0d7ea7120ecd779f03492b5894a4b6f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/03-12-endoskop-od-srodka/png/slajd-4.png": {
+    "mtime": 1789585697.891984,
+    "ast_hash": "6cbf3cce49a3b3728e7cfcf9345f02cb",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/do-20/png/slajd-1.png": {
+    "mtime": 1789585445.7408762,
+    "ast_hash": "dc5651ced0fb5362d2cbc142b5041d3d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/do-20/png/slajd-2.png": {
+    "mtime": 1789585446.707165,
+    "ast_hash": "93ed4837f80f0d200b52a6dad3cc2592",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/jak-sie-umowic/png/slajd-1.png": {
+    "mtime": 1789585446.7439947,
+    "ast_hash": "9607a0b6aa20e534c9e0404384fe91e5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/jak-sie-umowic/png/slajd-2.png": {
+    "mtime": 1789585448.7168722,
+    "ast_hash": "a9dad3c4117215e1dd822f5288e6b0c8",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/jak-sie-umowic/png/slajd-3.png": {
+    "mtime": 1789585448.6727934,
+    "ast_hash": "04606bfa387a3a410cfece6331d3df00",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/polipy/png/slajd-1.png": {
+    "mtime": 1789585448.69688,
+    "ast_hash": "ee5dfc9fc1b358d3d93765fa838bb3d4",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/polipy/png/slajd-2.png": {
+    "mtime": 1789585449.792588,
+    "ast_hash": "9479b6a6f4484d0d35eb10133fc41a90",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/dodatkowe/polipy/png/slajd-3.png": {
+    "mtime": 1789585450.2839901,
+    "ast_hash": "96f6e43e080d1464bcba686816827366",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/01-09-poznajcie-amicare/html/slajd-1.html": {
+    "mtime": 1789584259.95583,
+    "ast_hash": "3dc6b65529af6ca989db6b4593ceb93e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/01-09-poznajcie-amicare/html/slajd-2.html": {
+    "mtime": 1789584259.95583,
+    "ast_hash": "7316be4acb11083a8609ff3ffc4a4f87",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/01-09-poznajcie-amicare/html/slajd-3.html": {
+    "mtime": 1789584259.956833,
+    "ast_hash": "2ba177485686e3e295cb46af4c9c5605",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/01-09-poznajcie-amicare/html/slajd-4.html": {
+    "mtime": 1789584259.9578302,
+    "ast_hash": "e54e9c14f620c945577f4c895beb4d4f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/01-09-poznajcie-amicare/png/slajd-1.png": {
+    "mtime": 1789585378.6676402,
+    "ast_hash": "3eb6d3c1e771983819dfeee961cb126b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/01-09-poznajcie-amicare/png/slajd-2.png": {
+    "mtime": 1789585379.3919213,
+    "ast_hash": "0d19f0271886f75f3577b579976242d5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/01-09-poznajcie-amicare/png/slajd-3.png": {
+    "mtime": 1789585381.0797222,
+    "ast_hash": "1560c544c096bfa483444ad7fc7fccba",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/01-09-poznajcie-amicare/png/slajd-4.png": {
+    "mtime": 1789585381.1279106,
+    "ast_hash": "1e5493b4099dc088b141b50564c87701",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/15-12-os-mozg-jelita/html/slajd-1.html": {
+    "mtime": 1789585851.8244581,
+    "ast_hash": "a14bab117f60268131418024ee788a79",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/26-11-badanie-w-sedacji/png/slajd-1.png": {
+    "mtime": 1789585413.9152663,
+    "ast_hash": "6b49e783416ec73454ac98f0f0435824",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/26-11-badanie-w-sedacji/png/slajd-2.png": {
+    "mtime": 1789585414.916291,
+    "ast_hash": "b8b2fa9b0d907ce8375b1a647df59827",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/26-11-badanie-w-sedacji/png/slajd-3.png": {
+    "mtime": 1789585416.402956,
+    "ast_hash": "961f5dca1cb676b1af82dcc4cb1b40b1",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/26-11-badanie-w-sedacji/png/slajd-4.png": {
+    "mtime": 1789585416.4289565,
+    "ast_hash": "047c5adaaa697f106fcb823df92911d8",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/30-11-rak-zoladka/png/slajd-1.png": {
+    "mtime": 1789585416.4439561,
+    "ast_hash": "9ff5b7a07b4402ad82b451b9d633826d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/30-11-rak-zoladka/png/slajd-2.png": {
+    "mtime": 1789585417.9828029,
+    "ast_hash": "a29778ea5fefc6b6ab8922bae39861b7",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/30-11-rak-zoladka/png/slajd-3.png": {
+    "mtime": 1789585418.009794,
+    "ast_hash": "383de9f8b66dca139cad23ecd4b05f06",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/30-11-rak-zoladka/png/slajd-4.png": {
+    "mtime": 1789585419.1976762,
+    "ast_hash": "bfd168ca3b20016b1a2e42500a606816",
+    "semantic_hash": ""
+  },
+  "social-media/_podglad/raport.json": {
+    "mtime": 1789585971.7838402,
+    "ast_hash": "66179e6e492bab6f87059cdf32d38e02",
+    "semantic_hash": ""
+  },
+  "social-media/render.py": {
+    "mtime": 1789584199.2631516,
+    "ast_hash": "a7f82d0ffabae603f82de9e4925c612d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/19-11-specjalista-4/html/slajd-3.html": {
+    "mtime": 1789584259.9947376,
+    "ast_hash": "176c1a9bf961fb0a732ecffb1bb73eeb",
+    "semantic_hash": ""
+  },
+  "social-media/_podglad/index.html": {
+    "mtime": 1789585971.7828364,
+    "ast_hash": "1afc8cb58fc22705dce09939ce458acf",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/15-12-os-mozg-jelita/html/slajd-2.html": {
+    "mtime": 1789584260.007712,
+    "ast_hash": "4a495404d6040a63baf003939c237728",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/15-12-os-mozg-jelita/html/slajd-3.html": {
+    "mtime": 1789584260.007712,
+    "ast_hash": "69335273493b3d72930acd989240c8c7",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/15-12-os-mozg-jelita/html/slajd-4.html": {
+    "mtime": 1789584260.008713,
+    "ast_hash": "a375c7b5c981194e5832e4d8a273d5c2",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/17-12-polipy-statystyki/html/slajd-1.html": {
+    "mtime": 1789584260.0097144,
+    "ast_hash": "9d2cab811bfd377d1dbc52519e0a12fc",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/17-12-polipy-statystyki/html/slajd-2.html": {
+    "mtime": 1789584260.0107145,
+    "ast_hash": "4bb83630d1f0d07f91f782b8f27d4da0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/17-12-polipy-statystyki/html/slajd-3.html": {
+    "mtime": 1789584260.0117142,
+    "ast_hash": "4eecc5b2649478543c14e1d8449e130e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/24-12-zyczenia/html/slajd-1.html": {
+    "mtime": 1789584260.0127149,
+    "ast_hash": "8891cac9f701ca89ef1c2a94529fe88b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/24-12-zyczenia/html/slajd-2.html": {
+    "mtime": 1789584260.0137126,
+    "ast_hash": "ded0c4610b844a112df4901c2ff24a59",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/24-12-zyczenia/html/slajd-3.html": {
+    "mtime": 1789584260.0137126,
+    "ast_hash": "13cbaae7d6b64866bc4e1a8e2465c88c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/15-09-standardy-bezpieczenstwa/html/slajd-1.html": {
+    "mtime": 1789584259.9608307,
+    "ast_hash": "df7fa6a1e00a9d237924be54a39a8e78",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/15-12-os-mozg-jelita/png/slajd-1.png": {
+    "mtime": 1789585862.087595,
+    "ast_hash": "a0f801e7549e8ce381d47719aef7111b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/15-12-os-mozg-jelita/png/slajd-2.png": {
+    "mtime": 1789585862.1105986,
+    "ast_hash": "2cc0d9907895b3301976b0826924f208",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/15-12-os-mozg-jelita/png/slajd-3.png": {
+    "mtime": 1789585863.0203083,
+    "ast_hash": "700eb0f0f06c6ca49901cc3148f61c98",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/15-12-os-mozg-jelita/png/slajd-4.png": {
+    "mtime": 1789585862.3927195,
+    "ast_hash": "f464d24adb22d76e224c95e17c6a7249",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/17-12-polipy-statystyki/png/slajd-1.png": {
+    "mtime": 1789585426.66932,
+    "ast_hash": "a7e4ed6f3cf45770f3737c1a12f34f87",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/17-12-polipy-statystyki/png/slajd-2.png": {
+    "mtime": 1789585427.7607255,
+    "ast_hash": "5345f5bb153529c6313852b98dc0c1d2",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/17-12-polipy-statystyki/png/slajd-3.png": {
+    "mtime": 1789585429.4848971,
+    "ast_hash": "07e6b3d09dcb62d581c30e2033a41523",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/24-12-zyczenia/png/slajd-1.png": {
+    "mtime": 1789585429.532929,
+    "ast_hash": "9d00d698f1d63e34adb55641eadf3f76",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/24-12-zyczenia/png/slajd-2.png": {
+    "mtime": 1789585429.5046911,
+    "ast_hash": "5bd2750ac05bfa1b65b162687eb9805b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/24-12-zyczenia/png/slajd-3.png": {
+    "mtime": 1789585431.1937802,
+    "ast_hash": "fbd263ba523311137f8945bf7beeee8d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/15-09-standardy-bezpieczenstwa/html/slajd-2.html": {
+    "mtime": 1789585566.5456746,
+    "ast_hash": "cee420190133f5a68e9a44b0f48aaa9c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/08-12-specjalista-5/html/slajd-1.html": {
+    "mtime": 1789584260.0046551,
+    "ast_hash": "a7df7a907482e99e5c1af472d02d538a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/28-12-specjalista-6/html/slajd-1.html": {
+    "mtime": 1789584260.0147133,
+    "ast_hash": "b84280b73b6f7415dfb1b965a58efe74",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/08-12-specjalista-5/html/slajd-2.html": {
+    "mtime": 1789585750.4870508,
+    "ast_hash": "efeab22ec7c32060cc1cec2e733f8816",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/28-12-specjalista-6/html/slajd-2.html": {
+    "mtime": 1789584260.0157135,
+    "ast_hash": "8e836fd907092a713d5e1a0b13aea4e9",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/15-09-standardy-bezpieczenstwa/html/slajd-3.html": {
+    "mtime": 1789584259.9629145,
+    "ast_hash": "b21854dff902b179ebfcc13e51ed549d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/08-12-specjalista-5/png/slajd-1.png": {
+    "mtime": 1789585759.1485922,
+    "ast_hash": "591eb27395dd38025b0c4e8e72e3a30e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/08-12-specjalista-5/png/slajd-2.png": {
+    "mtime": 1789585759.166595,
+    "ast_hash": "cf022d933871dacf512337004aef410f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/22-09-pierwsza-wizyta/html/slajd-1.html": {
+    "mtime": 1789584259.963913,
+    "ast_hash": "849f3b93339a7e0d5544b28741611a4f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/22-09-pierwsza-wizyta/html/slajd-2.html": {
+    "mtime": 1789584259.963913,
+    "ast_hash": "db9a589ce3b3e3897e0576c1d0f5fca0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/15-09-standardy-bezpieczenstwa/png/slajd-1.png": {
+    "mtime": 1789585574.5257976,
+    "ast_hash": "d94d52141d83edea22558be651d4ea3e",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/15-09-standardy-bezpieczenstwa/png/slajd-2.png": {
+    "mtime": 1789585575.2989323,
+    "ast_hash": "1c9e59be5232a02e14236a4eedaa2270",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/15-09-standardy-bezpieczenstwa/png/slajd-3.png": {
+    "mtime": 1789585575.3255782,
+    "ast_hash": "36d977c2d632bfa90495f94936a1d3ec",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/28-12-specjalista-6/png/slajd-1.png": {
+    "mtime": 1789585431.158405,
+    "ast_hash": "d225b82470d36e3fc8949293412d6686",
+    "semantic_hash": ""
+  },
+  "social-media/2026-12-grudzien/28-12-specjalista-6/png/slajd-2.png": {
+    "mtime": 1789585431.8808076,
+    "ast_hash": "a55c4fec2bd129be4a339122baaa936c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/22-09-pierwsza-wizyta/html/slajd-3.html": {
+    "mtime": 1789584259.9649131,
+    "ast_hash": "8fe906113d61149fee18ba933fc9418c",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/08-09-poznaj-personel/html/slajd-1.html": {
+    "mtime": 1789584259.9588313,
+    "ast_hash": "0decdc90e68a6eaf0fce73a10a57fa4a",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/22-09-pierwsza-wizyta/png/slajd-1.png": {
+    "mtime": 1789585385.7037578,
+    "ast_hash": "9f9673bbcab13604d8fde5414e9b8d44",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/22-09-pierwsza-wizyta/png/slajd-2.png": {
+    "mtime": 1789585384.9283998,
+    "ast_hash": "daa85ddd8ec399bc35263517d875996f",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/22-09-pierwsza-wizyta/png/slajd-3.png": {
+    "mtime": 1789585387.3018045,
+    "ast_hash": "cfc46cf389724e4cd26fcce31aa4a136",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/08-09-poznaj-personel/html/slajd-2.html": {
+    "mtime": 1789584259.9598296,
+    "ast_hash": "9940a442639259ef33ba7ec25beb2b12",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/01-10-dzien-lekarza/html/slajd-1.html": {
+    "mtime": 1789584259.967913,
+    "ast_hash": "6cd0e72f2c92bcbbc84810950d19e52b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/08-09-poznaj-personel/html/slajd-3.html": {
+    "mtime": 1789584259.9598296,
+    "ast_hash": "8d2713ae5234bae57899a5d5318c0e02",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/01-10-dzien-lekarza/html/slajd-2.html": {
+    "mtime": 1789584259.9689121,
+    "ast_hash": "b0d4a18fe081ef2adb06b2f079ae8c39",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/01-10-dzien-lekarza/html/slajd-3.html": {
+    "mtime": 1789584259.969915,
+    "ast_hash": "54d1776d9e164adfb166f1ae527bd8c5",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/08-09-poznaj-personel/png/slajd-1.png": {
+    "mtime": 1789585381.1620204,
+    "ast_hash": "e10155cec843562bd073e7ae88112f69",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/08-09-poznaj-personel/png/slajd-2.png": {
+    "mtime": 1789585381.0977924,
+    "ast_hash": "a583ab20a03e56ba56db653b59f96fbe",
+    "semantic_hash": ""
+  },
+  "social-media/2026-09-wrzesien/08-09-poznaj-personel/png/slajd-3.png": {
+    "mtime": 1789585383.2984796,
+    "ast_hash": "f2a0af4ebd92cd37b5e72a3287889ea9",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/01-10-dzien-lekarza/png/slajd-1.png": {
+    "mtime": 1789585389.7667217,
+    "ast_hash": "554720bffc81464b4cd21d0ada8700cf",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/01-10-dzien-lekarza/png/slajd-2.png": {
+    "mtime": 1789585389.7407057,
+    "ast_hash": "dc7e0c53387e22c0a2cd0227341325d0",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/01-10-dzien-lekarza/png/slajd-3.png": {
+    "mtime": 1789585391.2705867,
+    "ast_hash": "095217667182e25d257e1bd91673f35d",
+    "semantic_hash": ""
+  },
+  "social-media/2026-10-pazdziernik/15-10-gastroskopia-fakty-mity/png/slajd-4.png": {
+    "mtime": 1789585401.1281161,
+    "ast_hash": "e9bc207792553f254c94d916463f539b",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/19-11-specjalista-4/png/slajd-2.png": {
+    "mtime": 1789585412.0286057,
+    "ast_hash": "54c733767e31348fa7719ff14c986d66",
+    "semantic_hash": ""
+  },
+  "social-media/2026-11-listopad/19-11-specjalista-4/png/slajd-3.png": {
+    "mtime": 1789585413.8797436,
+    "ast_hash": "f1ef26b0e4667cbead62cf19f8ead88f",
+    "semantic_hash": ""
+  },
+  "src/app/components/promo-popup/promo-popup.ts": {
+    "mtime": 1794773277.4602683,
+    "ast_hash": "cd7e84448da78a65dfbc73acdf6caf2d",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/lang.ts": {
+    "mtime": 1794772040.724618,
+    "ast_hash": "7bb1517a53d30c42ef08b416abf4d527",
+    "semantic_hash": ""
+  },
+  "src/app/components/promo-popup/promo-popup.html": {
+    "mtime": 1794773228.2477176,
+    "ast_hash": "068df3bff883d76b7a86dede58ca8ab8",
+    "semantic_hash": ""
+  },
+  "src/app/config/social.ts": {
+    "mtime": 1794769584.392943,
+    "ast_hash": "85aa9969b8a33dd27aa25bb1d11fae4f",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/placowki.en.ts": {
+    "mtime": 1794773226.1291807,
+    "ast_hash": "dd1957968a208d973c363ffa7c1c53c9",
+    "semantic_hash": ""
+  },
+  "public/images/ikony/instagram.svg": {
+    "mtime": 1794769653.9358556,
+    "ast_hash": "85d397ebdd6f9f8a9720bdee5bec3edb",
+    "semantic_hash": ""
+  },
+  "public/images/ikony/tiktok.svg": {
+    "mtime": 1794769660.2354562,
+    "ast_hash": "e7dfed995b09b6426e4bbc933d8e6300",
+    "semantic_hash": ""
+  },
+  "src/app/pages/home/home.en.ts": {
+    "mtime": 1794773226.3657439,
+    "ast_hash": "7581c397180c268563e3fffca3aa46e3",
+    "semantic_hash": ""
+  },
+  "src/app/pages/home/home.en.html": {
+    "mtime": 1794773227.0034473,
+    "ast_hash": "6854ff16bb5bb69d4d4bb87735378378",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/specjalizacje.en.ts": {
+    "mtime": 1794773962.901438,
+    "ast_hash": "28652d101225784f1553528a89e22f52",
+    "semantic_hash": ""
+  },
+  "src/app/pages/konsultacje/konsultacje.en.ts": {
+    "mtime": 1794772081.8625278,
+    "ast_hash": "8152f73006f84e532e4c9a23247fa509",
+    "semantic_hash": ""
+  },
+  "src/app/pages/kontakt/kontakt.en.ts": {
+    "mtime": 1794769884.303238,
+    "ast_hash": "2d6f8133744cc5e446ef62b1243d935f",
+    "semantic_hash": ""
+  },
+  "src/app/pages/placowki/placowka-detail/placowka-detail.en.ts": {
+    "mtime": 1794773226.432827,
+    "ast_hash": "5d01d6808b69287ef8684583e663b615",
+    "semantic_hash": ""
+  },
+  "src/app/pages/placowki/placowki.en.ts": {
+    "mtime": 1794769897.7182188,
+    "ast_hash": "279d4c45b3b681d424ebf14b3eff0625",
+    "semantic_hash": ""
+  },
+  "src/app/pages/konsultacje/konsultacje.en.html": {
+    "mtime": 1794772081.9057634,
+    "ast_hash": "1cd52827bcf31c7eb42a0c4bcd230ba5",
+    "semantic_hash": ""
+  },
+  "src/app/pages/kontakt/kontakt.en.html": {
+    "mtime": 1794773227.036978,
+    "ast_hash": "0401b55e5b393dac8645706f9b6d9082",
+    "semantic_hash": ""
+  },
+  "src/app/pages/placowki/placowka-detail/placowka-detail.en.html": {
+    "mtime": 1794773227.1090155,
+    "ast_hash": "b1ab210a0f6ad59b490c0e04fe93f8e9",
+    "semantic_hash": ""
+  },
+  "src/app/pages/placowki/placowki.en.html": {
+    "mtime": 1794773227.135017,
+    "ast_hash": "5ac000d7b3a424fb7eab36252919bf77",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/lnk.pipe.ts": {
+    "mtime": 1794771651.265895,
+    "ast_hash": "fb947b22472cb72b21ae6568a557633a",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/opinie.en.ts": {
+    "mtime": 1794773962.02732,
+    "ast_hash": "84064d57ccbac49658d15b742575c3c3",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/diagnostyka.en.ts": {
+    "mtime": 1794773226.0705516,
+    "ast_hash": "5d5b604addc74fb9d0d330ede15d0a6e",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/badania-kliniczne.en.ts": {
+    "mtime": 1794771973.2173495,
+    "ast_hash": "1d0d8413adc77a9a5596df19d2d0259d",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/zespol.en.ts": {
+    "mtime": 1795721337.848086,
+    "ast_hash": "b64fd15a42f94f39980549be4819fa8a",
+    "semantic_hash": ""
+  },
+  "src/app/pages/nie-znaleziono/nie-znaleziono.en.ts": {
+    "mtime": 1794773949.6264763,
+    "ast_hash": "df342aaf97097877be651f8f85bb5c70",
+    "semantic_hash": ""
+  },
+  "src/app/pages/nie-znaleziono/nie-znaleziono.en.html": {
+    "mtime": 1794772055.7852397,
+    "ast_hash": "3d4f33b12976b594f6f9edbd64f756be",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/biogramy-1.en.ts": {
+    "mtime": 1794772238.035841,
+    "ast_hash": "1d9e13c9b3cc01eb76e4dbd756cea918",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/biogramy-2.en.ts": {
+    "mtime": 1794772275.8458488,
+    "ast_hash": "ef18029157e4bc638e05643674921d53",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/biogramy-3.en.ts": {
+    "mtime": 1795721337.8490837,
+    "ast_hash": "86ffd05f4962d365e8478235de9f5173",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/biogramy.en.ts": {
+    "mtime": 1794772345.633078,
+    "ast_hash": "25460b44aeca2cf371e3134a847a2590",
+    "semantic_hash": ""
+  },
+  "src/app/i18n/partnerzy.en.ts": {
+    "mtime": 1794772567.6526623,
+    "ast_hash": "c6503a04c7d641d3d9ebf0f4c122a2c9",
+    "semantic_hash": ""
+  },
+  "src/app/pages/o-nas/o-nas.en.ts": {
+    "mtime": 1794772511.0576918,
+    "ast_hash": "e3e24db710631afa4a798c31b0a641f2",
+    "semantic_hash": ""
+  },
+  "src/app/pages/specjalizacja/specjalizacja.en.ts": {
+    "mtime": 1794773226.5925372,
+    "ast_hash": "f5000dec94fe9a0e7a090f11d7aec2c3",
+    "semantic_hash": ""
+  },
+  "src/app/pages/wspolpracujemy/wspolpracujemy.en.ts": {
+    "mtime": 1794772568.2423475,
+    "ast_hash": "1c53d8f165198065512d5fae15c1dac2",
+    "semantic_hash": ""
+  },
+  "src/app/pages/zespol/zespol-detail/zespol-detail.en.ts": {
+    "mtime": 1794772431.9463444,
+    "ast_hash": "b83dc29f23ee540289b11d478ad94e97",
+    "semantic_hash": ""
+  },
+  "src/app/pages/zespol/zespol.en.ts": {
+    "mtime": 1794772386.113456,
+    "ast_hash": "b324679cefcd08516ab33af48b614d9b",
+    "semantic_hash": ""
+  },
+  "src/app/pages/o-nas/o-nas.en.html": {
+    "mtime": 1794773227.0555003,
+    "ast_hash": "9dac2321e72c6cbe717e78bbaf1d8f34",
+    "semantic_hash": ""
+  },
+  "src/app/pages/specjalizacja/specjalizacja.en.html": {
+    "mtime": 1794773227.367283,
+    "ast_hash": "69590673000469634b509056217e8ff8",
+    "semantic_hash": ""
+  },
+  "src/app/pages/wspolpracujemy/wspolpracujemy.en.html": {
+    "mtime": 1794773227.4072812,
+    "ast_hash": "ef339a6db215ba5d0529e921c6d4bc69",
+    "semantic_hash": ""
+  },
+  "src/app/pages/zespol/zespol-detail/zespol-detail.en.html": {
+    "mtime": 1794773227.439322,
+    "ast_hash": "9a6c12e59816b5a6b4c10030ca618ae6",
+    "semantic_hash": ""
+  },
+  "src/app/pages/zespol/zespol.en.html": {
+    "mtime": 1794773227.4643197,
+    "ast_hash": "8d10a8055d363d111c5d4aea7f896177",
+    "semantic_hash": ""
+  },
+  "src/app/pages/wspolpraca/wspolpraca.en.ts": {
+    "mtime": 1794772587.9832208,
+    "ast_hash": "b5924afe12f2310073f46c7d8d9c1572",
+    "semantic_hash": ""
+  },
+  "src/app/pages/wspolpraca/wspolpraca.en.html": {
+    "mtime": 1794773227.3822834,
+    "ast_hash": "ecb9d9903ae810310594ecd829081b5b",
+    "semantic_hash": ""
+  },
+  "src/app/pages/badania-kliniczne/badania-kliniczne.en.ts": {
+    "mtime": 1794772630.8465252,
+    "ast_hash": "596d764e1c7f6d8bfb328419d81549dc",
+    "semantic_hash": ""
+  },
+  "src/app/pages/badania-kliniczne/badania-kliniczne.en.html": {
+    "mtime": 1794773226.875906,
+    "ast_hash": "ed55d8b79ce95e7d319fdce950451969",
+    "semantic_hash": ""
+  },
+  "src/app/pages/badania-kliniczne/badanie-kliniczne-detail/badanie-kliniczne-detail.en.ts": {
+    "mtime": 1794772660.7110074,
+    "ast_hash": "fa8bf221f1557825826c771c1c972f5b",
+    "semantic_hash": ""
+  },
+  "src/app/pages/badania-kliniczne/badanie-kliniczne-detail/badanie-kliniczne-detail.en.html": {
+    "mtime": 1794773226.9119074,
+    "ast_hash": "732438dd4e8e8e4cbc4e09301f0d81fd",
+    "semantic_hash": ""
+  },
+  "src/app/pages/badania-diagnostyczne/badania-diagnostyczne.en.ts": {
+    "mtime": 1794773226.2832265,
+    "ast_hash": "b39e4f6e2c6a6186220412cd5820f0fe",
+    "semantic_hash": ""
+  },
+  "src/app/pages/badania-diagnostyczne/badania-diagnostyczne.en.html": {
+    "mtime": 1794773226.7953603,
+    "ast_hash": "e4a94eb318207cd691aebf488eaf235a",
+    "semantic_hash": ""
+  },
+  "src/app/pages/badania-diagnostyczne/badanie-detail/badanie-detail.en.ts": {
+    "mtime": 1794772704.7932446,
+    "ast_hash": "5d46cbe98fe93f6cc4e111d2a6b53c95",
+    "semantic_hash": ""
+  },
+  "src/app/pages/badania-diagnostyczne/badanie-detail/badanie-detail.en.html": {
+    "mtime": 1794773226.8348894,
+    "ast_hash": "6c2fa509a6c53dcfaa77cff4146bb02b",
+    "semantic_hash": ""
+  },
+  "src/app/pages/cennik/cennik.en.ts": {
+    "mtime": 1794772728.1132948,
+    "ast_hash": "018fab7f6b65b1f48f10bb210a14a016",
+    "semantic_hash": ""
+  },
+  "src/app/pages/cennik/cennik.en.html": {
+    "mtime": 1794773226.9509275,
+    "ast_hash": "394616af60af0f510247d343e7fe348b",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/pracownia-endoskopii.en.ts": {
+    "mtime": 1794772811.3295994,
+    "ast_hash": "1ceaa0b3558c88616de3bc17be734326",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/pracownia-endoskopii.en.html": {
+    "mtime": 1794773227.2972786,
+    "ast_hash": "174d7cb71d753679e2c8423cf1cbcbd3",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/gastroskopia-z-analgosedacja/gastroskopia-z-analgosedacja.en.ts": {
+    "mtime": 1794773226.4708278,
+    "ast_hash": "9fc92ee2e8c9c8e036f7eca735ccba3e",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/gastroskopia-znieczulenie-ogolne/gastroskopia-znieczulenie-ogolne.en.ts": {
+    "mtime": 1794773226.4898338,
+    "ast_hash": "3bd3ddc25ade150679480e2c4be094d8",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/gastroskopia/gastroskopia.en.ts": {
+    "mtime": 1794773226.5104337,
+    "ast_hash": "d6d960e8206c5d16877c904a7504d7a1",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/kolonoskopia-w-analgosedacji/kolonoskopia-w-analgosedacji.en.ts": {
+    "mtime": 1794773226.5290105,
+    "ast_hash": "7d7a955f9640bba46c317a002729faa6",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/kolonoskopia-znieczulenie-ogolne/kolonoskopia-znieczulenie-ogolne.en.ts": {
+    "mtime": 1794773226.545007,
+    "ast_hash": "c680ed841182df1d8183554d3a0fbf90",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/kolonoskopia/kolonoskopia.en.ts": {
+    "mtime": 1794773226.5560086,
+    "ast_hash": "b89ff3f4e2014997dc42ca0ad8318b8f",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/gastroskopia/gastroskopia.en.html": {
+    "mtime": 1794773227.2146945,
+    "ast_hash": "ff81fac8bd813d0c4eaf61ba16af3056",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/gastroskopia-z-analgosedacja/gastroskopia-z-analgosedacja.en.html": {
+    "mtime": 1794773227.171542,
+    "ast_hash": "7c30de2b50e132d3c3d87ed5cfafc84e",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/gastroskopia-znieczulenie-ogolne/gastroskopia-znieczulenie-ogolne.en.html": {
+    "mtime": 1794773227.2000728,
+    "ast_hash": "33bde9aaad959f1bf0ab4fff11630dff",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/kolonoskopia-w-analgosedacji/kolonoskopia-w-analgosedacji.en.html": {
+    "mtime": 1794773227.237754,
+    "ast_hash": "6a3042ff2554933d948f2e3fd768e795",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/kolonoskopia-znieczulenie-ogolne/kolonoskopia-znieczulenie-ogolne.en.html": {
+    "mtime": 1794773227.2622938,
+    "ast_hash": "5101533df8ed06dee9f0c3ffe40230b8",
+    "semantic_hash": ""
+  },
+  "src/app/pages/pracownia-endoskopii/kolonoskopia/kolonoskopia.en.html": {
+    "mtime": 1794773227.2802782,
+    "ast_hash": "d5b3e8456271bc960dfb8255e171e2f8",
+    "semantic_hash": ""
+  },
+  "src/app/pages/polityka-prywatnosci/polityka-prywatnosci.en.ts": {
+    "mtime": 1794773226.4508326,
+    "ast_hash": "d8a94e163d56b6f538dad893580e7043",
+    "semantic_hash": ""
+  },
+  "src/app/pages/regulamin-platnosci/regulamin-platnosci.en.ts": {
+    "mtime": 1794773226.576012,
+    "ast_hash": "d5e3f628888748188ca43b0f139bef20",
+    "semantic_hash": ""
+  },
+  "src/app/pages/polityka-prywatnosci/polityka-prywatnosci.en.html": {
+    "mtime": 1794773227.154541,
+    "ast_hash": "5c236a72a08f9c51ff53234c51b9336d",
+    "semantic_hash": ""
+  },
+  "src/app/pages/regulamin-platnosci/regulamin-platnosci.en.html": {
+    "mtime": 1794773227.3182783,
+    "ast_hash": "d2d0d8e14cccd39654a1ffaa192358b6",
     "semantic_hash": ""
   }
 }

@@ -1,0 +1,241 @@
+# Apache: serwowanie prerenderowanej strony + proxy formularzy.
+# Trafia do folderu www razem z resztą plików strony.
+
+# Apache sam dokleja ukośnik do nazwy istniejącego katalogu (/cennik -> /cennik/),
+# a reguła niżej ten ukośnik zdejmuje. Bez wyłączenia tego zachowania obie
+# strony przerzucają się adresem w nieskończoność i podstrona nigdy się nie
+# otwiera. Katalogi obsługuje reguła kierująca na index.html na końcu pliku.
+<IfModule mod_dir.c>
+  DirectorySlash Off
+</IfModule>
+
+# Bez tego /cennik mogłoby trafić na dowolny plik o tej nazwie, z inną końcówką.
+Options -MultiViews
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Wymuś HTTPS - formularze zbierają dane pacjentów
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+  # /api/... zostaw backendowi, nie przepisuj
+  RewriteRule ^api/ - [L]
+
+  # --- Przekierowania ze starych adresów WordPressa (npm run redirects) ---
+  RewriteRule ^sitemap_index\.xml$ /sitemap.xml [R=301,L]
+  RewriteRule ^wp-(content|includes|admin)/ - [G,L]
+  RewriteRule ^(wp-login\.php|xmlrpc\.php)$ - [G,L]
+  RewriteRule ^amicare/amicare-specjalizacje-kompleksowe-badania-i-opieka-zdrowotna/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/?$ /badania-diagnostyczne [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/badanie-ekg/?$ /badania-diagnostyczne/badanie-ekg [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/badanie-holtera/?$ /badania-diagnostyczne/badanie-holtera [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/badanie-usg/?$ /badania-diagnostyczne/badanie-usg [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/diagnostyka-bolu-brzucha/?$ /badania-diagnostyczne/diagnostyka-bolu-brzucha [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/gastroskopia/?$ /pracownia-endoskopii/gastroskopia [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/kolonoskopia/?$ /pracownia-endoskopii/kolonoskopia [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/leczenie-biologiczne/?$ /badania-diagnostyczne/leczenie-biologiczne [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/pobranie-krwi/?$ /badania-diagnostyczne/pobranie-krwi [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/pomiar-masy-ciala/?$ /badania-diagnostyczne/pomiar-masy-ciala [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/pomiar-tetna-i-cisnienia/?$ /badania-diagnostyczne/pomiar-tetna-i-cisnienia [R=301,L]
+  RewriteRule ^amicare/badania-diagnostyczne/spirometria/?$ /badania-diagnostyczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/dlaczego-badania-kliniczne-sa-wazne/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/dlaczego-badania-kliniczne-sa-wazne/czy-udzial-w-badaniach-klinicznych-jest-bezpieczny/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/dlaczego-badania-kliniczne-sa-wazne/i-faza-badan-klinicznych/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/dlaczego-badania-kliniczne-sa-wazne/ii-faza-badan-klinicznych/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/dlaczego-badania-kliniczne-sa-wazne/iii-faza-badan-klinicznych/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/dlaczego-badania-kliniczne-sa-wazne/informacje-o-badaniach-klinicznych/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/dlaczego-badania-kliniczne-sa-wazne/iv-faza-badan-klinicznych/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/dlaczego-badania-kliniczne-sa-wazne/kto-moze-brac-udzial-w-badaniach-klinicznych/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/jelenia-gora/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/jelenia-gora/gastroenterologia-jelenia-gora/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/jelenia-gora/gastroenterologia-jelenia-gora/jednostka-chorobowa-wrzodziejace-zapalenie-jelita-grubego-jg/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/jelenia-gora/gastroenterologia-jelenia-gora/jelenia-gora-formularz-kwalifikacyjny-do-leczenia-choroby-lesniowskiego-crohna/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/dermatologia/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/dermatologia/jednostka-chorobowa-swierzbiaczka-guzkowata-l/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/dermatologia/jednostka-chorobowa-tradzik-odwrocony-l/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/diabetologia/jednostka-chorobowa-stan-przedcukrzycowy-l/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/gastroenterologia-lodz/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/gastroenterologia-lodz/jednostka-chorobowa-badania-watrobowe-stluszczenie-watroby-ogolnie-l/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/gastroenterologia-lodz/jednostka-chorobowa-choroba-lesniowskiego-crohna-crohna-l/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/gastroenterologia-lodz/jednostka-chorobowa-gastropareza-l/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/gastroenterologia-lodz/jednostka-chorobowa-wrzodziejace-zapalenie-jelita-grubego-l/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/neurologia-lodz/jednostka-chorobowa-miastenia-gravis-u-dzieci-l/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/pulmonologia/jednostka-chorobowa-pochp-l/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/badania-kliniczne/obecnie-prowadzone-badania-kliniczne/lodz/urologia/jednostka-chorobowa-popromienne-zapalenie-pecherza/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^amicare/swiatowy-dzien-bez-tytoniu/?$ - [G,L]
+  RewriteRule ^amicare/uslugi-swiadczone-dla-grupy-luxmed/?$ /o-nas/wspolpracujemy [R=301,L]
+  RewriteRule ^amicare/uslugi-swiadczone-dla-grupy-polmed/?$ /o-nas/wspolpracujemy [R=301,L]
+  RewriteRule ^dziekujemy-za-wiadomosc/?$ /kontakt [R=301,L]
+  RewriteRule ^dziekujemy-za-zgloszenie/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/about-clinical-trials/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/about-us/?$ /o-nas [R=301,L]
+  RewriteRule ^en/clinical-trials-currently-in-progress-and-eligibility-surveys/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/contact-us/?$ /kontakt [R=301,L]
+  RewriteRule ^en/home-2/?$ / [R=301,L]
+  RewriteRule ^en/home/?$ / [R=301,L]
+  RewriteRule ^en/im-a-patient/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/acromegaly/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/ankylosing-spondylitis-as/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/atopic-dermatitis/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/crohns-disease/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/depressive-disorder/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/diabetes/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/epilepsy/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/multiple-sclerosis/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/myasthenia-gravis/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/non-alcoholic-fatty-liver-disease/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/psoriasis/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/psoriatic-arthritis/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/resistant-hypertension/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/rheumatoid-arthritis-ra/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/spondyloarthritis/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/systemic-lupus-erythematosus/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/ulcerative-colitis/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^en/im-a-patient/what-diseases-do-we-study/urticaria/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^etapy-badan-klinicznych/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/akromegalia/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/atopowe-zapalenie-skory/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/choroba-lesnikowskiego-crohna/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/cukrzyca/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/depresja/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/luszczyca/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/luszczycowe-zapalenie-stawow/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/miastenia-gravis/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/nadcisnienie-tetnicze-oporne/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/niealkoholowa-stluszczeniowa-choroba-watroby/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/osiowa-spondyloartropatia/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/padaczka-epilepsja/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/pokrzywka/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/reumatoidalne-zapalenie-stawow/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/stwardnienie-rozsiane/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/toczen-rumieniowaty-skorny-ukladowy/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/wrzodziejace-zapalenie-jelita-grubego/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/co-oferujemy/zesztywniajace-zapalenie-stawow-kregoslupa-zzsk/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/dr-n-med-adam-rafal-poliwczak/?$ /o-nas/zespol/dr-n-med-adam-rafal-poliwczak [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/dr-n-med-dariusz-krzyczmanik/?$ /o-nas/zespol/dr-n-med-dariusz-krzyczmanik [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/dr-n-med-hubert-zatorski/?$ /o-nas/zespol/dr-n-med-hubert-zatorski [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/dr-n-med-i-n-o-zdr-danuta-domzal-magrowska/?$ /o-nas/zespol/dr-n-med-i-n-o-zdr-danuta-domzal-magrowska [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/dr-n-med-krzysztof-grzegorczyk/?$ /o-nas/zespol/dr-n-med-krzysztof-grzegorczyk [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/dr-n-med-milena-padysz/?$ /o-nas/zespol/dr-n-med-milena-padysz [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/gabinet-gastroenterologiczny/?$ /konsultacje-specjalistyczne/gastroenterologia [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/lek-julia-banasik/?$ /o-nas/zespol/lek-julia-banasik [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/lek-lukasz-spadlinski/?$ /o-nas/zespol/lek-lukasz-spadlinski [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/lek-magdalena-baranska/?$ /o-nas/zespol/lek-magdalena-baranska [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/lek-michal-stasiak/?$ /o-nas/zespol/lek-michal-stasiak [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/mgr-paulina-kruk-dietetyczka/?$ /konsultacje-specjalistyczne/dietetyka [R=301,L]
+  RewriteRule ^jestem-pacjentem/gabinety-prywatne/oliwia-scigalska-dietetyczka/?$ /konsultacje-specjalistyczne/dietetyka [R=301,L]
+  RewriteRule ^konsultacje-specjalistyczne/psychologia/diagnoza-psychologiczna/?$ /konsultacje-specjalistyczne/psychologia [R=301,L]
+  RewriteRule ^konsultacje-specjalistyczne/psychologia/oferta/?$ /konsultacje-specjalistyczne/psychologia [R=301,L]
+  RewriteRule ^konsultacje-specjalistyczne/psychologia/tus/?$ /konsultacje-specjalistyczne/psychologia [R=301,L]
+  RewriteRule ^o-nas/gratulacje-dla-glownego-badacza-i-calego-zespolu/?$ /o-nas [R=301,L]
+  RewriteRule ^o-nas/zespol/kadra-zarzadzajaca/?$ /o-nas/zespol [R=301,L]
+  RewriteRule ^o-nas/zespol/kadra-zarzadzajaca/adam-juszczak/?$ /o-nas/zespol/adam-juszczak [R=301,L]
+  RewriteRule ^o-nas/zespol/kadra-zarzadzajaca/anna-gora/?$ /o-nas/zespol/anna-gora [R=301,L]
+  RewriteRule ^o-nas/zespol/kadra-zarzadzajaca/jakub-majka/?$ /o-nas/zespol/jakub-majka [R=301,L]
+  RewriteRule ^o-nas/zespol/kadra-zarzadzajaca/marlena-serwacinska/?$ /o-nas/zespol/marlena-serwacinska [R=301,L]
+  RewriteRule ^o-nas/zespol/kadra-zarzadzajaca/michal-bytomski/?$ /o-nas/zespol/michal-bytomski [R=301,L]
+  RewriteRule ^o-nas/zespol/koordynatorzy/?$ /o-nas/zespol [R=301,L]
+  RewriteRule ^o-nas/zespol/koordynatorzy/dorota-sobczyk-clapa/?$ /o-nas/zespol/dorota-sobczyk-clapa [R=301,L]
+  RewriteRule ^o-nas/zespol/koordynatorzy/karolina-szczesniak/?$ /o-nas/zespol/karolina-szczesniak [R=301,L]
+  RewriteRule ^o-nas/zespol/koordynatorzy/maria-smul/?$ /o-nas/zespol/maria-smul [R=301,L]
+  RewriteRule ^o-nas/zespol/pielegniarki/?$ /o-nas/zespol [R=301,L]
+  RewriteRule ^o-nas/zespol/pielegniarki/angelika-jurkiewicz/?$ /o-nas/zespol/angelika-jurkiewicz [R=301,L]
+  RewriteRule ^o-nas/zespol/pielegniarki/barbara-estal/?$ /o-nas/zespol [R=301,L]
+  RewriteRule ^o-nas/zespol/pielegniarki/martyna-janczak/?$ /o-nas/zespol [R=301,L]
+  RewriteRule ^o-nas/zespol/pielegniarki/miroslawa-kazmierczak/?$ /o-nas/zespol [R=301,L]
+  RewriteRule ^o-nas/zespol/zespol-pielegniarski/?$ /o-nas/zespol [R=301,L]
+  RewriteRule ^o-nas/zespol/zespol-pielegniarski/angelika-jurkiewicz/?$ /o-nas/zespol/angelika-jurkiewicz [R=301,L]
+  RewriteRule ^o-nas/zespol/zespol-pielegniarski/hubert-sadowski/?$ /o-nas/zespol/hubert-sadowski [R=301,L]
+  RewriteRule ^oferta/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^prawa-pacjenta-w-badaniach-klinicznych/?$ /badania-kliniczne [R=301,L]
+  RewriteRule ^specjalizacja/alergologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/anestezjologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/chirurgia/?$ /konsultacje-specjalistyczne/chirurgia [R=301,L]
+  RewriteRule ^specjalizacja/choroby-wewnetrzne/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/choroby-zakazne/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/dermatologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/diabetologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/dietetyka/?$ /konsultacje-specjalistyczne/dietetyka [R=301,L]
+  RewriteRule ^specjalizacja/endokrynologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/epileptologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/farmakologia-kliniczna/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/gastroenterologia-pl/?$ /konsultacje-specjalistyczne/gastroenterologia [R=301,L]
+  RewriteRule ^specjalizacja/kardiologia/?$ /konsultacje-specjalistyczne/kardiologia [R=301,L]
+  RewriteRule ^specjalizacja/laryngologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/neurologia-dziecieca/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/neurologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/onkologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/pediatria/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/poz/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/proktologia/?$ /konsultacje-specjalistyczne/proktologia [R=301,L]
+  RewriteRule ^specjalizacja/psychiatria/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/psychologia/?$ /konsultacje-specjalistyczne/psychologia [R=301,L]
+  RewriteRule ^specjalizacja/reumatologia/?$ /konsultacje-specjalistyczne/reumatologia [R=301,L]
+  RewriteRule ^specjalizacja/urologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^specjalizacja/wenerologia/?$ /konsultacje-specjalistyczne [R=301,L]
+  RewriteRule ^sponsorzy/?$ /wspolpraca [R=301,L]
+  RewriteRule ^wp_jac_slide/slide-01/?$ - [G,L]
+  RewriteRule ^wp_jac_slide/slide-02/?$ - [G,L]
+  RewriteRule ^wspolpracujemy/?$ /o-nas/wspolpracujemy [R=301,L]
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+  # --- koniec przekierowań ---
+
+  # Jedna konwencja adresu: bez ukośnika na końcu, zgodnie z canonicalem.
+  # Musi stać PO regułach dla starych adresów WordPressa - one kończą się ukośnikiem.
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # Build z prerenderem daje katalog na trasę: /cennik -> cennik/index.html.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.*?)/?$ /$1/index.html [L]
+
+  # Adres, który nie ma już odpowiednika (stara podstrona, zmieniona ścieżka),
+  # prowadzi na stronę główną zamiast na 404. Pacjent z zakładki sprzed migracji
+  # trafia do serwisu, a nie w komunikat o błędzie.
+  #
+  # Żądania plików z rozszerzeniem są wyłączone celowo: brakujący .js albo .css
+  # musi zwrócić 404. Gdyby dostał HTML strony głównej, przeglądarka odrzuciłaby
+  # go z błędem MIME i rozjechałaby układ zamiast po prostu pominąć zasób.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !^/api/
+  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{2,5}$
+  RewriteRule ^ / [R=301,L]
+</IfModule>
+
+# Adres spoza listy tras ma zwrócić prawdziwe 404, nie stronę główną z kodem 200.
+# Kopię strony błędu tworzy scripts/pages-404.mjs.
+ErrorDocument 404 /404.html
+
+# Nagłówki bezpieczeństwa - formularze zbierają dane pacjentów.
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/json
+</IfModule>
+
+# Pliki z hashem w nazwie - cache na rok
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

@@ -12,15 +12,19 @@ import { schematZabiegu } from '../../../utils/schema-zabieg';
   styleUrl: './kolonoskopia-znieczulenie-ogolne.scss',
 })
 export class KolonoskopiaZnieczulenieOgolne implements OnInit, AfterViewInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
   private host = inject(ElementRef<HTMLElement>);
   private destroyRef = inject(DestroyRef);
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Kolonoskopia w znieczuleniu ogólnym - Pracownia Endoskopii AmiCare Łódź',
       description:
-        'Kolonoskopia w znieczuleniu ogólnym w AmiCare Łódź - badanie dolnego odcinka przewodu pokarmowego z udziałem anestezjologa. Przygotowanie, badania przed zabiegiem i rezerwacja wizyty.',
+        'Kolonoskopia w znieczuleniu ogólnym w Łodzi, z anestezjologiem. Przygotowanie, badania przed zabiegiem, cennik i rezerwacja.',
       path: '/pracownia-endoskopii/kolonoskopia-znieczulenie-ogolne',
     });
 

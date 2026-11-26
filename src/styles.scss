@@ -324,9 +324,11 @@ table.cennik td:nth-child(2) {
   font-family: var(--font-mono);
   font-size: 0.85rem;
   color: var(--c-ink);
-  /* bez nowrap: opisowe ceny ("ustalana indywidualnie po pierwszej wizycie")
-     rozpychały tabelę i wymuszały poziomy pasek przewijania */
-  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+  /* break-word, nie anywhere: opisowe ceny ("ustalana indywidualnie po pierwszej
+     wizycie") mają się łamać, ale kwota nigdy nie może pęknąć w środku ani
+     zostawić "zł" w następnym wierszu - twardą spację wstawia pipe `cena` */
+  overflow-wrap: break-word;
 }
 
 /* Na wąskim ekranie tabela cennika rozkłada się na listę pozycji: nazwa
@@ -395,6 +397,22 @@ table.cennik td:nth-child(2) {
   }
 
   table.cennik--weekend td:nth-child(3)::before {
+    content: 'Weekend';
+  }
+}
+
+
+/* Podpisy kolumn cennika na telefonie po angielsku (lang ustawia serwis Seo). */
+@media (max-width: 640px) {
+  html[lang='en'] table.cennik td:not(:first-child)::before {
+    content: 'Price';
+  }
+
+  html[lang='en'] table.cennik--weekend td:nth-child(2)::before {
+    content: 'Weekdays';
+  }
+
+  html[lang='en'] table.cennik--weekend td:nth-child(3)::before {
     content: 'Weekend';
   }
 }

@@ -1,10 +1,11 @@
 @if (badanie(); as b) {
-  <app-page-hero [title]="b.nazwa" [lead]="b.lead" />
+  <app-page-hero [title]="b.nazwa" [lead]="b.lead" [photo]="zdjecie()" ubezpieczenie="badanie" />
 
   <section class="section">
     <div class="container badanie-layout">
       <div class="content-prose badanie">
         <span class="eyebrow">{{ b.kategoria }}</span>
+
 
         @for (blok of tresc(); track $index) {
           @switch (blok.typ) {

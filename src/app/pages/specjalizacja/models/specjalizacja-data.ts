@@ -32,10 +32,9 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
     slug: 'gastroenterologia',
     nazwa: 'Gastroenterologia',
     opis: [
-      'Zapewniamy kompleksową opiekę gastroenterologiczną dla dzieci i dorosłych, obejmującą konsultacje specjalistyczne, nowoczesną diagnostykę endoskopową oraz leczenie chorób przewodu pokarmowego. Naszym celem jest szybkie i trafne rozpoznanie dolegliwości oraz wdrożenie skutecznej, indywidualnie dobranej terapii.',
+      'Konsultacje gastroenterologiczne, diagnostyka endoskopowa i leczenie chorób przewodu pokarmowego - u dzieci i dorosłych. Konsultację i badanie endoskopowe można umówić w jednym miejscu, przy ul. Romanowskiej 55N.',
       'Specjalizujemy się w diagnostyce schorzeń przełyku, żołądka, jelita cienkiego i grubego, takich jak m.in. refluks, choroba wrzodowa, zespół jelita drażliwego (IBS), nieswoiste choroby zapalne jelit (np. choroba Crohna, wrzodziejące zapalenie jelita grubego), a także w profilaktyce i wczesnym wykrywaniu zmian nowotworowych.',
       'Prowadzimy konsultacje gastroenterologiczne dla dorosłych i dla dzieci. Podczas wizyty lekarz przeprowadza szczegółowy wywiad, analizuje wyniki badań oraz planuje dalszą diagnostykę lub leczenie.',
-      'Dbamy o komfort, bezpieczeństwo i dyskrecję na każdym etapie diagnostyki i leczenia.',
       'Prowadzimy również leczenie biologiczne. Polega ono na podawaniu preparatów biologicznych, które zmniejszają odpowiedź zapalną w organizmie - łagodzą objawy i zatrzymują dalszy rozwój choroby. Terapia jest przeznaczona dla pacjentów z zaawansowanymi chorobami autoimmunologicznymi, opornymi na leczenie konwencjonalne, którzy nie mogą wziąć udziału w badaniach klinicznych.',
       'W AmiCare stosujemy dwa preparaty: Yuflyma (adalimumab) i Remsima (infliksymab). Cały proces przebiega zgodnie z aktualnymi wytycznymi, pod nadzorem lekarzy specjalistów z doświadczeniem w tym zakresie. Koszt ustalamy indywidualnie po pierwszej wizycie u specjalisty.',
     ],
@@ -69,17 +68,17 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
         punkty: [
           'choroby zapalne jelit: choroba Leśniowskiego-Crohna, wrzodziejące zapalenie jelita grubego',
           'choroby reumatyczne: reumatoidalne zapalenie stawów, zesztywniające zapalenie stawów kręgosłupa, młodzieńcze idiopatyczne zapalenie stawów, łuszczycowe zapalenie stawów',
-          'choroby o podłożu alergicznym: astma, atopowe zapalenie skóry, pokrzywka idiopatyczna',
+          'choroby dermatologiczne: łuszczyca, atopowe zapalenie skóry, pokrzywka idiopatyczna',
         ],
       },
       {
-        tytul: 'Dlaczego warto nas wybrać',
+        tytul: 'Czym dysponuje pracownia',
         punkty: [
-          'nowoczesny sprzęt endoskopowy',
-          'różne opcje znieczulenia dopasowane do potrzeb pacjenta',
-          'możliwość wykonania diagnostyki i zabiegu podczas jednej wizyty',
-          'opieka doświadczonego zespołu specjalistów',
-          'przyjazne podejście do dzieci i dorosłych',
+          'tor wizyjny Fujifilm w wysokiej rozdzielczości - łatwiej dostrzec zmiany małe i płaskie',
+          'insuflator CO₂ zamiast powietrza - mniej bólu i wzdęć w trakcie badania i po nim',
+          'diatermia EMED - polip można usunąć podczas tego samego badania',
+          'sala wybudzeniowa z monitorowaniem czynności życiowych, około godziny po sedacji',
+          'opis badania od razu po zakończeniu, wynik histopatologiczny w 3-4 tygodnie',
         ],
       },
     ],
@@ -117,7 +116,7 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
           },
           {
             usluga: 'Gastroskopia w znieczuleniu analgosedacji (z testem na Helicobacter pylori)',
-            cena: '900zł',
+            cena: '700zł',
             cenaWeekend: '1100zł',
           },
           {
@@ -134,7 +133,7 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
           { usluga: 'Kolonoskopia', cena: '650zł', cenaWeekend: '700zł' },
           {
             usluga: 'Kolonoskopia w znieczuleniu analgosedacji',
-            cena: '1000zł',
+            cena: '800zł',
             cenaWeekend: '1200zł',
           },
           { usluga: 'Kolonoskopia w znieczuleniu ogólnym', cena: '1100zł', cenaWeekend: 'n/d' },
@@ -145,13 +144,13 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
         naglowek: 'Kolonoskopia + Gastroskopia',
         weekend: true,
         pozycje: [
-          { usluga: 'Kolonoskopia + Gastroskopia', cena: '1300zł' },
+          { usluga: 'Kolonoskopia + Gastroskopia', cena: '1100zł' },
           {
             usluga: 'Kolonoskopia + Gastroskopia w znieczuleniu analgosedacji',
-            cena: '1600zł',
+            cena: '1300zł',
             cenaWeekend: '2000zł',
           },
-          { usluga: 'Kolonoskopia + Gastroskopia w znieczuleniu ogólnym', cena: '2500zł' },
+          { usluga: 'Kolonoskopia + Gastroskopia w znieczuleniu ogólnym', cena: '2000zł' },
         ],
       },
     ],
@@ -174,8 +173,13 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
     opis: [
       'Hepatologia zajmuje się chorobami wątroby, dróg żółciowych i trzustki. Do konsultacji hepatologicznej najczęściej kieruje wynik badań krwi: podwyższone próby wątrobowe (ALT, AST, GGTP, bilirubina) albo obraz stłuszczenia wątroby opisany w USG jamy brzusznej.',
       'Wątroba długo nie boli. Choroba potrafi rozwijać się latami bez wyraźnych objawów, a pierwszym sygnałem bywa przypadkowo wykonane badanie. Dlatego nieprawidłowego wyniku prób wątrobowych nie warto zostawiać bez wyjaśnienia - nawet gdy nic nie dolega.',
-      'W AmiCare konsultacje hepatologiczne prowadzą gastroenterolodzy zajmujący się chorobami wątroby: dr n. med. Hubert Zatorski i dr n. med. Milena Padysz. Podczas wizyty lekarz analizuje dotychczasowe wyniki, przeprowadza szczegółowy wywiad i planuje dalszą diagnostykę lub leczenie.',
+      'W AmiCare konsultacje hepatologiczne prowadzi dr n. med. Joanna Zboińska - specjalistka chorób zakaźnych i hepatolog, która sama wykonuje elastografię wątroby. Podczas wizyty analizuje dotychczasowe wyniki, przeprowadza szczegółowy wywiad i planuje dalszą diagnostykę lub leczenie.',
       'Diagnostykę wykonujemy na miejscu: badania krwi, USG jamy brzusznej oraz - jeśli obraz kliniczny tego wymaga - gastroskopię i kolonoskopię w naszej pracowni endoskopii.',
+      'Podczas konsultacji wykonujemy elastografię wątroby aparatem Hepatus. Zdrowa wątroba jest miękka, zwłókniała twardnieje - a fala sprężysta przechodzi przez twardą tkankę szybciej. Aparat wysyła taką falę przez skórę i mierzy jej prędkość, przeliczając ją na sztywność wątroby w kilopaskalach. Wynik odpowiada stopniowi włóknienia w skali od F0 do F4, gdzie F4 oznacza marskość.',
+      'Drugi pomiar dotyczy stłuszczenia. Tłuszcz w wątrobie tłumi falę ultradźwiękową, więc aparat liczy, ile z niej ubyło po drodze, i podaje stopień stłuszczenia od S0 do S3. Jedno badanie odpowiada więc na dwa pytania naraz: ile tłuszczu odłożyło się w wątrobie i jak daleko posunęło się włóknienie.',
+      'Hepatus pokazuje przy tym obraz USG, więc lekarz widzi, w co celuje - omija naczynia, żebra i zmiany ogniskowe, które zafałszowałyby pomiar. Aparat pobiera dziesięć pomiarów pod rząd i odrzuca te wykonane w złym momencie oddechu lub przy zbyt mocnym nacisku głowicy. Wynik pochodzi z mediany tego, co zostało.',
+      'Do niedawna taką odpowiedź dawała dopiero biopsja: igła, znieczulenie, kilka godzin obserwacji i ryzyko krwawienia. Elastografia zajmuje kilka minut, nie narusza skóry i można ją powtarzać co pół roku. W stłuszczeniowej chorobie wątroby, wirusowym zapaleniu typu B i C oraz w chorobach autoimmunologicznych zastąpiła biopsję w rutynowym monitorowaniu - igła zostaje dla przypadków, w których rozpoznanie pozostaje niejasne.',
+      'Powtórzone badanie pokazuje kierunek. Spadek sztywności po roku leczenia oznacza, że włóknienie się cofa; wzrost - że terapię trzeba zmienić. Przy stłuszczeniu efekty diety i redukcji masy ciała widać w wyniku wcześniej niż w próbach wątrobowych.',
     ],
     listy: [
       {
@@ -206,32 +210,61 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
         punkty: [
           'pobranie krwi i badania laboratoryjne',
           'USG jamy brzusznej',
+          'elastografia wątroby aparatem Hepatus - włóknienie i stłuszczenie',
           'gastroskopia i kolonoskopia w pracowni endoskopii',
           'pobranie wycinków do badania histopatologicznego podczas endoskopii',
+        ],
+      },
+      {
+        tytul: 'Elastografia krok po kroku',
+        punkty: [
+          'przychodzisz na czczo - ostatni posiłek co najmniej 3 godziny przed badaniem',
+          'kładziesz się na plecach, prawą rękę zakładasz za głowę, żeby rozsunąć żebra',
+          'lekarz smaruje skórę żelem i przykłada głowicę między żebrami, po prawej stronie',
+          'przy każdym pomiarze wstrzymujesz oddech na sekundę - pomiarów jest około dziesięciu',
+          'całość zajmuje 5-10 minut, nie boli i nie wymaga znieczulenia',
+          'wynik dostajesz od razu, razem z omówieniem przez lekarza',
+        ],
+      },
+      {
+        tytul: 'Kiedy elastografia ma sens',
+        punkty: [
+          'stłuszczenie wątroby opisane w USG - odpowiada, czy zdążyło już uszkodzić tkankę',
+          'przewlekłe wirusowe zapalenie wątroby typu B lub C',
+          'podwyższone próby wątrobowe utrzymujące się mimo leczenia',
+          'kontrola po roku diety i redukcji masy ciała - czy zmiany się cofnęły',
+          'cukrzyca typu 2 i otyłość, przy których wątroba włóknieje bez objawów',
+          'długotrwałe przyjmowanie leków obciążających wątrobę',
+        ],
+      },
+      {
+        tytul: 'Kiedy wynik bywa niemiarodajny',
+        punkty: [
+          'wodobrzusze - płyn w jamie brzusznej rozprasza falę',
+          'wąskie przestrzenie międzyżebrowe, przez które nie da się ustawić głowicy',
+          'znaczna otyłość, przy której droga fali przez tkankę podskórną jest zbyt długa',
+          'ostre zapalenie wątroby i zastój żylny w niewydolności serca - obrzęk zawyża sztywność',
+          'niedawny posiłek, dlatego badanie robimy na czczo',
         ],
       },
     ],
     cenniki: [
       {
         naglowek: 'Konsultacje',
-        weekend: true,
+        weekend: false,
         pozycje: [
-          {
-            usluga: 'Konsultacja hepatologiczna',
-            cena: 'od 300 do 350 zł',
-            cenaWeekend: 'od 400 do 450 zł',
-          },
+          { usluga: 'Konsultacja hepatologiczna', cena: '300 zł' },
+          { usluga: 'Konsultacja hepatologiczna z elastografią wątroby', cena: '400 zł' },
         ],
       },
     ],
-    lekarze: ['dr n. med. Hubert Zatorski', 'dr n. med. Milena Padysz'],
+    lekarze: ['Dr n. med. Joanna Zboińska'],
   },
   {
     slug: 'chirurgia',
     nazwa: 'Chirurgia',
     opis: [
-      'Oferujemy ambulatoryjną opiekę chirurgiczną, obejmującą konsultacje oraz drobne zabiegi wykonywane w komfortowych i bezpiecznych warunkach.',
-      'Zapewniamy indywidualne podejście do pacjenta oraz dbałość o najwyższe standardy bezpieczeństwa i higieny.',
+      'Konsultacje chirurgiczne i drobne zabiegi wykonywane ambulatoryjnie, bez pobytu w szpitalu.',
     ],
     listy: [
       {
@@ -305,14 +338,14 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
         ],
       },
     ],
-    lekarze: ['Dr Joanna Kowalska-Majka'],
+    lekarze: ['Dr Joanna Kowalska-Majka', 'lek. Natalia Wilińska-Spałka'],
   },
   {
     slug: 'kardiologia',
     nazwa: 'Kardiologia',
     opis: [
-      'Oferujemy kompleksową opiekę kardiologiczną, obejmującą profilaktykę, diagnostykę oraz leczenie chorób serca i układu krążenia.',
-      'Zapewniamy profesjonalną opiekę oraz nowoczesny sprzęt diagnostyczny, co pozwala na szybkie i trafne rozpoznanie problemów kardiologicznych.',
+      'Konsultacje kardiologiczne, profilaktyka i leczenie chorób serca oraz układu krążenia.',
+      'Badania wykonujemy na miejscu: EKG spoczynkowe, EKG z opisem kardiologa i badanie Holtera.',
     ],
     listy: [
       {
@@ -341,6 +374,75 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
     lekarze: ['lek. Łukasz Spadliński', 'Dr n.med. Adam Rafał Poliwczak'],
   },
   {
+    slug: 'medycyna-rodzinna',
+    nazwa: 'Medycyna rodzinna',
+    opis: [
+      'Lekarz rodzinny prowadzi pacjenta od pierwszego objawu do rozpoznania: bada, zleca badania, interpretuje wyniki i kieruje do specjalisty tylko wtedy, gdy jest to potrzebne. To najkrótsza droga, gdy nie wiadomo, do kogo się zgłosić.',
+      'Przyjmujemy dorosłych i dzieci. Wizyta obejmuje wywiad, badanie fizykalne i plan dalszego postępowania - z receptą, zwolnieniem lub skierowaniem na badania wykonywane u nas na miejscu.',
+      'Konsultacje prowadzi lek. Kacper Mazur, lekarz w trakcie specjalizacji z medycyny rodzinnej, zajmujący się także medycyną podróży i leczeniem otyłości.',
+    ],
+    listy: [
+      {
+        tytul: 'Zakres usług obejmuje',
+        punkty: [
+          'konsultacje internistyczne i pediatryczne',
+          'interpretację wyników badań laboratoryjnych i obrazowych',
+          'prowadzenie chorób przewlekłych: nadciśnienia, cukrzycy, zaburzeń lipidowych',
+          'infekcje ostre - diagnostykę i leczenie',
+          'recepty, zwolnienia i skierowania na dalszą diagnostykę',
+          'kwalifikację do szczepień i konsultacje przed wyjazdem zagranicznym',
+          'leczenie otyłości i prowadzenie redukcji masy ciała',
+        ],
+      },
+      {
+        tytul: 'Kiedy umówić wizytę',
+        punkty: [
+          'objawy, przy których nie wiadomo, do jakiego specjalisty się zgłosić',
+          'nieprawidłowy wynik badania krwi wymagający omówienia',
+          'przewlekła choroba wymagająca kontroli i modyfikacji leczenia',
+          'gorączka, kaszel, ból gardła i inne infekcje',
+          'planowana podróż do kraju o odmiennych warunkach sanitarnych',
+        ],
+      },
+    ],
+    cenniki: [],
+    lekarze: ['lek. Kacper Mazur'],
+  },
+  {
+    slug: 'dermatologia',
+    nazwa: 'Dermatologia',
+    opis: [
+      'Zajmujemy się diagnostyką i leczeniem chorób skóry, włosów i paznokci u dorosłych i dzieci. Podstawą wizyty jest oglądanie zmian w dermatoskopie - powiększenie pokazuje strukturę, której nie widać gołym okiem.',
+      'Prowadzimy choroby przewlekłe wymagające długiego leczenia: łuszczycę, atopowe zapalenie skóry, trądzik. W tych schorzeniach efekt daje plan rozpisany na miesiące, a nie jednorazowa recepta - dlatego umawiamy wizyty kontrolne i korygujemy terapię na bieżąco.',
+      'Konsultacje prowadzi lek. Klaudia Kubikowska-Mazur, członkini Polskiego Towarzystwa Dermatologicznego i European Academy of Dermatology and Venereology.',
+    ],
+    listy: [
+      {
+        tytul: 'Zakres usług obejmuje',
+        punkty: [
+          'konsultacje dermatologiczne dla dorosłych i dzieci',
+          'dermatoskopową ocenę znamion',
+          'leczenie łuszczycy, atopowego zapalenia skóry i trądziku',
+          'diagnostykę i leczenie grzybic skóry i paznokci',
+          'choroby włosów i skóry owłosionej głowy - łysienie, łupież',
+          'zmiany skórne o podłożu alergicznym, w tym pokrzywkę',
+        ],
+      },
+      {
+        tytul: 'Kiedy zgłosić się do dermatologa',
+        punkty: [
+          'znamię, które zmienia kształt, kolor lub wielkość',
+          'wysypka, świąd lub zmiany skórne utrzymujące się mimo leczenia',
+          'nawracający trądzik u nastolatka lub osoby dorosłej',
+          'zmiany na paznokciach: przebarwienia, kruszenie, pogrubienie płytki',
+          'wypadanie włosów lub przerzedzenie owłosienia głowy',
+        ],
+      },
+    ],
+    cenniki: [],
+    lekarze: ['lek. Klaudia Kubikowska-Mazur'],
+  },
+  {
     slug: 'psychologia',
     nazwa: 'Psychologia',
     opis: [
@@ -348,6 +450,7 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
       'Nasz zespół tworzą wykwalifikowani psycholodzy, terapeuci i mediatorzy, którzy łączą wieloletnie doświadczenie z empatycznym podejściem do każdego pacjenta. Pracujemy z osobami w różnym wieku i w różnych sytuacjach życiowych, zapewniając fachową pomoc opartą na rzetelnej wiedzy i szacunku.',
       'Formę terapii dobieramy po rozpoznaniu sytuacji pacjenta - do jego możliwości, celów i tempa pracy.',
       'Tworzymy atmosferę pełną zrozumienia, życzliwości i zaufania. Nasze gabinety to przestrzeń, w której możesz mówić swobodnie, bez oceniania i obaw.',
+      'Wspieramy również pacjentów żyjących z chorobą przewlekłą - w tym z nieswoistymi chorobami zapalnymi jelit i innymi schorzeniami przewodu pokarmowego - oraz osoby doświadczające lęku i przewlekłego stresu.',
       'Pierwsza wizyta trwa 50 minut i służy rozpoznaniu problemu oraz ustaleniu dalszych kroków.',
     ],
     listy: [
@@ -357,6 +460,8 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
           'Kompleksowa oferta psychologiczna - diagnoza psychologiczna, terapia i specjalistyczne wsparcie dostosowane do indywidualnych potrzeb',
           'Diagnoza psychologiczna - korzystamy z nowoczesnych metod, takich jak test inteligencji Stanford-Binet',
           'TUS - Trening Umiejętności Społecznych, skuteczna metoda wspierająca dzieci i młodzież w budowaniu relacji, asertywności i kontroli emocji',
+          'Wsparcie psychologiczne w chorobie przewlekłej - praca z pacjentami gastroenterologicznymi (m.in. choroba Leśniowskiego-Crohna, wrzodziejące zapalenie jelita grubego) na każdym etapie: diagnoza, zaostrzenia, hospitalizacje',
+          'Praca z lękiem i stresem - rozumienie własnych reakcji, regulacja napięcia, techniki samoregulacji (RTZ, TSR, coaching)',
         ],
       },
     ],
@@ -390,7 +495,7 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
         ],
       },
     ],
-    lekarze: ['Dominika Buczyńska'],
+    lekarze: ['Dominika Buczyńska', 'Paulina Wesołek'],
   },
   {
     slug: 'dietetyka',
@@ -414,11 +519,9 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
       {
         tytul: 'Dlaczego warto skorzystać z naszej opieki dietetycznej',
         punkty: [
-          'indywidualne podejście do każdego pacjenta',
-          'realne i możliwe do utrzymania zalecenia',
-          'wsparcie na każdym etapie zmiany nawyków',
           'jadłospisy dopasowane do codziennego trybu życia',
-          'kompleksowe podejście do zdrowia i samopoczucia',
+          'zalecenia, które da się utrzymać dłużej niż miesiąc',
+          'pomiar masy ciała na certyfikowanej wadze medycznej przy kolejnych wizytach',
         ],
       },
     ],
@@ -430,10 +533,9 @@ export const SPECJALIZACJE: SpecjalizacjaInfo[] = [
     nazwa: 'Proktologia',
     opis: [
       'Proktologia to dziedzina medycyny zajmująca się diagnostyką, leczeniem oraz profilaktyką chorób końcowego odcinka przewodu pokarmowego - odbytnicy, kanału odbytu i okolic odbytu. Choć schorzenia proktologiczne często należą do tematów krępujących dla pacjentów, ich wczesne rozpoznanie i odpowiednie leczenie pozwalają skutecznie wyeliminować dolegliwości oraz zapobiec poważniejszym powikłaniom.',
-      'W AmiCare zapewniamy kompleksową opiekę proktologiczną obejmującą konsultacje specjalistyczne, diagnostykę oraz dobór indywidualnego leczenia. Zajmujemy się rozpoznawaniem i leczeniem najczęstszych schorzeń proktologicznych, takich jak hemoroidy, szczeliny odbytu, przetoki, ropnie okołoodbytnicze, polipy oraz innych chorób końcowego odcinka jelita grubego.',
+      'Rozpoznajemy i leczymy hemoroidy, szczeliny odbytu, przetoki, ropnie okołoodbytnicze, polipy i inne choroby końcowego odcinka jelita grubego.',
       'Do objawów, które powinny skłonić do konsultacji z proktologiem, należą między innymi: ból podczas wypróżniania, krwawienie z odbytu, świąd, pieczenie, uczucie dyskomfortu lub niepełnego wypróżnienia, a także przewlekłe zaparcia lub biegunki. Wiele schorzeń proktologicznych rozwija się stopniowo, dlatego nie warto odkładać wizyty u specjalisty.',
       'Pacjentami poradni proktologicznej AmiCare opiekuje się dr n. med. Rafał Drozda - specjalista chirurgii ogólnej i onkologicznej, gastroenterolog oraz proktolog, od lat zajmujący się diagnostyką i leczeniem chorób przewodu pokarmowego oraz schorzeń proktologicznych.',
-      'Dbamy o komfort, dyskrecję i bezpieczeństwo każdego pacjenta, zapewniając profesjonalną opiekę medyczną oraz indywidualne podejście na każdym etapie diagnostyki i leczenia.',
     ],
     cenniki: [
       {

@@ -89,9 +89,9 @@ export const GRUPY_PARTNEROW: GrupaPartnerow[] = [
   },
   {
     id: 'partnerzy-lokalni',
-    tytul: 'Partnerzy w Łodzi',
+    tytul: 'Opieka, transport i wsparcie pacjentów w Łodzi',
     lead:
-      'Z podmiotami działającymi w Łodzi łączy nas wspólna opieka nad pacjentem: konsultacje specjalistyczne i diagnostyka po naszej stronie, opieka codzienna i transport po ich stronie.',
+      'Z podmiotami i organizacjami działającymi w Łodzi łączy nas wspólna opieka nad pacjentem: konsultacje specjalistyczne i diagnostyka po naszej stronie, opieka codzienna, transport i wsparcie chorych po ich stronie.',
     partnerzy: [
       {
         nazwa: 'Ostoja Seniora',
@@ -106,6 +106,14 @@ export const GRUPY_PARTNEROW: GrupaPartnerow[] = [
         opis:
           'Transport medyczny i sanitarny 24/7 w Łodzi oraz opieka nad seniorami. Odpowiada za dowóz pacjentów na badania endoskopowe i zabiegi wymagające znieczulenia.',
         url: 'https://dasmed.pl/',
+      },
+      {
+        nazwa: 'Fundacja Zapaleńcy',
+        logo: 'images/partnerzy/zapalency.png',
+        logoWidth: 221,
+        opis:
+          'Wcześniej Stowarzyszenie Łódzcy Zapaleńcy. Tworzą ją pacjenci z nieswoistymi zapaleniami jelit, ich bliscy i wolontariusze. Organizuje spotkania, warsztaty i akcje społeczne - wspiera chorych, uczy o chorobie i mówi głośno o tym, o czym zwykle mówi się szeptem.',
+        url: 'https://www.facebook.com/zapalency.org/',
       },
     ],
   },

@@ -9,7 +9,7 @@ import { PageHero } from '../../components/page-hero/page-hero';
   styleUrl: './wspolpraca.scss',
 })
 export class Wspolpraca implements OnInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
 
   protected readonly oferta = [
     'Konkurencyjne wynagrodzenie za przeprowadzone badania',
@@ -22,14 +22,20 @@ export class Wspolpraca implements OnInit {
     'Ubezpieczenie odpowiedzialności cywilnej',
   ];
 
-  protected readonly sprzet = ['Endoskop', 'USG', 'EKG', 'Holter', 'Spirometr', 'System monitorowania'];
+  protected readonly sprzet = ['Endoskop', 'USG', 'EKG', 'Holter', 'Spirometr'];
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Współpraca - Dla lekarzy i Sponsorów/CRO | AmiCare Łódź',
       description:
-        'Dołącz do zespołu AmiCare w Łodzi w roli Badacza. Badania realizowane zgodnie z ICH GCP. Oferujemy konkurencyjne wynagrodzenie, nowoczesny sprzęt diagnostyczny oraz wynajem gabinetów lekarskich.',
+        'Dołącz do AmiCare w Łodzi jako Badacz. Badania zgodne z ICH GCP, konkurencyjne wynagrodzenie, nowoczesny sprzęt i wynajem gabinetów.',
       path: '/wspolpraca',
     });
+
+    this.seo.setBreadcrumbs([{ nazwa: 'Współpraca', sciezka: '/wspolpraca' }]);
   }
 }

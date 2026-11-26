@@ -11,9 +11,9 @@ import { isPlatformBrowser } from '@angular/common';
 import { Seo } from '../../services/seo';
 import { PageHero } from '../../components/page-hero/page-hero';
 import { StudyCard } from './components/study-card/study-card';
-import { BADANIA } from './models/study';
+import { BADANIA, Study } from './models/study';
 
-interface Phase {
+export interface Phase {
   numeral: string;
   title: string;
   desc: string;
@@ -51,7 +51,7 @@ const AUTOPLAY_MS = 6_000;
   styleUrl: './badania-kliniczne.scss',
 })
 export class BadaniaKliniczne implements OnInit, OnDestroy {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
   private readonly przegladarka = isPlatformBrowser(inject(PLATFORM_ID));
 
   protected readonly phases = PHASES;
@@ -65,8 +65,15 @@ export class BadaniaKliniczne implements OnInit, OnDestroy {
   protected readonly filtr = signal<string>('Wszystkie');
 
   protected readonly badania = computed(() =>
-    this.filtr() === 'Wszystkie' ? BADANIA : BADANIA.filter((b) => b.miasto === this.filtr()),
+    this.filtr() === 'Wszystkie'
+      ? this.dane()
+      : this.dane().filter((b) => b.miasto === this.filtr()),
   );
+
+  /** Wersja angielska podaje te same badania z angielskimi tekstami. */
+  protected dane(): Study[] {
+    return BADANIA;
+  }
 
   protected goToPhase(index: number): void {
     this.activePhase.set(index);
@@ -116,13 +123,41 @@ export class BadaniaKliniczne implements OnInit, OnDestroy {
   }
 
   ngOnInit(): void {
+    this.ustawSeo();
+    this.startAutoplay();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Badania kliniczne - AmiCare | Łódź i Jelenia Góra',
       description:
-        'Obecnie prowadzone badania kliniczne i ankiety kwalifikujące w ośrodkach AmiCare w Łodzi i Jeleniej Górze. Dlaczego badania kliniczne są tak istotne? Jakie są etapy badań klinicznych?',
+        'Aktualne badania kliniczne i ankiety kwalifikujące w AmiCare - Łódź i Jelenia Góra. Sprawdź listę jednostek chorobowych i zgłoś się.',
       path: '/badania-kliniczne',
     });
-    this.startAutoplay();
+
+    this.seo.setBreadcrumbs([{ nazwa: 'Badania kliniczne', sciezka: '/badania-kliniczne' }]);
+    this.seo.setJsonLd('ld-badania-kliniczne', {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'Obecnie prowadzone badania kliniczne AmiCare',
+      itemListElement: BADANIA.map((b, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': 'MedicalTrial',
+          name: `${b.jednostka} - badanie kliniczne, ${b.miasto}`,
+          ...(b.slug ? { url: `https://amicare.pl/badania-kliniczne/${b.slug}` } : {}),
+          ...(b.lead ? { description: b.lead } : {}),
+          healthCondition: { '@type': 'MedicalCondition', name: b.jednostka },
+          studyLocation: { '@type': 'City', name: b.miasto },
+          sponsor: {
+            '@type': 'MedicalOrganization',
+            name: 'AmiCare Centrum Medyczne',
+            url: 'https://amicare.pl/',
+          },
+        },
+      })),
+    });
   }
 
   ngOnDestroy(): void {

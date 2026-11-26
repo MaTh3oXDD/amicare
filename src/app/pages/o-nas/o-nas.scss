@@ -56,3 +56,32 @@
     }
   }
 }
+
+/* Poniżej 600 px kolaż się rozpada: nachodzące zdjęcie zasłaniało podpis, a przy
+   szerokości telefonu wychodziło poza sekcję. Na wąskim ekranie obrazy stają
+   więc jeden pod drugim, a podpis wraca do normalnego przepływu. */
+@media (max-width: 600px) {
+  .about-media {
+    padding-bottom: 0;
+  }
+
+  .about-media__accent,
+  .about-media__accent--right {
+    position: static;
+    display: block;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 62%;
+    /* lekkie zachodzenie na zdjęcie główne zostaje - to ono nadaje charakter */
+    margin: -2rem 0 0 auto;
+    border-width: 4px;
+    box-shadow: 0 10px 22px -10px rgba(21, 42, 82, 0.3);
+  }
+
+  .about-media figcaption {
+    position: static;
+    display: block;
+    margin-top: 0.7rem;
+  }
+}

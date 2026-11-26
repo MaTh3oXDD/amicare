@@ -1,0 +1,57 @@
+<app-page-hero
+  title="Specialist consultations"
+  lead="Private appointments with specialists at our two clinics in Łódź - from gastroenterology and cardiology to dietetics and psychology. You will find the prices under each specialty."
+  opinie="konsultacje"
+  photo="images/przychodnia/gabinet-konsultacyjny.webp"
+  ubezpieczenie="konsultacja"
+/>
+
+<section class="section">
+  <div class="container grid grid--2 block">
+    <div>
+      <span class="eyebrow">Private clinics</span>
+      <h2>Consultations with trusted specialists</h2>
+      <p>
+        Doctors of many specialties see patients at our clinics - from gastroenterology to
+        dietetics. Book a visit with a specialist who knows your history and has time to listen.
+      </p>
+    </div>
+    <figure class="about-media">
+      <img
+        class="about-media__main"
+        src="images/przychodnia/gabinet-konsultacyjny.webp"
+        alt="Consulting room at AmiCare"
+        loading="lazy"
+        width="1600"
+        height="1200"
+      />
+      <img
+        class="about-media__accent"
+        src="images/przychodnia/recepcja-detal.webp"
+        alt="AmiCare reception"
+        loading="lazy"
+        width="1400"
+        height="1867"
+      />
+      <figcaption class="mono">Consulting room - AmiCare</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--cream" aria-labelledby="kons-h">
+  <div class="container">
+    <span class="eyebrow">Specialties</span>
+    <h2 id="kons-h">Private clinics</h2>
+    <div class="grid grid--3">
+      @for (s of specjalizacje; track s.slug) {
+        <a class="item" [routerLink]="['/en/specialist-consultations', s.slug]">
+          <h3>{{ s.nazwa }}</h3>
+          <p>{{ s.opis[0].slice(0, 130) }}…</p>
+          <span>see more</span>
+        </a>
+      }
+    </div>
+  </div>
+</section>
+
+<app-pasek-ubezpieczen pytanie="Check whether your insurance covers this consultation" />

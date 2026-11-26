@@ -1,0 +1,127 @@
+<app-page-hero
+  title="Clinical trials"
+  lead="Clinical trials we are currently recruiting participants for in Łódź and Jelenia Góra. Each one lists the criteria and a pre-screening questionnaire."
+  opinie="kliniczne"
+  photo="images/przychodnia/sala-zabiegowa.webp"
+/>
+
+<section class="section" aria-labelledby="obadaniach-h">
+  <div class="container">
+    <span class="eyebrow">About clinical trials</span>
+    <h2 id="obadaniach-h">Why do clinical trials matter so much?</h2>
+    <p class="intro">
+      Clinical trials are research programmes on medicines, carried out with patients, that aim to
+      establish the safety and efficacy of a new therapy. They lead to new ways of preventing,
+      diagnosing or treating diseases.
+    </p>
+    <p>
+      Our site has passed two inspections by the US Food and Drug Administration (FDA) - in 2023 and
+      2026 - both with a positive outcome. For a patient, taking part in a clinical trial is above
+      all a matter of trust and safety, and an FDA inspection checks exactly that: how the trial is
+      run and how participants’ rights and safety are protected.
+    </p>
+
+    <div class="phases">
+      <div class="phases__head">
+        <span class="eyebrow">Stages</span>
+        <h3>Phases of clinical trials</h3>
+        <p>
+          Clinical trials are conducted in four stages. Each phase must end with a positive result
+          before the next one can begin.
+        </p>
+      </div>
+
+      <div
+        class="phases-carousel"
+        role="region"
+        aria-roledescription="carousel"
+        aria-label="Phases of clinical trials"
+        (focusin)="pauseAutoplay()"
+        (focusout)="resumeAutoplay()"
+      >
+        <div class="phases-carousel__viewport">
+          <div
+            class="phases-carousel__track"
+            [style.transform]="'translateX(-' + activePhase() * 100 + '%)'"
+          >
+            @for (p of phases; track p.numeral) {
+              <article class="phase-card" [attr.aria-hidden]="phases.indexOf(p) !== activePhase()">
+                <span class="mono phase-card__no">Phase {{ p.numeral }}</span>
+                <div class="phase-card__body">
+                  <h4>{{ p.title }}</h4>
+                  <p>{{ p.desc }}</p>
+                </div>
+              </article>
+            }
+          </div>
+        </div>
+
+        <div class="phases-carousel__nav">
+          <button
+            type="button"
+            class="phases-carousel__arrow"
+            (click)="onPrevClick()"
+            aria-label="Previous phase"
+          >
+            ←
+          </button>
+          <div class="phases-carousel__dots" role="tablist" aria-label="Choose a phase">
+            @for (p of phases; track p.numeral; let i = $index) {
+              <button
+                type="button"
+                class="phases-carousel__dot"
+                role="tab"
+                [class.is-active]="activePhase() === i"
+                [attr.aria-selected]="activePhase() === i"
+                [attr.aria-label]="'Phase ' + p.numeral"
+                (click)="goToPhase(i)"
+              ></button>
+            }
+          </div>
+          <button
+            type="button"
+            class="phases-carousel__arrow"
+            (click)="onNextClick()"
+            aria-label="Next phase"
+          >
+            →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--cream" aria-labelledby="obecne-h">
+  <div class="container">
+    <h2 id="obecne-h">Clinical trials currently running</h2>
+    <p class="intro">
+      Trials with open recruitment have their own page with eligibility criteria and an application
+      form. For the others, the coordinator gives the criteria by phone.
+    </p>
+
+    <div class="filters" role="group" aria-label="Filter by city">
+      @for (m of miasta; track m) {
+        <button
+          type="button"
+          class="filters__btn"
+          [class.filters__btn--active]="filtr() === m"
+          (click)="filtr.set(m)"
+        >
+          {{ etykietaMiasta[m] }}
+        </button>
+      }
+    </div>
+
+    <div class="grid grid--3">
+      @for (b of badania(); track b.jednostka + b.miasto) {
+        <app-study-card [study]="b" />
+      }
+    </div>
+
+    <p class="contact-note">
+      Clinical trials enquiries: <a href="tel:+48786086331">+48 786 086 331</a> ·
+      <a href="mailto:a.gora@amicare.pl">a.gora&#64;amicare.pl</a>
+    </p>
+  </div>
+</section>

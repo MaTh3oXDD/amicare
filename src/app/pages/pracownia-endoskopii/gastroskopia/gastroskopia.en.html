@@ -1,0 +1,155 @@
+<app-page-hero
+  title="Gastroscopy"
+  lead="An effective diagnostic examination of the upper digestive tract, performed under local anaesthesia."
+  photo="images/przychodnia/sprzet-endoskopowy.webp"
+  ubezpieczenie="badanie"
+/>
+
+<section class="section">
+  <div class="container">
+    <div class="dossier">
+      <aside class="dossier__toc">
+        <span class="mono dossier__toc-label">On this page</span>
+        <nav aria-label="Table of contents">
+          <a routerLink="." fragment="o-badaniu" data-toc data-toc-id="o-badaniu">About the test</a>
+          <a routerLink="." fragment="przygotowanie" data-toc data-toc-id="przygotowanie"
+            >Preparing for the test</a
+          >
+          <a routerLink="." fragment="badanie-laczone" data-toc data-toc-id="badanie-laczone"
+            >Combined test</a
+          >
+        </nav>
+      </aside>
+
+      <div class="content-prose dossier__content">
+        <article class="dossier__entry" id="o-badaniu">
+          <h4>Gastroscopy</h4>
+          <p>
+            Gastroscopy is an examination of the upper digestive tract that assesses the oesophagus,
+            stomach and duodenum. It is performed under local anaesthesia, which involves spraying
+            the throat with a lidocaine preparation.
+          </p>
+          <p>During the examination, a urease test for Helicobacter pylori can be carried out.</p>
+
+          <div class="exam__actions">
+            <a routerLink="/en/contact" class="btn btn--solid">Book a visit</a>
+            <a routerLink="/en/specialist-consultations/gastroenterologia" class="btn btn--ghost"
+              >Prices and details</a
+            >
+          </div>
+        </article>
+
+        <article class="dossier__entry" id="przygotowanie">
+          <h3>How to prepare for a gastroscopy?</h3>
+          <p>
+            <strong>Gastroscopy</strong> is an examination of the upper digestive tract (oesophagus,
+            stomach and duodenum). It is the best way to locate lesions in this part of the
+            digestive tract, such as inflammation, polyps, ulcers or cancerous changes. During the
+            examination, biopsies can also be taken for further analysis to extend the diagnosis.
+          </p>
+
+          <h4>What are the indications for gastroscopy?</h4>
+          <ul>
+            <li>Abdominal pain, dyspepsia, vomiting of unclear cause.</li>
+            <li>Symptoms of reflux disease, swallowing difficulties.</li>
+            <li>Chest pain of unclear cause.</li>
+            <li>Chronic diarrhoea.</li>
+            <li>Liver cirrhosis.</li>
+            <li>Weight loss</li>
+            <li>Anaemia, iron deficiency.</li>
+          </ul>
+
+          <h4>How to prepare?</h4>
+          <ul>
+            <li>Do not eat anything for 6 hours before the examination.</li>
+            <li>Do not drink, smoke or chew gum for 2 hours before the examination.</li>
+          </ul>
+
+          <h4>Medicines</h4>
+          <ul>
+            <li>
+              On the day of the examination, take your regular medicines with a small amount of
+              water.
+            </li>
+            <li>
+              If you have diabetes, discuss how to prepare for the gastroscopy with the doctor who
+              referred you - mention your condition when you book the examination.
+            </li>
+            <li>
+              If you take blood-thinning medicines, discuss with the referring doctor whether to
+              stop them and how long before the examination date.
+            </li>
+            <li>
+              If you take medicines that reduce stomach acid (e.g. Controloc, Emanera, Polprazol,
+              Dexilant), stop them 14 days before the gastroscopy.
+            </li>
+            <li>
+              If you have been treated with an antibiotic in the 30 days before the gastroscopy,
+              reschedule the examination (unless it is urgent).
+            </li>
+          </ul>
+        </article>
+
+        <article class="dossier__entry" id="badanie-laczone">
+          <h3>Preparing for a combined test (gastroscopy + colonoscopy)</h3>
+          <p>
+            A combined test includes both <strong>gastroscopy</strong> (an examination of the upper
+            digestive tract: oesophagus, stomach and duodenum) and <strong>colonoscopy</strong> (an
+            examination of the lower digestive tract: the large intestine). It is a comprehensive
+            diagnostic method that can detect lesions such as inflammation, polyps, ulcers or
+            cancerous changes. During the examination, biopsies can be taken for further analysis.
+          </p>
+
+          <h4>How to prepare?</h4>
+          <ul>
+            <li>
+              For a <strong>week</strong> before the examination, follow a light diet (avoid
+              wholegrain products, foods with seeds, and raw fruit and vegetables).
+            </li>
+            <li>
+              For <strong>24 hours</strong> before the examination, have liquids only (clear juices,
+              broths, water, tea without leaves).
+            </li>
+            <li>Do not eat anything for <strong>6 hours</strong> before the examination.</li>
+            <li>
+              Do not drink any liquids (including water, coffee or tea) for
+              <strong>4 hours</strong> before the examination.
+            </li>
+            <li>Avoid smoking and chewing gum on the day of the examination.</li>
+          </ul>
+
+          <h4>Medicines</h4>
+          <ul>
+            <li>
+              On the day of the examination, take your regular medicines with a small amount of
+              water.
+            </li>
+            <li>
+              If you take anticoagulants (e.g. Pradaxa, Eliquis, Acenocoumarol, Warfin) or have
+              chronic conditions (e.g. diabetes), you must consult the doctor treating your
+              condition.
+            </li>
+            <li>
+              If you take diabetes medicines (Mounjaro, Ozempic, Rybelsus, Trulicity, Saxenda,
+              Wegovy), a longer fasting period before the examination is recommended - about 12
+              hours.
+            </li>
+            <li>
+              If you take medicines that reduce stomach acid (e.g. Controloc, Emanera, Polprazol,
+              Dexilant), you must consult the doctor treating your condition.
+            </li>
+          </ul>
+
+          <h4>Bowel preparation for colonoscopy</h4>
+          <ul>
+            <li>The doctor who refers you for the examination prescribes the laxative.</li>
+            <li>Take the laxative at the set time, following the doctor’s instructions.</li>
+            <li>Drink plenty of water while taking the laxative.</li>
+          </ul>
+        </article>
+      </div>
+
+      <app-cennik-panel class="dossier__cennik" />
+    </div>
+  </div>
+</section>

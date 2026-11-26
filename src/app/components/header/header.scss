@@ -42,6 +42,55 @@
 .topbar__contact {
   display: flex;
   gap: 1.6rem;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+/* Przełącznik języka: flaga + kod. Aktywny język bez podkreślenia i bez
+   przyciemnienia, drugi lekko wyciszony - widać, gdzie jesteś i dokąd możesz iść. */
+.lang {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  padding-left: 1.1rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.lang__opt {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.1rem 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  opacity: 0.62;
+  transition: opacity 0.2s ease;
+
+  &:hover,
+  &:focus-visible,
+  &--on {
+    opacity: 1;
+  }
+
+  &--on {
+    pointer-events: none;
+  }
+}
+
+.lang__flag {
+  width: 1.15rem;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
   white-space: nowrap;
 }
 
@@ -52,18 +101,18 @@
 
   .topbar__inner {
     justify-content: flex-start;
+    align-items: center;
   }
 
-  .topbar__what {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  white-space: nowrap;
-}
-
-.topbar__contact {
+  .topbar__contact {
+    margin-left: 0;
     flex-direction: column;
     gap: 0.3rem;
+  }
+
+  .lang {
+    margin-left: auto;
+    padding-left: 0.6rem;
   }
 }
 
@@ -126,6 +175,53 @@
       transform: scaleX(1);
     }
   }
+}
+
+/* Ikony serwisów stoją obok siebie za „Umów się", w menu mobilnym w kolumnie. */
+.header__social {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  margin-left: 0.4rem;
+}
+
+/* Oficjalny znak Facebooka obok „Umów się". Logo niesie własny kolor, więc
+   przycisk nie dokłada tła ani ramki - inaczej dwa niebieskie prostokąty
+   biłyby się o uwagę z zielonym „Umów się". */
+.header__fb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  flex-shrink: 0;
+  padding: 0.25rem;
+  border: 0 !important;
+  line-height: 0;
+  opacity: 0.85;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+
+  img {
+    width: 2.1rem;
+    height: 2.1rem;
+    display: block;
+  }
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+    transform: translateY(-1px);
+  }
+}
+
+/* Na szerokim ekranie sama ikona wystarczy - nazwa serwisu zostaje dla
+   czytników ekranu, a w menu mobilnym wraca na widok. */
+.header__fb-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .header__cta {
@@ -289,5 +385,27 @@
     &::before {
       display: none;
     }
+  }
+
+  .header__social {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0.4rem 0 0;
+  }
+
+  /* W rozwiniętym menu pozycje stoją w kolumnie, więc ikona dostaje podpis
+     i zachowuje się jak pozostałe wiersze. */
+  .header__fb {
+    margin: 0.7rem 0 0;
+    padding: 0.35rem 0;
+    justify-content: flex-start;
+    line-height: 1.4;
+  }
+
+  .header__fb-label {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
   }
 }

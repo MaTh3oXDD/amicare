@@ -12,15 +12,19 @@ import { schematZabiegu } from '../../../utils/schema-zabieg';
   styleUrl: './kolonoskopia-w-analgosedacji.scss',
 })
 export class KolonoskopiaWAnalgosedacji implements OnInit, AfterViewInit {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
   private host = inject(ElementRef<HTMLElement>);
   private destroyRef = inject(DestroyRef);
 
   ngOnInit(): void {
+    this.ustawSeo();
+  }
+
+  protected ustawSeo(): void {
     this.seo.set({
       title: 'Kolonoskopia w znieczuleniu analgosedacji - Pracownia Endoskopii AmiCare Łódź',
       description:
-        'Kolonoskopia w znieczuleniu analgosedacji w AmiCare Łódź - badanie dolnego odcinka przewodu pokarmowego w znieczuleniu dożylnym. Przygotowanie i rezerwacja wizyty.',
+        'Kolonoskopia w analgosedacji w Łodzi - znieczulenie dożylne, badanie bez bólu. Przygotowanie, cennik i rezerwacja wizyty.',
       path: '/pracownia-endoskopii/kolonoskopia-w-analgosedacji',
     });
 
@@ -37,7 +41,7 @@ export class KolonoskopiaWAnalgosedacji implements OnInit, AfterViewInit {
           'Kolonoskopia w znieczuleniu analgosedacji w AmiCare Łódź - badanie dolnego odcinka przewodu pokarmowego w znieczuleniu dożylnym. Przygotowanie i rezerwacja wizyty.',
         sciezka: '/pracownia-endoskopii/kolonoskopia-w-analgosedacji',
         czescCiala: 'jelito grube',
-        cena: 1000,
+        cena: 800,
         przygotowanie:
           'Dieta ubogoresztkowa, preparat przeczyszczający oraz pozostanie na czczo przed znieczuleniem.',
       }),

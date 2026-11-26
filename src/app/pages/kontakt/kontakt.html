@@ -1,23 +1,11 @@
-<app-page-hero title="Kontakt z nami" lead="AmiCare sp. z o.o. sp. k." />
+<app-page-hero
+  title="Kontakt z nami"
+  lead="AmiCare sp. z o.o. sp. k."
+  photo="images/przychodnia/wejscie-parking-1200.webp"
+/>
 
 <section class="section" aria-labelledby="oddzialy-h">
   <div class="container">
-    <figure class="kontakt-banner">
-      <img
-        src="images/przychodnia/wejscie-parking.webp"
-        srcset="
-          images/przychodnia/wejscie-parking-800.webp 800w,
-          images/przychodnia/wejscie-parking-1200.webp 1200w,
-          images/przychodnia/wejscie-parking.webp 1800w
-        "
-        sizes="(max-width: 859px) 100vw, 1180px"
-        alt="Wejście i bezpłatny parking dla pacjentów przy ul. Romanowskiej 55N w Łodzi"
-        loading="lazy"
-        width="1800"
-        height="1200"
-      />
-      <figcaption class="mono">Bezpłatny parking dla naszych pacjentów</figcaption>
-    </figure>
     <span class="eyebrow">Placówki</span>
     <h2 id="oddzialy-h">Nasze oddziały</h2>
     <div class="grid grid--3">
@@ -49,7 +37,7 @@
       <div class="social__links">
         <a
           class="social__link"
-          href="https://www.facebook.com/profile.php?id=100063902769454"
+          [href]="social.facebook"
           target="_blank"
           rel="noopener"
           aria-label="AmiCare na Facebooku"
@@ -61,14 +49,34 @@
           </svg>
           <span>Facebook</span>
         </a>
-        <span class="social__link social__link--soon" aria-label="Instagram - wkrótce">
+        <a
+          class="social__link"
+          [href]="social.instagram"
+          target="_blank"
+          rel="noopener"
+          aria-label="AmiCare na Instagramie"
+        >
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path
               d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8Zm4 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.3-3.55a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"
             />
           </svg>
           <span>Instagram</span>
-        </span>
+        </a>
+        <a
+          class="social__link"
+          [href]="social.tiktok"
+          target="_blank"
+          rel="noopener"
+          aria-label="AmiCare na TikToku"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6Z"
+            />
+          </svg>
+          <span>TikTok</span>
+        </a>
       </div>
     </div>
   </div>

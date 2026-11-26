@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>Polipy 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body,body *{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+body{position:relative;-webkit-font-smoothing:antialiased;color:#f5f7fa}
+h1{text-wrap:balance;font-weight:600}
+p{text-wrap:pretty}
+.abs{position:absolute}
+.grain{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.12 0 0 0 0 0.17 0 0 0 0 0.28 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.14;mix-blend-mode:screen;pointer-events:none;z-index:50}
+.count{position:absolute;top:92px;right:96px;font-size:34px;letter-spacing:.04em;color:rgba(201,213,230,.6);z-index:60}
+svg{position:absolute;overflow:visible}
+
+body{background:radial-gradient(1000px 900px at 820px 1050px,#1d3f78 0%,#13284d 55%,#0f1e3a 100%)}
+.eyebrow{left:96px;top:150px;font-size:36px;color:#9fcf8a;letter-spacing:.01em}
+h1{position:absolute;left:96px;top:206px;width:820px;font-size:66px;line-height:1.15;color:#f5f7fa;letter-spacing:-.015em}
+.lead{left:96px;top:560px;width:760px;font-size:37px;line-height:1.5;color:rgba(201,213,230,.85);font-weight:600}
+.cta{left:96px;bottom:110px;font-size:35px;color:#9fcf8a}
+</style></head>
+<body>
+<div class="count">3/3</div>
+<svg width="1080" height="1350" viewBox="0 0 1080 1350" style="left:0;top:0">
+  <defs>
+    <linearGradient id="pol" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fcf8a"/>
+      <stop offset="1" stop-color="#57b33a"/>
+    </linearGradient>
+    <filter id="soft2"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <path d="M900 900 C 900 830, 850 800, 800 830 C 760 855, 760 900, 790 940 L 830 1080 C 835 1100, 855 1100, 858 1080 L 880 960 C 900 950, 900 920, 900 900 Z" fill="url(#pol)" opacity=".9"/>
+  <circle cx="860" cy="870" r="38" fill="rgba(233,239,247,.4)" filter="url(#soft2)"/>
+  <path d="M770 1080 C 850 1095, 910 1080, 940 1050" fill="none" stroke="rgba(201,213,230,.35)" stroke-width="3" stroke-linecap="round"/>
+</svg>
+<div class="abs eyebrow">Jak to wygląda w&nbsp;AmiCare</div>
+<h1>Polip zwykle znika w&nbsp;tym samym badaniu, w&nbsp;którym go znaleziono</h1>
+<p class="abs lead">Podczas kolonoskopii usuwamy polipy za&nbsp;pomocą diatermii – bez osobnego zabiegu i&nbsp;dodatkowej wizyty.</p>
+<p class="abs cta">Umów kolonoskopię: 42 28 90 250</p>
+<div class="grain"></div>
+</body></html>

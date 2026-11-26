@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=block" rel="stylesheet">
+<style>
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+*{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-style:normal;font-optical-sizing:auto}
+body{color:#f5f7fa;position:relative;
+background:radial-gradient(ellipse at 10% 0%,rgba(61,92,148,.6),transparent 58%),radial-gradient(ellipse at 90% 100%,rgba(15,30,58,.65),transparent 60%),linear-gradient(160deg,#1d3f78,#13284d 70%)}
+.oak{position:absolute;right:0;top:0;width:210px;height:1350px;background:url(../../../../../public/images/centrum-020.webp) 75% 0/auto 1560px no-repeat;filter:saturate(.4) brightness(.72)}
+.oak::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,40,77,.85),rgba(19,40,77,0) 60%),linear-gradient(180deg,rgba(15,30,58,0) 60%,rgba(19,40,77,.9))}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.3;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .8 0 0 0 0 .86 0 0 0 0 .94 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{position:absolute;left:96px;right:96px;top:300px}
+.kicker{font-size:36px;color:#9fcf8a;margin:0 0 20px;letter-spacing:.01em}
+.days{font-size:43px;margin:0 0 10px;color:#c9d5e6}
+.hours{font-size:130px;line-height:1;letter-spacing:-.02em;margin:0}
+.rule{width:120px;height:1px;background:linear-gradient(90deg,#57b33a,#9fcf8a);margin:110px 0 56px;opacity:.9}
+.phone{font-size:76px;margin:0 0 30px;line-height:1}
+.addr{font-size:36px;line-height:1.5;color:#c9d5e6;margin:0}
+.count{position:absolute;left:96px;bottom:86px;font-size:31px;color:#c9d5e6;opacity:.6}
+</style></head><body>
+<div class="wrap">
+<p class="kicker">Godziny przyjęć</p>
+<p class="days">poniedziałek – piątek</p>
+<p class="hours">8:00–16:00</p>
+<div class="rule"></div>
+<p class="kicker">Rejestracja</p>
+<p class="phone">42 28 90 250</p>
+<p class="addr">Zgierska 249, 91-495 Łódź</p>
+</div>
+<div class="count">3/3</div>
+<div class="grain"></div>
+</body></html>

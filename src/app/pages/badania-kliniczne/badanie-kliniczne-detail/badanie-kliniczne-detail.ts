@@ -5,42 +5,55 @@ import { Seo } from '../../../services/seo';
 import { PageHero } from '../../../components/page-hero/page-hero';
 import { ZgloszenieForm } from '../components/zgloszenie-form/zgloszenie-form';
 import { BADANIA, Study } from '../models/study';
+import { NotkaUbezpieczenie } from '../../../components/notka-ubezpieczenie/notka-ubezpieczenie';
 
 @Component({
   selector: 'app-badanie-kliniczne-detail',
-  imports: [RouterLink, PageHero, ZgloszenieForm],
+  imports: [NotkaUbezpieczenie, RouterLink, PageHero, ZgloszenieForm],
   templateUrl: './badanie-kliniczne-detail.html',
   styleUrl: './badanie-kliniczne-detail.scss',
 })
 export class BadanieKliniczneDetail {
-  private seo = inject(Seo);
+  protected seo = inject(Seo);
   private router = inject(Router);
 
   readonly slug = input.required<string>();
 
   protected readonly badanie = computed<Study | undefined>(() =>
-    BADANIA.find((b) => b.slug === this.slug()),
+    this.dane().find((b) => b.slug === this.slug()),
   );
 
   constructor() {
     toObservable(this.badanie).subscribe((b) => {
       if (!b) {
-        this.router.navigateByUrl('/badania-kliniczne');
+        this.router.navigateByUrl(this.adresListy());
         return;
       }
-
-      this.seo.set({
-        title: `${b.jednostka} - badanie kliniczne | AmiCare ${b.miasto}`,
-        description: (
-          b.lead ?? `Badanie kliniczne: ${b.jednostka}. Ośrodek AmiCare ${b.miasto}.`
-        ).slice(0, 160),
-        path: `/badania-kliniczne/${b.slug}`,
-      });
-
-      this.seo.setBreadcrumbs([
-        { nazwa: 'Badania kliniczne', sciezka: '/badania-kliniczne' },
-        { nazwa: b.jednostka, sciezka: `/badania-kliniczne/${b.slug}` },
-      ]);
+      this.ustawSeo(b);
     });
+  }
+
+  /* Wersja angielska nadpisuje dane, adres listy i SEO. */
+  protected dane(): Study[] {
+    return BADANIA;
+  }
+
+  protected adresListy(): string {
+    return '/badania-kliniczne';
+  }
+
+  protected ustawSeo(b: Study): void {
+    this.seo.set({
+      title: `${b.jednostka} - badanie kliniczne | AmiCare ${b.miasto}`,
+      description: (
+        b.lead ?? `Badanie kliniczne: ${b.jednostka}. Ośrodek AmiCare ${b.miasto}.`
+      ).slice(0, 160),
+      path: `/badania-kliniczne/${b.slug}`,
+    });
+
+    this.seo.setBreadcrumbs([
+      { nazwa: 'Badania kliniczne', sciezka: '/badania-kliniczne' },
+      { nazwa: b.jednostka, sciezka: `/badania-kliniczne/${b.slug}` },
+    ]);
   }
 }
