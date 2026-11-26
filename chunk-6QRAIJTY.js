@@ -1,0 +1,1 @@
+import{a}from"./chunk-D5CTWFV6.js";import"./chunk-JYDUM7MJ.js";import"./chunk-X33ZC7CY.js";import"./chunk-4E73EANC.js";import"./chunk-6M3R6IER.js";import"./chunk-5GPU3OGG.js";import"./chunk-MZU276XR.js";import"./chunk-IUMZUTJE.js";import"./chunk-YAVLTYNU.js";import"./chunk-BXXVJLLL.js";export{a as PlacowkaDetail};

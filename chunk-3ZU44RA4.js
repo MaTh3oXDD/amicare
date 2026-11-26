@@ -1,0 +1,1 @@
+import{a}from"./chunk-P54XVM6S.js";import"./chunk-HABG6OPH.js";import"./chunk-YMPQQG54.js";import"./chunk-HG7JRR7E.js";import"./chunk-5GPU3OGG.js";import"./chunk-YAVLTYNU.js";import"./chunk-BXXVJLLL.js";export{a as BadanieDetail};

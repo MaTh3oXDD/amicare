@@ -1,0 +1,1 @@
+import{R as t,eb as n,fb as o,t as r}from"./chunk-BXXVJLLL.js";var p=class i{jezyki=r(n);transform(e){return e?o(e,this.jezyki.jezyk()):""}static \u0275fac=function(a){return new(a||i)};static \u0275pipe=t({name:"lnk",type:i,pure:!1})};export{p as a};
